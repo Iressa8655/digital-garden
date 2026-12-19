@@ -101,6 +101,6 @@ category: Medicine
 # 6. Get the next one by email
 
 I post one short evidence summary like this every day across medicine, AI, technology and business.
-❗ Substack sign-up form goes here.
+<iframe src="https://hhealthaidaily.substack.com/embed" width="100%" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
 
 <span style="color:grey">Reel voice: elevenlabs.io. Music: "Inspired" by Kevin MacLeod (incompetech.com), CC BY 4.0. Figures and quotations: Stanford HAI, AI Index Report 2026, used for commentary with credit.</span>
