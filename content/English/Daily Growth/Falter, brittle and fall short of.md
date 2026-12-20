@@ -61,6 +61,8 @@ aliases:
 [▶ Hear it on YouGlish (UK)](https://youglish.com/pronounce/brittle/english/uk)
 
 <!-- SHORT:brittle -->
+<div style="display:flex;justify-content:center;margin:1rem 0"><video src="https://iressa8655.github.io/digital-garden/attachments/201226-short-brittle.mp4" controls playsinline preload="metadata" style="width:260px !important;max-width:260px !important;border-radius:12px"></video></div>
+<!-- /SHORT -->
 
 <span style="color:#3BAA6A">And when a model never reaches the standard at all?</span>
 
@@ -83,6 +85,8 @@ aliases:
 [▶ Hear it on YouGlish (UK)](https://youglish.com/pronounce/fall%20short%20of/english/uk)
 
 <!-- SHORT:fall short of -->
+<div style="display:flex;justify-content:center;margin:1rem 0"><video src="https://iressa8655.github.io/digital-garden/attachments/201226-short-fall-short-of.mp4" controls playsinline preload="metadata" style="width:260px !important;max-width:260px !important;border-radius:12px"></video></div>
+<!-- /SHORT -->
 
 ---
 
