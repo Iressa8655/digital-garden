@@ -138,7 +138,7 @@ Every word also comes as Anki cards. Here is what one card looks like:
 <img src="https://iressa8655.github.io/digital-garden/attachments/english-anki-preview.png" alt="Hhealth English Anki card, front and back" style="width:100%;max-width:900px">
 
 - **Free sample:** today's 15 cards, [download the .apkg](https://iressa8655.github.io/digital-garden/attachments/Hhealth-English-sample-201226.apkg) and open it in Anki.
-- **Full deck:** every day's cards, updated each Sunday, for [paid newsletter subscribers](https://hhealthaidaily.substack.com/subscribe).
+- **Full deck, kept up to date:** subscribe once and I keep updating the Anki deck for you. Every week the new words, phrases and clips are added, so your deck grows with the posts. [Subscribe on Substack](https://hhealthaidaily.substack.com/subscribe)
 
 <iframe src="https://hhealthaidaily.substack.com/embed" width="100%" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
 
