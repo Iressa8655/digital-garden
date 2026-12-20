@@ -7,14 +7,14 @@ cover: 201226-cover-medtech.png
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
-<iframe src="https://www.youtube.com/embed/-Hu1y2yjfzk" title="60-second reel on YouTube Shorts" width="260" height="462" style="width:260px; height:462px; border:0; border-radius:12px" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+<video src="https://iressa8655.github.io/digital-garden/attachments/201226-medtech-remotion.mp4" controls preload="none" width="260" poster="https://iressa8655.github.io/digital-garden/attachments/201226-cover-medtech.png"></video>
 <div style="flex:1; min-width:240px">
 
 <span style="color:#0B4FA8">🎧</span> **<span style="color:#0B4FA8">The 21-minute podcast briefing</span>**
 
 <audio controls preload="none" style="width:100%" src="https://dl.dropboxusercontent.com/scl/fo/huwgdqp1hkwpaazks5ls4/AEqXdgfWngTuOcywLi3rao8/AI%20reasoning%20under%20uncertainty%2020-12-2026.m4a?rlkey=tgw4lbl520pf6rz4z03gba0vk"></audio>
 
-<span style="color:#1A6FDB">📱 The 60-second reel is on the left.</span>
+<span style="color:#1A6FDB">📱 The 40-second reel is on the left.</span>
 
 </div>
 </div>
