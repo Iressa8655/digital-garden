@@ -3,6 +3,7 @@ title: "The 180 steps a minute rule is a myth"
 date: 2026-12-20
 tags: [sports, running, cadence, daily-growth]
 category: Sports
+cover: 201226-cover-sports.png
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

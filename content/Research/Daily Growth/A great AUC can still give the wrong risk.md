@@ -3,6 +3,7 @@ title: "A great AUC can still give the wrong risk"
 date: 2026-12-20
 tags: [research, methods, prediction-models, calibration, daily-growth]
 category: Research
+cover: 201226-cover-research.png
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

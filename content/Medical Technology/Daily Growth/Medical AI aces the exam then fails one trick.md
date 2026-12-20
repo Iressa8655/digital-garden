@@ -3,6 +3,7 @@ title: "Medical AI aces the exam, then fails one trick"
 date: 2026-12-20
 tags: [medicine, clinical-ai, daily-growth, reasoning]
 category: Medical Technology
+cover: 201226-cover-medtech.png
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

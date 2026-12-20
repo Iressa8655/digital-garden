@@ -55,8 +55,9 @@ function findDek(file: QuartzPluginData, raw: string): string {
   if (fm?.description) return String(fm.description)
   const body = raw.replace(/^---[\s\S]*?---/, "")
   for (const para of body.split(/\n\s*\n/)) {
-    const line = para.trim()
-    if (!/^[A-Z]/.test(line) || line.length < 60 || line.includes("<")) continue
+    // drop HTML tags (colour spans, marks) so coloured prose still counts
+    const line = para.replace(/<[^>]+>/g, "").trim()
+    if (!/^[A-Z]/.test(line) || line.length < 60) continue
     const plain = line.replace(/\[\[[^\]|]*\|?([^\]]*)\]\]/g, "$1").replace(/[*_=`]/g, "")
     const first = plain.split(/(?<=[.?!])\s/)[0]
     return first.length > 180 ? first.slice(0, 177) + "…" : first

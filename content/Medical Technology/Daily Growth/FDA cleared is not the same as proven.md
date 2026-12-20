@@ -5,6 +5,7 @@ tags: [medicine, clinical-ai, daily-growth]
 category: Medical Technology
 aliases:
   - "Medicine/Daily Growth/FDA cleared is not the same as proven"
+cover: 191226-cover-medtech.png
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

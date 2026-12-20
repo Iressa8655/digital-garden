@@ -3,6 +3,7 @@ title: "Free for doctors, paid for by drug ads"
 date: 2026-12-20
 tags: [business, health-ai, daily-growth, business-model, openevidence]
 category: Business
+cover: 201226-cover-business.png
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

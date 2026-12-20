@@ -3,6 +3,7 @@ title: "A wandering mind and the daffodils"
 date: 2026-12-20
 tags: [personal-development, mind-wandering, attention, poetry, daily-growth]
 category: Personal Development
+cover: 201226-cover-pd.png
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

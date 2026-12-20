@@ -3,6 +3,7 @@ title: "Pushed out of her lab, then a Nobel Prize"
 date: 2026-12-20
 tags: [biographies, daily-growth, science, mrna]
 category: Biographies
+cover: 201226-cover-bio.png
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
