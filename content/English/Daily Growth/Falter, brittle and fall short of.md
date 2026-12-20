@@ -7,20 +7,22 @@ aliases:
   - English/Daily-Growth/At-face-value
 ---
 
-<span style="color:#0B4FA8">Two words and one phrase from today's reading on clinical AI.</span>  
-<span style="color:#0B4FA8">Each comes with its meaning, how to say it, an example, and its own Short of real British speakers using it.</span>
+Two words and one phrase you will hear all the time in Britain.  
+Each comes with its meaning, how to say it, an example, and its own Short of real British speakers using it.
 
 ---
 
-# 1. Where today's words come from
+# 1. How would you say it?
 
-[[Medical Technology/Daily Growth/Medical AI aces the exam then fails one trick|Today's Technology article]] <span style="color:#0B4FA8">looked at AI models that ace medical exam questions but get worse when a question changes shape.</span>
+- 情況惡化，除了 "getting worse"，你還會怎麼說呢？  
+  Things are going downhill. Apart from "getting worse", what else could you say?
+- 骨頭很脆弱，「脆弱」你會用什麼字呢？  
+  Old bones break easily. Which word would you use for "fragile"?
+- 沒達到標準，只會說 "missing"，還是有更好的片語呢？  
+  It did not reach the standard. Is "missing" all you have, or is there a better phrase?
 
-<span style="color:#1A6FDB">Three expressions describe that story well:</span>
-
-- **falter**, <span style="color:#1A6FDB">it gets worse</span>
-- **brittle**, <span style="color:#1A6FDB">it breaks easily</span>
-- **fall short of**, <span style="color:#1A6FDB">it misses the standard</span>
+Think of your answers first. 先想想看你的答案。  
+They are in sections 2 and 3 below. 答案在下面第 2 和第 3 節。
 
 ---
 
@@ -130,8 +132,8 @@ aliases:
 
 # 5. Get the next one by email
 
-<span style="color:#4A1F7A">Three words and two phrases a day, in the register of real British news and talk.</span>
-<span style="color:#4A1F7A">The daily cards also come as an Anki deck for newsletter subscribers.</span>
+<span style="color:#4A1F7A">Two words and one phrase a day, from real British news and talk.</span>
+<span style="color:#4A1F7A">Every word comes with real clips as Anki cards:</span> [get the Hhealth English Anki deck](https://hhealthaidaily.substack.com/subscribe).
 
 <iframe src="https://hhealthaidaily.substack.com/embed" width="100%" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
 
