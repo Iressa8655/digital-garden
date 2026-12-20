@@ -16,6 +16,7 @@ const SiteNav: QuartzComponent = ({ fileData, displayClass }: QuartzComponentPro
     { label: "Sports", href: joinSegments(baseDir, "Sports") + "/" },
     { label: "Personal Development", href: joinSegments(baseDir, "Personal-Development") + "/" },
     { label: "Biographies", href: joinSegments(baseDir, "Biographies") + "/" },
+    { label: "English", href: joinSegments(baseDir, "English") + "/" },
   ]
 
   // mark the current section as active so it gets highlighted

@@ -13,7 +13,7 @@ title: Iressa's Digital Garden
   </div>
 </div>
 
-## Six corners
+## Seven corners
 
 - [[Medical Technology/index|Medical Technology]] — clinical practice, clinical AI, and the code underneath
 - [[Business/index|Business]] — a new company or idea a day, and how investing judgement actually gets made
@@ -21,5 +21,6 @@ title: Iressa's Digital Garden
 - [[Sports/index|Sports]] — technique and training for the gym, badminton, swimming and running
 - [[Personal Development/index|Personal Development]] — learning, habits, poetry, the longer view
 - [[Biographies/index|Biographies]] — one remarkable person a day, their story, book and interviews
+- [[English/index|English]] — three words and two phrases a day, with an Anki deck
 
 If you came here from my [CV site](https://iressa8655.github.io/), welcome back. If you came here some other way, that one is over there too.
