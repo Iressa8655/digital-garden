@@ -8,7 +8,7 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Iressa's Digital Garden",
+    pageTitle: "Hhealth",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
@@ -23,7 +23,7 @@ const config: QuartzConfig = {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
-        header: "Playfair Display",  // refined transitional serif, light + airy
+        header: "Source Serif 4",  // refined transitional serif, light + airy
         body: "Inter",
         code: "JetBrains Mono",
       },

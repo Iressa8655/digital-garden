@@ -24,6 +24,8 @@ import Comments from "./Comments"
 import Flex from "./Flex"
 import ConditionalRender from "./ConditionalRender"
 import SiteNav from "./SiteNav"
+import Masthead from "./Masthead"
+import FrontPage from "./FrontPage"
 import HeroCarousel from "./HeroCarousel"
 
 export {
@@ -53,5 +55,7 @@ export {
   Flex,
   ConditionalRender,
   SiteNav,
+  Masthead,
+  FrontPage,
   HeroCarousel,
 }

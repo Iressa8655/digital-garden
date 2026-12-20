@@ -83,92 +83,119 @@ h1.article-title {
   border-top: 1px solid var(--lightgray);
 }
 
-// ===== NDORMS-style skin (2026-11-09) =====
-// Full-width navy top bar, white page, full-bleed hero, mission strip.
-$navy: #0B1F3A;
+// ===== Hhealth, direction C "Medical Desk" (2026-12-20) =====
+// White page, STAT-style masthead, purple accent, champagne rules.
+$plum: #3D1755;
+$champ: #DAC1A5;
 
-body {
-  background: #ffffff;
-}
-:root[saved-theme="dark"] body {
-  background: var(--light);
-}
+body { background: #ffffff; }
+:root[saved-theme="dark"] body { background: var(--light); }
 
 .page-header {
-  background: transparent;
   border-bottom: none;
   margin-bottom: 0;
   header {
-    background: $navy;
-    box-shadow: 0 0 0 100vmax $navy;
-    clip-path: inset(0 -100vmax);
-    margin: 0 0 2.5rem;
-    padding: 0.9rem 0;
-    gap: 1.5rem;
-    .page-title a,
-    .page-title {
-      color: #ffffff !important;
-    }
-    a,
-    nav a {
-      color: #E8E4E6 !important;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      font-size: 0.82rem;
-    }
-    a:hover {
-      color: #DAC1A5 !important;
-    }
-    .search > .search-button {
-      background: rgba(255, 255, 255, 0.1);
-      border-color: rgba(255, 255, 255, 0.25);
-      color: #ffffff;
-      svg { stroke: #ffffff; }
-    }
-    .darkmode svg { fill: #ffffff; stroke: #ffffff; }
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 1.5rem;
+    padding: 0 0 0.9rem;
+    margin: 0 0 2rem;
+    border-bottom: 1px solid var(--lightgray);
+    box-shadow: 0 1px 0 0 var(--lightgray);
   }
 }
 
-// hero goes edge to edge, NDORMS style
-.hero-carousel {
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
-  margin-top: 0;
-  .hero-track {
-    height: 460px;
-    border-radius: 0;
-  }
-  .hero-caption {
-    background: rgba(11, 31, 58, 0.88);
-    right: 8%;
-    bottom: 18%;
+.masthead { flex: 1 1 100%; display: flex; flex-direction: column; }
+.mast-util {
+  display: flex; align-items: center; gap: 0.5rem;
+  font-size: 0.68rem; letter-spacing: 0.12em; font-weight: 600;
+  padding: 0.5rem 0; border-bottom: 1px solid var(--lightgray);
+  a { text-decoration: none; color: var(--darkgray); }
+  .pill { background: #F1E9F6; color: $plum; padding: 0.2rem 0.7rem; border-radius: 1rem; }
+  .mast-right { margin-left: auto; display: flex; align-items: center; gap: 1.4rem; }
+  .mast-sub { background: $plum; color: #fff !important; padding: 0.55rem 1rem; }
+}
+.mast-brand {
+  display: flex; align-items: center; gap: 1rem; padding: 1rem 0 0.2rem;
+  text-decoration: none !important; width: fit-content;
+  .mast-word { font-family: var(--headerFont); font-size: 2.4rem; letter-spacing: 0.08em; color: $plum; font-weight: 600; line-height: 1; }
+  .mast-tag { font-size: 0.75rem; color: var(--gray); line-height: 1.3; }
+}
+:root[saved-theme="dark"] .mast-brand .mast-word { color: var(--dark); }
+
+.site-nav {
+  flex: 1 1 auto; margin: 0; border: none;
+  ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 1.4rem; align-items: center; }
+  li { margin: 0; }
+  a, summary { color: var(--dark); text-decoration: none; font-size: 0.95rem; font-weight: 500; cursor: pointer; }
+  a:hover, summary:hover { color: $plum; }
+  li.active > a, .more-menu a.active { color: $plum; box-shadow: inset 0 -2px 0 $champ; }
+  summary { list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  .more { position: relative; }
+  .more-menu {
+    position: absolute; top: 1.8rem; left: 0; z-index: 20; min-width: 14rem;
+    background: var(--light); border: 1px solid var(--lightgray); border-top: 3px solid $plum;
+    padding: 0.5rem 0; display: flex; flex-direction: column;
+    a { padding: 0.45rem 1rem; }
   }
 }
 
-.hero-mission {
-  position: relative;
-  z-index: 2;
-  margin: -70px auto 3rem;
-  width: min(720px, 92%);
-  background: $navy;
-  color: #ffffff;
-  text-align: center;
-  font-size: 1.2rem;
-  line-height: 1.6;
-  padding: 1.6rem 2rem;
+// ---- front page (index only): three columns, wider page ----
+@media all and (min-width: 800px) {
+  body[data-slug="index"] .page > #quartz-body {
+    grid-template-columns: 1fr min(1220px, 94vw) 1fr !important;
+  }
+}
+body[data-slug="index"] .page > #quartz-body .sidebar.right { display: none !important; }
+.front { margin: 0.5rem 0 3rem; }
+.front a { text-decoration: none; color: inherit; background: none; }
+.front .rule {
+  font-family: var(--bodyFont); font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase;
+  font-weight: 700; margin: 0 0 1rem; display: flex; align-items: center; gap: 0.7rem; border: none; padding: 0;
+  &::after { content: ""; flex: 1; height: 1px; background: $champ; }
+}
+.front .kick { font-size: 0.64rem; letter-spacing: 0.14em; font-weight: 700; color: #7B3FB5; text-transform: uppercase; }
+.front-grid { display: grid; grid-template-columns: 230px 1fr 280px; gap: 2.5rem; }
+.latest { display: block; border-bottom: 1px solid var(--lightgray); padding: 0.7rem 0; }
+.latest p { margin: 0.3rem 0 0; font-weight: 500; font-size: 0.95rem; line-height: 1.35; }
+.latest:hover p, .top:hover h1, .three a:hover b, .numbered:hover span, .sec:hover b { color: $plum; }
+.splus { background: $plum; color: #fff; font-size: 0.6rem; padding: 0.05rem 0.3rem; border-radius: 3px; margin-right: 0.4rem; vertical-align: middle; }
+.top { display: block; }
+.top img { width: 100%; height: 340px; object-fit: cover; border-radius: 0; box-shadow: none; background: #f6f3f4; margin-bottom: 0.8rem; }
+.top h1 { font-size: 2.3rem; line-height: 1.15; margin: 0.4rem 0; }
+.top .dek { font-family: var(--headerFont); font-size: 1.15rem; color: var(--darkgray); margin: 0.3rem 0 0; }
+.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; margin-top: 1.4rem; padding-top: 1.1rem; border-top: 1px solid var(--lightgray); }
+.three img { width: 100%; height: 110px; object-fit: cover; border-radius: 0; box-shadow: none; background: #f6f3f4; margin: 0 0 0.4rem; }
+.three b { display: block; font-size: 0.95rem; line-height: 1.35; margin-top: 0.2rem; }
+.numbered { display: grid; grid-template-columns: 1.8rem 1fr; gap: 0.6rem; padding: 0.6rem 0; border-bottom: 1px solid var(--lightgray); font-weight: 500; font-size: 0.95rem; }
+.numbered i { font-family: var(--headerFont); font-style: normal; font-size: 1.6rem; color: $champ; line-height: 1; }
+.plus-box {
+  background: #F7F2EC; border-top: 3px solid $plum; padding: 1.1rem 1.2rem; margin-top: 1.5rem;
+  b { font-family: var(--headerFont); font-size: 1.2rem; }
+  ul { margin: 0.6rem 0 1rem; padding-left: 1.1rem; font-size: 0.9rem; }
+  .btn { display: inline-block; background: $plum; color: #fff !important; padding: 0.55rem 0.9rem; font-weight: 600; font-size: 0.85rem; }
+}
+:root[saved-theme="dark"] .plus-box { background: var(--lightgray); }
+.sections-head { margin-top: 3rem !important; }
+.sections { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--lightgray); }
+.sec { display: block; padding: 1rem 1.1rem 1.1rem 0; border-bottom: 1px solid var(--lightgray); }
+.sec span { display: block; font-size: 0.88rem; color: var(--gray); margin: 0.25rem 0; }
+.sec b { display: block; font-family: var(--headerFont); font-size: 1.05rem; font-weight: 600; line-height: 1.3; }
+
+@media all and (max-width: 900px) {
+  .front-grid { grid-template-columns: 1fr; }
+  .col-top { order: -1; }
+  .top img { height: 220px; }
+  .three, .sections { grid-template-columns: 1fr; }
+  .mast-brand .mast-tag { display: none; }
+  .mast-util .pill { display: none; }
+  .site-nav ul { gap: 0.9rem; }
+  .site-nav a, .site-nav summary { font-size: 0.85rem; }
 }
 
 // article pages get breathing room under the bar
-.center > .page-header + * ,
-.breadcrumb-container {
-  margin-top: 2.5rem;
-}
-
-// remove the white strip above the navy bar
-.page > #quartz-body .center > .page-header {
-  margin-top: 0 !important;
-}
-.page > #quartz-body .center {
-  margin-top: 0 !important;
-  padding-top: 0 !important;
-}
+.breadcrumb-container { margin-top: 0.5rem; }
+.page > #quartz-body .center > .page-header { margin-top: 0 !important; }
+.page > #quartz-body .center { margin-top: 0 !important; padding-top: 0 !important; }
