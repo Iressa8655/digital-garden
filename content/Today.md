@@ -8,7 +8,7 @@ One short guided reading a day in each section, each with a 60-second reel. Newe
 
 ## 20 December 2026
 
-- 🩺 **Medical Technology.** Today's reading is being published. See the [[Medical Technology/Daily Growth/index|Medical Technology Daily Growth]] list.
+- 🩺 **Medical Technology.** [[Medical Technology/Daily Growth/Medical AI aces the exam then fails one trick|Medical AI aces the exam, then fails one trick]]
 
 ## 19 December 2026
 
