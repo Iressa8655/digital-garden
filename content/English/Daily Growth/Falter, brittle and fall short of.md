@@ -133,7 +133,12 @@ They are in sections 2 and 3 below. 答案在下面第 2 和第 3 節。
 # 5. Get the next one by email
 
 <span style="color:#4A1F7A">Two words and one phrase a day, from real British news and talk.</span>
-<span style="color:#4A1F7A">Every word comes with real clips as Anki cards:</span> [get the Hhealth English Anki deck](https://hhealthaidaily.substack.com/subscribe).
+Every word also comes as Anki cards. Here is what one card looks like:
+
+![Hhealth English Anki card, front and back](../../attachments/english-anki-preview.png)
+
+- **Free sample:** today's 15 cards, [download the .apkg](https://iressa8655.github.io/digital-garden/attachments/Hhealth-English-sample-201226.apkg) and open it in Anki.
+- **Full deck:** every day's cards, updated each Sunday, for [paid newsletter subscribers](https://hhealthaidaily.substack.com/subscribe).
 
 <iframe src="https://hhealthaidaily.substack.com/embed" width="100%" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
 
