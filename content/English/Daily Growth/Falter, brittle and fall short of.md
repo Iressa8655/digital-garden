@@ -29,6 +29,8 @@ aliases:
 ## 2.1 falter
 
 <!-- SHORT:falter -->
+<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/201226-short-falter.mp4" controls playsinline preload="metadata" style="width:200px !important;max-width:200px !important;border-radius:12px"></video></div>
+<!-- /SHORT -->
 
 
 **<span style="color:#4A1F7A">falter</span>** <span style="color:#4A1F7A">/ˈfɔːltə/</span>
