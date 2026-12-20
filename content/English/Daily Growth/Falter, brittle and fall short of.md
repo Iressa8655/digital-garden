@@ -1,13 +1,14 @@
 ---
-title: "At face value"
+title: "Falter, brittle and fall short of"
 date: 2026-12-20
 tags: [english, daily-growth, vocabulary, british-english]
 category: English
+aliases:
+  - English/Daily-Growth/At-face-value
 ---
 
-<span style="color:#0B4FA8">Three words and two phrases from today's reading on clinical AI.</span>
-<span style="color:#0B4FA8">Each one comes with its meaning, how to say it, an example, and a link to hear British speakers use it.</span>
-<span style="color:#0B4FA8">Today's featured phrase is *at face value*, and it closes the reading in section 3.2.</span>
+<span style="color:#0B4FA8">Two words and one phrase from today's reading on clinical AI.</span>  
+<span style="color:#0B4FA8">Each comes with its meaning, how to say it, an example, and its own Short of real British speakers using it.</span>
 
 ---
 
@@ -25,7 +26,7 @@ category: English
 
 ---
 
-# 2. Three words
+# 2. Two words
 
 ## 2.1 falter
 
@@ -43,6 +44,9 @@ category: English
 
 <span style="color:#A066D3">If something falters that easily, what kind of thing was it to begin with?</span>
 
+
+<!-- SHORT:falter -->
+
 ## 2.2 brittle
 
 **<span style="color:#14693A">brittle</span>** <span style="color:#14693A">/ˈbrɪtl/</span>
@@ -58,28 +62,13 @@ category: English
 
 [▶ Hear it on YouGlish (UK)](https://youglish.com/pronounce/brittle/english/uk)
 
-<span style="color:#3BAA6A">So what does a careful expert do when the evidence is thin?</span>
+<!-- SHORT:brittle -->
 
-## 2.3 hedge
-
-**<span style="color:#0A5E63">hedge</span>** <span style="color:#0A5E63">/hedʒ/</span>
-
-<span style="color:#0E8A8F">To avoid giving a definite answer, often wisely.</span>
-
-<span style="color:#2BA9AE">*Unlike experts, the models rarely hedged when the evidence was weak.*</span>
-
-<span style="color:#0A5E63">In British speech, hedging is everywhere.</span>
-<span style="color:#0A5E63">*I'd say*, *it might be*, *as far as I can tell*.</span>
-<span style="color:#0A5E63">The fixed phrase *hedge your bets* means keeping more than one option open so you do not lose everything.</span>
-
-[▶ Hear it on YouGlish (UK)](https://youglish.com/pronounce/hedge/english/uk)
-
-<span style="color:#2BA9AE">The words are in place.</span>
-<span style="color:#2BA9AE">Now, how do we say the best model still did not make the grade?</span>
+<span style="color:#3BAA6A">And when a model never reaches the standard at all?</span>
 
 ---
 
-# 3. Two phrases
+# 3. One phrase
 
 ## 3.1 fall short of
 
@@ -95,31 +84,15 @@ category: English
 
 [▶ Hear it on YouGlish (UK)](https://youglish.com/pronounce/fall%20short%20of/english/uk)
 
-<span style="color:#C99700">And if a score looks impressive, should we simply believe it?</span>
-
-## 3.2 take something at face value
-
-**<span style="color:#0B4FA8">take something at face value</span>** <span style="color:#0B4FA8">/teɪk ˈsʌmθɪŋ ət feɪs ˈvæljuː/</span>
-
-<span style="color:#1A6FDB">To accept something as it looks, without checking what lies underneath.</span>
-
-<span style="color:#3F8AE8">*We should not take a high exam score at face value.*</span>
-
-<span style="color:#0B4FA8">The *face value* of a coin or a note is the number printed on it.</span>
-<span style="color:#0B4FA8">Taking something at face value means trusting that printed number.</span>
-<span style="color:#0B4FA8">The phrase usually comes with a warning, as in *don't take it at face value*.</span>
-
-[▶ Hear it on YouGlish (UK)](https://youglish.com/pronounce/at%20face%20value/english/uk)
+<!-- SHORT:fall short of -->
 
 ---
 
 # 4. Try them together
 
-<span style="color:#9A4700">Here is the whole story in five words and phrases.</span>
+<span style="color:#9A4700">Here is the whole story in two words and one phrase.</span>
 
-<span style="color:#C65D00">*Do not take the exam score at face value.*</span>
-<span style="color:#C65D00">*The models faltered when the question changed, which shows how brittle they are.*</span>
-<span style="color:#C65D00">*Unlike experts, they seldom hedged, and they still fell short of senior residents.*</span>
+<span style="color:#C65D00">*The models faltered when the question changed, which shows how brittle they are, and they still fell short of senior residents.*</span>
 
 <span style="color:#E07B1A">Can you retell it in your own words, using at least two of them today?</span>
 
