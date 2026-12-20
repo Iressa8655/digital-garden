@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="340" fill="#ffffff"/>
+  <!-- ① falter: a line that starts high, then drops -->
+  <g transform="translate(20,20)">
+    <rect width="270" height="300" rx="14" fill="#F3ECFA"/>
+    <text x="135" y="38" text-anchor="middle" font-size="26" font-weight="bold" fill="#4A1F7A">① falter</text>
+    <line x1="30" y1="230" x2="240" y2="230" stroke="#999" stroke-width="2"/>
+    <polyline points="35,110 90,95 130,90 160,170 200,200 235,215" fill="none" stroke="#7B3FB5" stroke-width="6" stroke-linejoin="round"/>
+    <text x="130" y="78" text-anchor="middle" font-size="15" fill="#555">exam questions</text>
+    <text x="205" y="160" text-anchor="middle" font-size="15" fill="#555">question changed</text>
+    <text x="135" y="270" text-anchor="middle" font-size="18" fill="#4A1F7A">going well, then gets worse</text>
+  </g>
+  <!-- ② brittle: a glass with a crack -->
+  <g transform="translate(315,20)">
+    <rect width="270" height="300" rx="14" fill="#FFF1E3"/>
+    <text x="135" y="38" text-anchor="middle" font-size="26" font-weight="bold" fill="#9A4700">② brittle</text>
+    <path d="M85 70 L185 70 L170 220 L100 220 Z" fill="#DCEBF7" stroke="#C65D00" stroke-width="4"/>
+    <polyline points="140,70 128,110 150,135 132,175 145,220" fill="none" stroke="#9A4700" stroke-width="3"/>
+    <text x="135" y="270" text-anchor="middle" font-size="18" fill="#9A4700">looks solid, cracks easily</text>
+  </g>
+  <!-- ③ fall short of: a bar under the target line -->
+  <g transform="translate(610,20)">
+    <rect width="270" height="300" rx="14" fill="#E8F5EC"/>
+    <text x="135" y="38" text-anchor="middle" font-size="26" font-weight="bold" fill="#14693A">③ fall short of</text>
+    <line x1="40" y1="95" x2="230" y2="95" stroke="#14693A" stroke-width="3" stroke-dasharray="10 6"/>
+    <text x="135" y="84" text-anchor="middle" font-size="15" fill="#555">the standard</text>
+    <rect x="105" y="130" width="60" height="100" fill="#3BAA6A"/>
+    <line x1="30" y1="230" x2="240" y2="230" stroke="#999" stroke-width="2"/>
+    <line x1="135" y1="125" x2="135" y2="100" stroke="#14693A" stroke-width="2"/>
+    <text x="135" y="270" text-anchor="middle" font-size="18" fill="#14693A">does not reach the target</text>
+  </g>
+</svg>

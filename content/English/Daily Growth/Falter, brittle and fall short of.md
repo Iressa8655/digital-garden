@@ -12,17 +12,15 @@ aliases:
 
 ---
 
-# 1. Start with the story behind the words
+# 1. Where today's words come from
 
-[[Medical Technology/Daily Growth/Medical AI aces the exam then fails one trick|Today's medical briefing]] <span style="color:#0B4FA8">looked at a report on clinical AI.</span>
-<span style="color:#0B4FA8">The models scored brilliantly on exam questions.</span>
-<span style="color:#0B4FA8">Then the questions changed shape, and the scores dropped.</span>
+[[Medical Technology/Daily Growth/Medical AI aces the exam then fails one trick|Today's Technology article]] <span style="color:#0B4FA8">looked at AI models that ace medical exam questions but get worse when a question changes shape.</span>
 
-<span style="color:#1A6FDB">That story needs a small set of words.</span>
-<span style="color:#1A6FDB">How do you say a model got worse?</span>
-<span style="color:#1A6FDB">How do you say it was fragile?</span>
-<span style="color:#1A6FDB">How do you say it never reached the standard?</span>
-<span style="color:#1A6FDB">Let's take them one at a time, starting with the moment things go wrong.</span>
+<span style="color:#1A6FDB">Three expressions describe that story well:</span>
+
+- **falter**, <span style="color:#1A6FDB">it gets worse</span>
+- **brittle**, <span style="color:#1A6FDB">it breaks easily</span>
+- **fall short of**, <span style="color:#1A6FDB">it misses the standard</span>
 
 ---
 
@@ -90,11 +88,25 @@ aliases:
 
 # 4. Try them together
 
-<span style="color:#9A4700">Here is the whole story in two words and one phrase.</span>
+<span style="color:#9A4700">One picture for each, then translate the Chinese and fill in the gap.</span>
 
-<span style="color:#C65D00">*The models faltered when the question changed, which shows how brittle they are, and they still fell short of senior residents.*</span>
+<img src="https://iressa8655.github.io/digital-garden/attachments/201226-english-three-words.svg" alt="falter, brittle, fall short of" style="width:100%;max-width:720px;display:block;margin:1rem auto;" />
 
-<span style="color:#E07B1A">Can you retell it in your own words, using at least two of them today?</span>
+| # | 中文 | English, fill in the gap |
+|---|---|---|
+| 1 | 題目一換，模型的表現就**變差**了。 | The model's performance ______ when the question changed. |
+| 2 | 這套系統很**脆弱**，條件一變就出錯。 | The system is ______: it breaks as soon as conditions change. |
+| 3 | 最好的模型還是**達不到**資深住院醫師的水準。 | The best model still ______ senior residents. |
+| 4 | 他一緊張，聲音就開始**發抖**。 | Under pressure, his voice began to ______. |
+| 5 | 乾掉的太妃糖又硬又**脆**。 | Dry toffee is hard and ______. |
+| 6 | 新政策的成效**不如**預期。 | The new policy ______ expectations. |
+
+<details>
+<summary><b>Answers</b></summary>
+
+1. faltered · 2. brittle · 3. fell short of · 4. falter · 5. brittle · 6. fell short of
+
+</details>
 
 ---
 
