@@ -7,7 +7,7 @@ cover: 201226-cover-medtech.png
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
-<video src="https://iressa8655.github.io/digital-garden/attachments/201226-medtech-remotion.mp4" controls preload="none" width="260" poster="https://iressa8655.github.io/digital-garden/attachments/201226-cover-medtech.png"></video>
+<iframe src="https://www.instagram.com/reel/DhLk_zHHMHc/embed" title="40-second reel on Instagram" width="300" height="540" style="width:300px; height:540px; border:0; border-radius:12px; background:white" scrolling="no" allowtransparency="true" allow="encrypted-media" loading="lazy"></iframe>
 <div style="flex:1; min-width:240px">
 
 <span style="color:#0B4FA8">🎧</span> **<span style="color:#0B4FA8">The 21-minute podcast briefing</span>**
