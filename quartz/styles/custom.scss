@@ -34,7 +34,7 @@
 .page > #quartz-body .sidebar.left { display: none !important; }
 .page > #quartz-body .sidebar.right {
   grid-area: grid-sidebar-right;
-  padding-top: 2rem;
+  padding-top: 13rem;  // starts level with the article, below the masthead
   .toc { position: sticky; top: 2rem; }
 }
 @media all and (max-width: 1099px) {

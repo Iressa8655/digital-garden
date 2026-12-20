@@ -7,7 +7,7 @@ cover: 201226-cover-bio.png
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
-<video src="https://iressa8655.github.io/digital-garden/attachments/201226-bio-fired-then-a-nobel.mp4" controls preload="none" width="260" style="width:260px !important; max-width:260px !important; height:auto; border-radius:12px"></video>
+<iframe src="https://www.youtube.com/embed/zHXlC0LYrL0" title="60-second reel on YouTube Shorts" width="260" height="462" style="width:260px; height:462px; border:0; border-radius:12px" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
 <div style="flex:1; min-width:240px">
 
 📖 **<span style="color:#0B4FA8">Katalin Karikó, Breaking Through: My Life in Science</span>** <span style="color:#0B4FA8">(Crown, 2023)</span>
