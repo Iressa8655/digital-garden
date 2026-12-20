@@ -8,6 +8,10 @@ aliases:
 
 A new company or a new idea every day, with the founder's own talk or interview, plus longer notes from the investing side of the desk.
 
+## Daily Growth
+
+One new company or new idea a day, told through the founder's own words, with a 60-second reel: [[Business/Daily Growth/index|Daily Growth]].
+
 ## Earlier notes
 
 Notes from the investing side of the desk.
