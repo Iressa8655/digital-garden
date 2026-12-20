@@ -28,6 +28,9 @@ aliases:
 
 ## 2.1 falter
 
+<!-- SHORT:falter -->
+
+
 **<span style="color:#4A1F7A">falter</span>** <span style="color:#4A1F7A">/ˈfɔːltə/</span>
 
 <span style="color:#7B3FB5">To lose strength or become less effective, often after a good start.</span>
@@ -43,9 +46,15 @@ aliases:
 <span style="color:#A066D3">If something falters that easily, what kind of thing was it to begin with?</span>
 
 
-<!-- SHORT:falter -->
+
+<div style="clear:both"></div>
 
 ## 2.2 brittle
+
+<!-- SHORT:brittle -->
+<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/201226-short-brittle.mp4" controls playsinline preload="metadata" style="width:200px !important;max-width:200px !important;border-radius:12px"></video></div>
+<!-- /SHORT -->
+
 
 **<span style="color:#14693A">brittle</span>** <span style="color:#14693A">/ˈbrɪtl/</span>
 
@@ -60,17 +69,21 @@ aliases:
 
 [▶ Hear it on YouGlish (UK)](https://youglish.com/pronounce/brittle/english/uk)
 
-<!-- SHORT:brittle -->
-<div style="display:flex;justify-content:center;margin:1rem 0"><video src="https://iressa8655.github.io/digital-garden/attachments/201226-short-brittle.mp4" controls playsinline preload="metadata" style="width:260px !important;max-width:260px !important;border-radius:12px"></video></div>
-<!-- /SHORT -->
 
 <span style="color:#3BAA6A">And when a model never reaches the standard at all?</span>
+
+<div style="clear:both"></div>
 
 ---
 
 # 3. One phrase
 
 ## 3.1 fall short of
+
+<!-- SHORT:fall short of -->
+<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/201226-short-fall-short-of.mp4" controls playsinline preload="metadata" style="width:200px !important;max-width:200px !important;border-radius:12px"></video></div>
+<!-- /SHORT -->
+
 
 **<span style="color:#7A5C00">fall short of</span>** <span style="color:#7A5C00">/fɔːl ʃɔːt əv/</span>
 
@@ -84,9 +97,8 @@ aliases:
 
 [▶ Hear it on YouGlish (UK)](https://youglish.com/pronounce/fall%20short%20of/english/uk)
 
-<!-- SHORT:fall short of -->
-<div style="display:flex;justify-content:center;margin:1rem 0"><video src="https://iressa8655.github.io/digital-garden/attachments/201226-short-fall-short-of.mp4" controls playsinline preload="metadata" style="width:260px !important;max-width:260px !important;border-radius:12px"></video></div>
-<!-- /SHORT -->
+
+<div style="clear:both"></div>
 
 ---
 
