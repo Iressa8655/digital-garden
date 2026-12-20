@@ -2,11 +2,13 @@
 title: "FDA cleared is not the same as proven"
 date: 2026-12-19
 tags: [medicine, clinical-ai, daily-growth]
-category: Medicine
+category: Medical Technology
+aliases:
+  - "Medicine/Daily Growth/FDA cleared is not the same as proven"
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
-<video src="https://iressa8655.github.io/digital-garden/attachments/191226-reel-FDA-cleared-not-proven.mp4" controls preload="none" width="260" style="border-radius:12px"></video>
+<video src="https://iressa8655.github.io/digital-garden/attachments/191226-reel-FDA-cleared-not-proven.mp4" controls preload="none" width="260" style="width:260px !important; max-width:260px !important; height:auto; border-radius:12px"></video>
 <div style="flex:1; min-width:240px">
 
 <span style="color:#0B4FA8">🎧</span> **<span style="color:#0B4FA8">The 18-minute podcast briefing</span>**

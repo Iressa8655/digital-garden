@@ -6,6 +6,8 @@ tags:
   - roi
   - moats
   - open-source
+aliases:
+  - "Ventures/AI hype versus real ROI"
 ---
 
 ![[attachments/banner-roi-v2.svg]]
@@ -39,7 +41,7 @@ Open-weight models now sit within a fraction of a point of the frontier on stand
 The consequence for startups is blunt. A company whose entire product is a thin layer over somebody else's model API has nothing a larger player cannot replicate, and the larger players have been steadily absorbing exactly those features into their own products. A very large share of that cohort is expected not to survive.
 
 > [!note] Why this matters on the investing side
-> This is the same commoditisation risk I wrote about in [[Ventures/How venture capital actually works|how venture capital actually works]], seen from the buyer's side instead of the investor's. The question "what happens to this company when the next frontier model ships" is the single highest-value question you can ask about an AI business, whether you are buying its product or its equity.
+> This is the same commoditisation risk I wrote about in [[Business/How venture capital actually works|how venture capital actually works]], seen from the buyer's side instead of the investor's. The question "what happens to this company when the next frontier model ships" is the single highest-value question you can ask about an AI business, whether you are buying its product or its equity.
 
 ## 3. The answer, build a moat
 
@@ -93,4 +95,4 @@ Three things stayed with me.
 
 *Speaker: Seena Rejal, Chief Commercial Officer, [NetMind.AI](https://netmind.ai/). Talk given at Oxbridge AI X, August 2026. Any errors in summary or interpretation are mine.*
 
-*Related* → [[Ventures/How venture capital actually works|How venture capital actually works]]
+*Related* → [[Business/How venture capital actually works|How venture capital actually works]]

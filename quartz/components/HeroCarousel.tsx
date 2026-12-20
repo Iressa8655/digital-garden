@@ -10,15 +10,15 @@ const SLIDES = [
   },
   {
     title: "AI hype versus real ROI",
-    href: "Ventures/AI-hype-versus-real-ROI",
+    href: "Business/AI-hype-versus-real-ROI",
     image: "attachments/banner-roi-photo.jpg",
-    tag: "Ventures",
+    tag: "Business",
   },
   {
     title: "How venture capital actually works",
-    href: "Ventures/How-venture-capital-actually-works",
+    href: "Business/How-venture-capital-actually-works",
     image: "attachments/banner-vc-photo.jpg",
-    tag: "Ventures",
+    tag: "Business",
   },
 ]
 

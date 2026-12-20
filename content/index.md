@@ -13,12 +13,13 @@ title: Iressa's Digital Garden
   </div>
 </div>
 
-## Five corners
+## Six corners
 
-- [[Medicine/index|Medicine]] — clinical practice, exam preparation, the bits I keep coming back to
-- [[Research/index|Research]] — the DPhil, fairness-aware models on health data, and the methods underneath
-- [[AI/index|AI]] — code, machine learning, what I'm currently learning (and how I'm being humbled by it)
-- [[Ventures/index|Ventures]] — scouting early-stage AI companies, and how that judgement actually gets made
-- [[Personal Development/index|Personal Development]] — learning, habits, the longer view
+- [[Medical Technology/index|Medical Technology]] — clinical practice, clinical AI, and the code underneath
+- [[Business/index|Business]] — a new company or idea a day, and how investing judgement actually gets made
+- [[Research/index|Research]] — research skills, papers worth reading, and research ideas
+- [[Sports/index|Sports]] — technique and training for the gym, badminton, swimming and running
+- [[Personal Development/index|Personal Development]] — learning, habits, poetry, the longer view
+- [[Biographies/index|Biographies]] — one remarkable person a day, their story, book and interviews
 
 If you came here from my [CV site](https://iressa8655.github.io/), welcome back. If you came here some other way, that one is over there too.

@@ -1,3 +1,9 @@
+---
+title: "PLAB 1"
+aliases:
+  - "Medicine/Everything (most of it) about PLAB/PLAB 1"
+---
+
 # My PLAB 1 Story
 
 So. You're thinking about PLAB 1. First of all, condolences. Secondly, pour yourself a cup of tea, because I'm going to walk you through how this actually went, which is possibly more useful than the airbrushed accounts you'll find elsewhere.

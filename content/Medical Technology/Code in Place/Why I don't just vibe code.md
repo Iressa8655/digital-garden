@@ -5,6 +5,8 @@ started: 2026-04-25
 source: Code in Place 2026, Week 1 reflection
 tags: [essay, code-in-place, ai, learning]
 target: personal website (GitHub Pages)
+aliases:
+  - "AI/Code in Place/Why I don't just vibe code"
 ---
 
 # Why I don't just vibe code

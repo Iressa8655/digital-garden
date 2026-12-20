@@ -10,11 +10,12 @@ const CV_URL = "https://iressas-refined-folio.lovable.app/"
 const SiteNav: QuartzComponent = ({ fileData, displayClass }: QuartzComponentProps) => {
   const baseDir = pathToRoot(fileData.slug!)
   const sections = [
-    { label: "Medicine", href: joinSegments(baseDir, "Medicine") + "/" },
+    { label: "Medical Technology", href: joinSegments(baseDir, "Medical-Technology") + "/" },
+    { label: "Business", href: joinSegments(baseDir, "Business") + "/" },
     { label: "Research", href: joinSegments(baseDir, "Research") + "/" },
-    { label: "AI", href: joinSegments(baseDir, "AI") + "/" },
-    { label: "Ventures", href: joinSegments(baseDir, "Ventures") + "/" },
+    { label: "Sports", href: joinSegments(baseDir, "Sports") + "/" },
     { label: "Personal Development", href: joinSegments(baseDir, "Personal-Development") + "/" },
+    { label: "Biographies", href: joinSegments(baseDir, "Biographies") + "/" },
   ]
 
   // mark the current section as active so it gets highlighted

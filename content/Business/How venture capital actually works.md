@@ -5,6 +5,8 @@ tags:
   - venture-capital
   - fund-economics
   - scouting
+aliases:
+  - "Ventures/How venture capital actually works"
 ---
 
 ![[attachments/banner-venture-v2.svg]]
@@ -193,4 +195,4 @@ A referral is not an investment decision, and I cannot promise an outcome. What 
 
 ---
 
-*Related* → [[Ventures/AI hype versus real ROI|AI hype versus real ROI]], on why the same commoditisation problem shows up inside large companies buying AI instead of building it.
+*Related* → [[Business/AI hype versus real ROI|AI hype versus real ROI]], on why the same commoditisation problem shows up inside large companies buying AI instead of building it.

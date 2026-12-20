@@ -1,8 +1,14 @@
 ---
-title: Ventures
+title: Business
+aliases:
+  - "Ventures/index"
 ---
 
-# Ventures
+# Business
+
+A new company or a new idea every day, with the founder's own talk or interview, plus longer notes from the investing side of the desk.
+
+## Earlier notes
 
 Notes from the investing side of the desk.
 
