@@ -24,17 +24,18 @@ export const sharedPageComponents: SharedLayout = {
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
     Component.FrontPage(),
+    Component.SectionFront(),
     Component.ConditionalRender({
       component: Component.Breadcrumbs(),
       condition: (page) => page.fileData.slug !== "index",
     }),
     Component.ConditionalRender({
       component: Component.ArticleTitle(),
-      condition: (page) => page.fileData.slug !== "index",
+      condition: (page) => !page.fileData.slug!.endsWith("index"),
     }),
     Component.ConditionalRender({
       component: Component.ContentMeta(),
-      condition: (page) => page.fileData.slug !== "index",
+      condition: (page) => !page.fileData.slug!.endsWith("index"),
     }),
     Component.TagList(),
   ],
@@ -45,7 +46,8 @@ export const defaultContentPageLayout: PageLayout = {
 
 // components for pages that display lists of pages  (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
-  beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle(), Component.ContentMeta()],
+  // section fronts show cover cards; the body repeats the title, so no ArticleTitle
+  beforeBody: [Component.Breadcrumbs(), Component.SectionFront()],
   left: [],
   right: [],
 }

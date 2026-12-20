@@ -19,7 +19,7 @@ const SECTIONS: [string, string][] = [
   ["Biographies", "One remarkable life a day"],
 ]
 
-type Post = {
+export type Post = {
   slug: string
   title: string
   section: string
@@ -73,7 +73,7 @@ function readRaw(file: QuartzPluginData): string {
   }
 }
 
-function collectPosts(allFiles: QuartzPluginData[]): Post[] {
+export function collectPosts(allFiles: QuartzPluginData[]): Post[] {
   const posts = allFiles
     .filter((f) => f.slug?.includes("/Daily-Growth/") && !f.slug.endsWith("/index"))
     .map((f) => {
@@ -97,7 +97,7 @@ function collectPosts(allFiles: QuartzPluginData[]): Post[] {
   )
 }
 
-function niceDate(iso: string): string {
+export function niceDate(iso: string): string {
   const d = new Date(iso)
   if (isNaN(d.getTime())) return ""
   return d.toLocaleDateString("en-GB", { day: "numeric", month: "short" }).toUpperCase()

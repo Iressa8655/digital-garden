@@ -26,6 +26,7 @@ import ConditionalRender from "./ConditionalRender"
 import SiteNav from "./SiteNav"
 import Masthead from "./Masthead"
 import FrontPage from "./FrontPage"
+import SectionFront from "./SectionFront"
 import HeroCarousel from "./HeroCarousel"
 
 export {
@@ -57,5 +58,6 @@ export {
   SiteNav,
   Masthead,
   FrontPage,
+  SectionFront,
   HeroCarousel,
 }
