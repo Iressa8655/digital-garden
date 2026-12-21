@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="340" fill="#ffffff"/>
+  <!-- ① gutted: a heart split in two after a lost match -->
+  <g transform="translate(20,20)">
+    <rect width="270" height="300" rx="14" fill="#E6EFFB"/>
+    <text x="135" y="38" text-anchor="middle" font-size="26" font-weight="bold" fill="#0B4FA8">① gutted</text>
+    <path d="M135 205 L70 140 C45 115 60 75 95 75 C115 75 128 88 135 100 C142 88 155 75 175 75 C210 75 225 115 200 140 Z" fill="#C9DCF5" stroke="#1A6FDB" stroke-width="5" stroke-linejoin="round"/>
+    <polyline points="135,100 124,128 146,150 128,178 135,205" fill="none" stroke="#0B4FA8" stroke-width="4" stroke-linejoin="round"/>
+    <text x="135" y="232" text-anchor="middle" font-size="16" fill="#555">1 – 0, last minute</text>
+    <text x="135" y="270" text-anchor="middle" font-size="18" fill="#0B4FA8">very disappointed, upset</text>
+  </g>
+  <!-- ② knackered: an almost empty battery -->
+  <g transform="translate(315,20)">
+    <rect width="270" height="300" rx="14" fill="#FFF1E3"/>
+    <text x="135" y="38" text-anchor="middle" font-size="26" font-weight="bold" fill="#9A4700">② knackered</text>
+    <rect x="60" y="100" width="140" height="80" rx="10" fill="#ffffff" stroke="#C65D00" stroke-width="5"/>
+    <rect x="200" y="125" width="14" height="30" rx="3" fill="#C65D00"/>
+    <rect x="70" y="110" width="22" height="60" rx="4" fill="#9A4700"/>
+    <text x="135" y="215" text-anchor="middle" font-size="16" fill="#555">after a night shift</text>
+    <text x="135" y="270" text-anchor="middle" font-size="18" fill="#9A4700">extremely tired</text>
+  </g>
+  <!-- ③ can't be bothered: a sofa and a pile of laundry left alone -->
+  <g transform="translate(610,20)">
+    <rect width="270" height="300" rx="14" fill="#F3ECFA"/>
+    <text x="135" y="38" text-anchor="middle" font-size="24" font-weight="bold" fill="#4A1F7A">③ can't be bothered</text>
+    <path d="M40 160 L40 120 Q40 105 55 105 L150 105 Q165 105 165 120 L165 160" fill="none" stroke="#7B3FB5" stroke-width="5"/>
+    <rect x="30" y="150" width="145" height="35" rx="8" fill="#E4D5F3" stroke="#7B3FB5" stroke-width="5"/>
+    <line x1="45" y1="185" x2="45" y2="200" stroke="#7B3FB5" stroke-width="5"/>
+    <line x1="160" y1="185" x2="160" y2="200" stroke="#7B3FB5" stroke-width="5"/>
+    <path d="M195 200 Q190 175 205 168 Q215 150 232 165 Q250 170 245 200 Z" fill="#ffffff" stroke="#4A1F7A" stroke-width="4"/>
+    <text x="222" y="150" text-anchor="middle" font-size="22" fill="#4A1F7A">?</text>
+    <text x="135" y="232" text-anchor="middle" font-size="16" fill="#555">the washing can wait</text>
+    <text x="135" y="270" text-anchor="middle" font-size="18" fill="#4A1F7A">too lazy to make the effort</text>
+  </g>
+</svg>
