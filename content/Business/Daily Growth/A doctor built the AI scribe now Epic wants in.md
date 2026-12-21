@@ -4,7 +4,7 @@ date: 2026-12-21
 tags: [business, health-ai, daily-growth, ambient-scribe, abridge]
 category: Business
 cover: 211226-cover-biz.png
-description: "A cardiologist built Abridge into a \$5.3 billion AI scribe company. Now Epic has its own. A guided reading of the founder's story and the risk."
+description: "A cardiologist built Abridge into an AI scribe company worth 5.3 billion dollars. Now Epic has its own. A guided reading of the founder's story and the risk."
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
