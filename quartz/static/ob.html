@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Opening Obsidian…</title>
+<meta name="robots" content="noindex">
+<script>
+// Turns ?f=<vault path>&b=<block id> into an obsidian:// link, so a link
+// clicked in VS Code chat opens the note straight in Obsidian.
+var q = new URLSearchParams(location.search);
+var f = q.get("f") || "";
+var b = q.get("b");
+var v = "Iressa%27s%20note";
+var u = b
+  ? "obsidian://adv-uri?vault=" + v + "&filepath=" + encodeURIComponent(f + ".md") + "&block=" + encodeURIComponent(b)
+  : "obsidian://open?vault=" + v + "&file=" + encodeURIComponent(f);
+location.href = u;
+setTimeout(function () { window.close(); }, 1500);
+</script></head>
+<body style="font-family:sans-serif;padding:2rem">Opening in Obsidian… you can close this tab.</body></html>
