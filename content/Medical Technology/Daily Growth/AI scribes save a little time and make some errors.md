@@ -8,7 +8,7 @@ description: "An AI that listens to the visit and writes the notes. What the fir
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
-<video src="https://iressa8655.github.io/digital-garden/attachments/211226-reel-medtech.mp4" controls preload="none" width="260"></video>
+<iframe src="https://www.instagram.com/reel/DhMvsT2lEnQ/embed" title="47-second reel on Instagram" width="300" height="540" style="width:300px; height:540px; border:0; border-radius:12px; background:white" scrolling="no" allowtransparency="true" allow="encrypted-media" loading="lazy"></iframe>
 <div style="flex:1; min-width:240px">
 
 <span style="color:#0B4FA8">📱</span> **<span style="color:#0B4FA8">The 47-second reel is on the left.</span>**
