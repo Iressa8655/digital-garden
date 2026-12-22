@@ -9,6 +9,9 @@ import { QuartzPluginData } from "../../plugins/vfile"
 import { ComponentChildren } from "preact"
 import { concatenateResources } from "../../util/resources"
 import { trieFromAllFiles } from "../../util/ctx"
+import { SectionCards } from "../SectionCards"
+// @ts-ignore
+import sectionCardsScript from "../scripts/sectionCards.inline"
 
 interface FolderContentOptions {
   /**
@@ -102,6 +105,19 @@ export default ((opts?: Partial<FolderContentOptions>) => {
         : htmlToJsx(fileData.filePath!, tree)
     ) as ComponentChildren
 
+    // Folders that opt in with `layout: cards` get cover cards instead of
+    // the default list (no duplicate listing, no tag pills).
+    if (fileData.frontmatter?.layout === "cards") {
+      const hasBody = (tree as Root).children.length > 0
+      return (
+        <div class="popover-hint">
+          <h1 class="sc-heading">{fileData.frontmatter?.title}</h1>
+          {hasBody && <article class={`sc-intro ${classes}`}>{content}</article>}
+          <SectionCards fileData={fileData} pages={allPagesInFolder} />
+        </div>
+      )
+    }
+
     return (
       <div class="popover-hint">
         <article class={classes}>{content}</article>
@@ -122,5 +138,6 @@ export default ((opts?: Partial<FolderContentOptions>) => {
   }
 
   FolderContent.css = concatenateResources(style, PageList.css)
+  FolderContent.afterDOMLoaded = sectionCardsScript
   return FolderContent
 }) satisfies QuartzComponentConstructor

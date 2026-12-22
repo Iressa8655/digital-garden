@@ -28,6 +28,12 @@ import Masthead from "./Masthead"
 import FrontPage from "./FrontPage"
 import SectionFront from "./SectionFront"
 import HeroCarousel from "./HeroCarousel"
+import {
+  ArticleMetaLine,
+  ArticleReel,
+  ArticleMobileContents,
+  ArticleTagList,
+} from "./ArticleParts"
 
 export {
   ArticleTitle,
@@ -60,4 +66,8 @@ export {
   FrontPage,
   SectionFront,
   HeroCarousel,
+  ArticleMetaLine,
+  ArticleReel,
+  ArticleMobileContents,
+  ArticleTagList,
 }

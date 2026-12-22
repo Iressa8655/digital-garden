@@ -1,8 +1,13 @@
 ---
 title: Daily Growth, Medicine
+layout: cards
+description: "One MRCS Part A question a day. Watch the 60-second reel, then read the full explanation."
+follow:
+  YouTube: https://www.youtube.com/@hhealthmed
+  Instagram: https://www.instagram.com/hhealth.med/
+  Threads: https://www.threads.com/@hhealth.med
+  Facebook: https://www.facebook.com/1567838113071478
+filters: [Anatomy, Physiology, Pathology, Principles of surgery]
 ---
 
-One MRCS topic a day, in depth, with a short reel and the original guideline sentences on the page. Full readings are for members.
-
-- 2026-12-22 · [[Medicine/Daily Growth/Which nerve fails after a mid-shaft humerus fracture|Which nerve fails after a mid-shaft humerus fracture]]
-- 2026-12-21 · [[Medicine/Daily Growth/Acute appendicitis from belly button to theatre|Acute appendicitis, from belly button to theatre]]
+One MRCS Part A question a day. Watch the 60-second reel, then read the full explanation.

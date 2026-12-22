@@ -5,52 +5,29 @@ tags: [medicine, mrcs, mrcs/part-a/applied-basic-science/upper-limb-nerves, radi
 category: Medicine
 cover: 221226-cover-med.png
 members: true
+part: Part A
+area: Anatomy
+topic: Upper limb
+reel: 221226-ex76-reel.mp4
+quiz:
+  stem: "A 67-year-old woman is brought to the Emergency department having fallen on her left arm. There is an obvious clinical deformity and X-ray demonstrates a mid-shaft fracture of the humerus. She has lost the ability to extend the left wrist joint. Which nerve has most likely been damaged with the fracture?"
+  options: [Axillary nerve, Median nerve, Musculocutaneous nerve, Radial nerve, Ulnar nerve]
+  hint: "Two clues do the work. Where is the fracture, and which movement is lost?"
+  answer: D
+  why: "The radial nerve lies in the radial groove on the back of the humeral shaft, and it supplies the muscles that extend the wrist."
 description: "Official MRCS sample question 76, worked through: why a mid-shaft humerus fracture with wrist drop points to the radial nerve."
 ---
 
-<div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
-<video src="https://iressa8655.github.io/digital-garden/attachments/221226-ex76-reel.mp4" controls preload="none" width="260" style="width:260px !important; max-width:260px !important; height:auto; border-radius:12px"></video>
-<div style="flex:1; min-width:240px">
+# 1. The official question
 
-📱 **The 56-second reel is on the left.**
-
-It reads the official question aloud, counts down from five, and then shows the answer on the anatomy.
-
-</div>
-</div>
-
----
-
-# 1. The question
-
-Let's open the official guide to the Intercollegiate MRCS examination at page 14.
-This is the sample single best answer question the guide itself uses ([MRCS content guide, p.14](https://rcpsg.ac.uk/sites/default/files/2025-04/MRCS%20content%20guide.pdf#page=14)).
-
-> **76.** A 67-year-old woman is brought to the Emergency department having fallen on her left arm. There is an obvious clinical deformity and X-ray demonstrates a mid-shaft fracture of the humerus. She has lost the ability to extend the left wrist joint. Which nerve has most likely been damaged with the fracture?
->
-> **A** Axillary nerve  
-> **B** Median nerve  
-> **C** Musculocutaneous nerve  
-> **D** Radial nerve  
-> **E** Ulnar nerve
-
-Pick your answer now, before you scroll.
-Two clues do the work.
-*Where* is the fracture, and *which movement* is lost?
-
-<details>
-<summary><b>Show the answer</b></summary>
-
-**D. Radial nerve.**
-The guide states it directly: "In the example below, the answer is D" ([MRCS content guide, p.14](https://rcpsg.ac.uk/sites/default/files/2025-04/MRCS%20content%20guide.pdf#page=14)).
+The question beside the reel is sample question 76, taken word for word from the official guide to the Intercollegiate MRCS examination at page 14 ([MRCS content guide, p.14](https://rcpsg.ac.uk/sites/default/files/2025-04/MRCS%20content%20guide.pdf#page=14)).
+The guide gives the answer itself: "In the example below, the answer is D".
 
 ![[attachments/221226-ex76-official-question.png|560]]  
 <span style="color:grey">Source: Intercollegiate Committee for Basic Surgical Examinations, Guide to the Intercollegiate MRCS Examination (2021), p.14. Highlights added.</span>
 
-</details>
-
-Open the answer when you have chosen.
-Then the real question is why a break in the middle of the arm reaches one nerve and spares the others.
+So the answer is D, the radial nerve.
+The real question is why a break in the middle of the arm reaches one nerve and spares the others.
 
 ---
 

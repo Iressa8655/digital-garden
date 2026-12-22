@@ -5,6 +5,9 @@ tags: [medicine, mrcs, surgery, appendicitis, alvarado-score, daily-growth]
 category: Medicine
 cover: 211226-cover-med.png
 members: true
+part: Part A
+area: Principles of surgery
+topic: Acute abdomen
 description: "How appendicitis presents, how the Alvarado score works and what it cannot do, and when antibiotics can replace the operation."
 ---
 

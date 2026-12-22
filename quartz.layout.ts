@@ -33,13 +33,13 @@ export const defaultContentPageLayout: PageLayout = {
       component: Component.ArticleTitle(),
       condition: (page) => !page.fileData.slug!.endsWith("index"),
     }),
-    Component.ConditionalRender({
-      component: Component.ContentMeta(),
-      condition: (page) => !page.fileData.slug!.endsWith("index"),
-    }),
-    Component.TagList(),
+    // one grey meta line, a phone-only Contents, then the reel + quiz;
+    // the full tag list moves to the end of the article (2026-12-22)
+    Component.ArticleMetaLine(),
+    Component.ArticleMobileContents(),
+    Component.ArticleReel(),
   ],
-  afterBody: [Component.Backlinks()],
+  afterBody: [Component.ArticleTagList(), Component.Backlinks()],
   left: [],
   right: [Component.DesktopOnly(Component.TableOfContents())],
 }
