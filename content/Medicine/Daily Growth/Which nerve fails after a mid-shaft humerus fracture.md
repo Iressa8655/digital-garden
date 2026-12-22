@@ -15,25 +15,28 @@ quiz:
   hint: "Two clues do the work. Where is the fracture, and which movement is lost?"
   answer: D
   why: "The radial nerve lies in the radial groove on the back of the humeral shaft, and it supplies the muscles that extend the wrist."
-description: "Official MRCS sample question 76, worked through: why a mid-shaft humerus fracture with wrist drop points to the radial nerve."
+description: "Official MRCS sample question 76, worked through: why a mid-shaft humerus fracture with a lost wrist movement points to one nerve."
 ---
 
 # 1. The official question
 
 The question beside the reel is sample question 76, taken word for word from the official guide to the Intercollegiate MRCS examination at page 14 ([MRCS content guide, p.14](https://rcpsg.ac.uk/sites/default/files/2025-04/MRCS%20content%20guide.pdf#page=14)).
-The guide gives the answer itself: "In the example below, the answer is D".
+Try it first, then open the official answer.
 
-![[attachments/221226-ex76-official-question.png|560]]  
-<span style="color:grey">Source: Intercollegiate Committee for Basic Surgical Examinations, Guide to the Intercollegiate MRCS Examination (2021), p.14. Highlights added.</span>
+> [!success]- Show the official answer
+> The guide gives the answer itself: "In the example below, the answer is D".
+> So the answer is D, the radial nerve.
+>
+> ![[attachments/221226-ex76-official-question.png|560]]
+> <span style="color:grey">Source: Intercollegiate Committee for Basic Surgical Examinations, Guide to the Intercollegiate MRCS Examination (2021), p.14. Highlights added.</span>
 
-So the answer is D, the radial nerve.
 The real question is why a break in the middle of the arm reaches one nerve and spares the others.
 
 ---
 
 ---
 
-# 2. Why the radial nerve
+# 2. Why this nerve, step by step
 
 ## 2.1 The nerve lies on the bone
 
