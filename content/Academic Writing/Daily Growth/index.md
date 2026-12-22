@@ -1,7 +1,7 @@
 ---
 title: Daily Growth, Academic Writing
+layout: cards
+description: "One IELTS-style piece a day, Task 1 or Task 2. Read the model answer, then take apart its plan, words and sentence patterns."
 ---
 
-One strong IELTS-style piece a day, Task 1 or Task 2, taken apart into format, vocabulary and sentence patterns. Every model answer is our own.
-
-- 2026-12-21 · [[Academic Writing/Daily Growth/A Band 8 Plan for the Ageing Population Essay|A Band 8 Plan for the Ageing Population Essay]]
+One IELTS-style piece a day, Task 1 or Task 2. Read the model answer, then take apart its plan, words and sentence patterns.

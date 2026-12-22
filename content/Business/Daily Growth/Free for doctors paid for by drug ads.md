@@ -4,6 +4,7 @@ date: 2026-12-20
 tags: [business, health-ai, daily-growth, business-model, openevidence]
 category: Business
 cover: 201226-cover-business.png
+description: "OpenEvidence gives doctors an AI answer engine for free and earns from drug advertising. How the model works, in the founder's own words, and what it leaves open."
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

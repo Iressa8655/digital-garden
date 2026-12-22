@@ -4,6 +4,8 @@ date: 2026-12-20
 tags: [research, methods, prediction-models, calibration, daily-growth]
 category: Research
 cover: 201226-cover-research.png
+topic: Prediction models
+description: "A guided reading of Van Calster and colleagues on calibration, and why a model with a high AUC can still tell patients the wrong risk."
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

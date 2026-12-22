@@ -2,10 +2,13 @@
 title: Daily Growth, Medical Technology
 aliases:
   - "Medicine/Daily Growth/index"
+layout: cards
+description: "One clinical AI story a day, checked against the evidence. Watch the 60-second reel, then read the full guided reading."
+follow:
+  YouTube: https://www.youtube.com/@hhealthai
+  Instagram: https://www.instagram.com/hhealthai/
+  Threads: https://www.threads.com/@hhealthai
+  Facebook: https://www.facebook.com/1519616377902371
 ---
 
-One short, evidence-first summary a day on medicine and clinical AI, each with a 60-second reel and a podcast briefing.
-
-- 2026-12-21 · [[Medical Technology/Daily Growth/AI scribes save a little time and make some errors|AI scribes save a little time, and make some errors]]
-- 2026-12-20 · [[Medical Technology/Daily Growth/Medical AI aces the exam then fails one trick|Medical AI aces the exam, then fails one trick]]
-- 2026-12-19 · [[Medical Technology/Daily Growth/FDA cleared is not the same as proven|FDA cleared is not the same as proven]]
+One clinical AI story a day, checked against the evidence. Watch the 60-second reel, then read the full guided reading.

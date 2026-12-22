@@ -5,6 +5,8 @@ tags: [english, daily-growth, vocabulary, british-english]
 category: English
 aliases:
   - English/Daily-Growth/At-face-value
+cover: 201226-english-three-words.svg
+description: "Two words and one phrase you will hear all the time in Britain, each with its meaning, how to say it, an example and a Short."
 ---
 
 Two words and one phrase you will hear all the time in Britain.  

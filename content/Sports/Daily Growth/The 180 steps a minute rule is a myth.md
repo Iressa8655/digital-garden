@@ -4,6 +4,9 @@ date: 2026-12-20
 tags: [sports, running, cadence, daily-growth]
 category: Sports
 cover: 201226-cover-sports.png
+area: Running
+topic: Cadence
+description: "Where the famous 180 steps a minute came from, and what one coaching video and two papers say about your own running cadence."
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

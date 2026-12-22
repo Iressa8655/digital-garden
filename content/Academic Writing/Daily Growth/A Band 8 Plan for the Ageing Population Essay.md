@@ -6,6 +6,8 @@ category: Academic Writing
 cover: 211226-cover-aw.png
 members: true
 description: "An IELTS Task 2 opinion essay on people living longer, taken apart into a four-paragraph plan, five key words and three reusable sentence patterns."
+part: Task 2
+topic: Opinion essay
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

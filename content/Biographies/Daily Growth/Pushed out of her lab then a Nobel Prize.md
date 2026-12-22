@@ -4,6 +4,7 @@ date: 2026-12-20
 tags: [biographies, daily-growth, science, mrna]
 category: Biographies
 cover: 201226-cover-bio.png
+description: "Katalin Karikó read through her memoir Breaking Through: years of rejection, one stubborn molecule and a Nobel Prize."
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

@@ -5,6 +5,7 @@ tags: [personal-development, winter-solstice, rest, poetry, rossetti, daily-grow
 category: Personal Development
 cover: 211226-cover-pd.png
 description: "A slow, stanza-by-stanza reading of Christina Rossetti's In the Bleak Midwinter on the shortest day of the year."
+topic: Rest
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

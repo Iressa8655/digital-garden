@@ -1,8 +1,10 @@
 ---
 title: Daily Growth, Business
+layout: cards
+description: "One new company or idea a day, in the founder's own words. Watch the 60-second reel, then read the full story."
+follow:
+  YouTube: https://www.youtube.com/@hhealthai
+  Instagram: https://www.instagram.com/hhealthai/
 ---
 
-One new company or new idea a day, told through the founder's own talk or interview, each with a 60-second reel.
-
-- 2026-12-21 · [[Business/Daily Growth/A doctor built the AI scribe now Epic wants in|A doctor built the AI scribe, now Epic wants in]]
-- 2026-12-20 · [[Business/Daily Growth/Free for doctors paid for by drug ads|Free for doctors, paid for by drug ads]]
+One new company or idea a day, in the founder's own words. Watch the 60-second reel, then read the full story.

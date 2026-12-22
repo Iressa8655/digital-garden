@@ -5,6 +5,7 @@ tags: [research, methods, randomised-trials, consort, daily-growth]
 category: Research
 cover: 211226-cover-res.png
 description: "Walk down the boxes of a real trial's CONSORT diagram, from 313 interested doctors to 238 randomised, and learn where missing people hide."
+topic: Randomised trials
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

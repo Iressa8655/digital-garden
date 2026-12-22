@@ -6,6 +6,8 @@ category: Medical Technology
 aliases:
   - "Medicine/Daily Growth/FDA cleared is not the same as proven"
 cover: 191226-cover-medtech.png
+topic: Regulation
+description: "More than a thousand AI devices now carry FDA clearance. What that label does and does not tell you about how well they work."
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

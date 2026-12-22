@@ -1,8 +1,7 @@
 ---
 title: Daily Growth, Personal Development
+layout: cards
+description: "One short reading a day on the mind, reflection and inner growth. Watch the 60-second reel, then read slowly."
 ---
 
-One short, evidence-first guided reading a day on the mind, reflection and inner growth, each with a 60-second reel.
-
-- 2026-12-21 · [[Personal Development/Daily Growth/Rest on the shortest day|Rest on the shortest day]]
-- 2026-12-20 · [[Personal Development/Daily Growth/A wandering mind and the daffodils|A wandering mind and the daffodils]]
+One short reading a day on the mind, reflection and inner growth. Watch the 60-second reel, then read slowly.

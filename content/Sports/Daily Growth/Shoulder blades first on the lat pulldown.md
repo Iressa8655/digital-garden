@@ -5,6 +5,8 @@ tags: [sports, gym, back, lat-pulldown, daily-growth]
 category: Sports
 cover: 211226-cover-spo.png
 description: "Back day. A guided look at lat pulldown technique from three coaches' videos and two lab studies, from the grip to the slow way back up."
+area: Gym
+topic: Back
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

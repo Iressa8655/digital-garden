@@ -5,6 +5,7 @@ tags: [medicine, clinical-ai, daily-growth, ai-scribes]
 category: Medical Technology
 cover: 211226-cover-medtech.png
 description: "An AI that listens to the visit and writes the notes. What the first randomised trial and a new Norwegian study found."
+topic: AI scribes
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

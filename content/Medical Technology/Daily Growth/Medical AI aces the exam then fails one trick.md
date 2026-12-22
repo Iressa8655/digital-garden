@@ -4,6 +4,8 @@ date: 2026-12-20
 tags: [medicine, clinical-ai, daily-growth, reasoning]
 category: Medical Technology
 cover: 201226-cover-medtech.png
+topic: Clinical reasoning
+description: "Frontier AI models score highly on medical exams. A guided reading of what happens when a question changes shape, information goes missing or the case shifts."
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">

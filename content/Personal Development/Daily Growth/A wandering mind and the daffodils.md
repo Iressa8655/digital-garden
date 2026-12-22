@@ -4,6 +4,8 @@ date: 2026-12-20
 tags: [personal-development, mind-wandering, attention, poetry, daily-growth]
 category: Personal Development
 cover: 201226-cover-pd.png
+topic: Attention
+description: "Wordsworth's daffodils beside a Science paper on mind-wandering, read slowly, on where our attention goes and how it feels."
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
