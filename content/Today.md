@@ -6,6 +6,10 @@ title: Today
 
 One short guided reading a day in each section, each with a 60-second reel. Newest first.
 
+## 22 December 2026
+
+- 🩻 **Medicine.** ![[attachments/221226-cover-med.png|160]] [[Medicine/Daily Growth/Which nerve fails after a mid-shaft humerus fracture|Which nerve fails after a mid-shaft humerus fracture]]
+
 ## 21 December 2026
 
 - 🩺 **Medical Technology.** ![[attachments/211226-cover-medtech.png|160]] [[Medical Technology/Daily Growth/AI scribes save a little time and make some errors|AI scribes save a little time, and make some errors]]
