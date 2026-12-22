@@ -8,9 +8,12 @@ var q = new URLSearchParams(location.search);
 var f = q.get("f") || "";
 var b = q.get("b");
 var v = "Iressa%27s%20note";
+// 2026-12-22, always open in a NEW tab, so the note she is reading is
+// never replaced (adv-uri uses openmode, obsidian://open uses paneType).
+var hasExt = /\.[A-Za-z0-9]{2,5}$/.test(f);
 var u = b
-  ? "obsidian://adv-uri?vault=" + v + "&filepath=" + encodeURIComponent(f + ".md") + "&block=" + encodeURIComponent(b)
-  : "obsidian://open?vault=" + v + "&file=" + encodeURIComponent(f);
+  ? "obsidian://adv-uri?vault=" + v + "&filepath=" + encodeURIComponent(hasExt ? f : f + ".md") + "&block=" + encodeURIComponent(b) + "&openmode=tab"
+  : "obsidian://open?vault=" + v + "&file=" + encodeURIComponent(f) + "&paneType=tab";
 location.href = u;
 setTimeout(function () { window.close(); }, 1500);
 </script></head>
