@@ -13,18 +13,11 @@ reel: 231226-one-trial-two-scribes.mp4
 topic: AI scribes
 ---
 
-<div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
-<video src="https://iressa8655.github.io/digital-garden/attachments/231226-one-trial-two-scribes.mp4" controls preload="none" width="260"></video>
-<div style="flex:1; min-width:240px">
-
 **<span style="color:#0B4FA8">AI scribes, from trial to ward · Episode 2 of 6.</span>**
 
 <span style="color:#1A6FDB">The reel walks through the trial design in under a minute.</span>
 
 <span style="color:#3F8AE8">Previous episode:</span> [AI scribes save a little time, and make some errors](https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growth/AI-scribes-save-a-little-time-and-make-some-errors)<span style="color:#3F8AE8">. Next: Great Ormond Street and the NHS trial.</span>
-
-</div>
-</div>
 
 ---
 

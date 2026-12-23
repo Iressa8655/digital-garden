@@ -11,18 +11,11 @@ author: James Clear
 status: hold
 ---
 
-<div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
-<video src="https://iressa8655.github.io/digital-garden/attachments/231226-atomic-habits.mp4" controls preload="none" width="260"></video>
-<div style="flex:1; min-width:240px">
-
 <span style="color:#4A1F7A">📚</span> **<span style="color:#4A1F7A">James Clear, Atomic Habits</span>** <span style="color:#4A1F7A">(Cornerstone, 2018)</span>
 
 <span style="color:#7B3FB5">Book 1 of our reading list. One idea from chapter 1, the two sentences that carry it, and how to use it tonight.</span>
 
 <span style="color:#A066D3">📱 The 60-second reel is on the left.</span>
-
-</div>
-</div>
 
 ---
 

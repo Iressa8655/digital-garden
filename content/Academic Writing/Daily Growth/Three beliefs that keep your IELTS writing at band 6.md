@@ -11,10 +11,6 @@ topic: The Key to IELTS Writing, section 1.2
 reel: 231226-aw-key-to-ielts-1-2.mp4
 ---
 
-<div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
-<video src="https://iressa8655.github.io/digital-garden/attachments/231226-aw-key-to-ielts-1-2.mp4" controls preload="none" width="260"></video>
-<div style="flex:1; min-width:240px">
-
 ✍️ **Today's section**
 
 *The Key to IELTS Writing* by Pauline Cullen (Cullen Education, 2020), section 1.2, "How and why you may be practising band 6: Coherence and cohesion", pages 10 to 11.
@@ -25,9 +21,6 @@ Today the book asks why so many writers stay there, and answers with three belie
 The book may not be copied, so this page quotes two short lines with their page and explains the rest in our own words.
 
 📱 The 60-second reel is on the left.
-
-</div>
-</div>
 
 ---
 

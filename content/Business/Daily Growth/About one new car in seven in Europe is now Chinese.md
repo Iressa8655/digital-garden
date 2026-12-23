@@ -9,20 +9,15 @@ reel: 231226-chinese-cars-one-in-seven.mp4
 topic: Chinese car brands in Europe
 ---
 
-<div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
-<video src="https://iressa8655.github.io/digital-garden/attachments/231226-chinese-cars-one-in-seven.mp4" controls preload="none" width="260"></video>
-<div style="flex:1; min-width:240px">
-
-**<span style="color:#0B4FA8">The 60-second reel is on the left.</span>**
-
-<span style="color:#1A6FDB">Story picked from The Economist, World in Brief, 22 December 2026 (</span>[economist.com](https://www.economist.com/)<span style="color:#1A6FDB">). Everything below is rebuilt from the primary data, in our own words.</span>
-
-</div>
-</div>
+<span style="color:#1A6FDB">Story from The Economist, World in Brief, 22 December 2026: "Dataforce, a research firm, said that Chinese brands took almost 14% of Europe’s car market in November, their second-highest ever." Read the full brief at </span>[The Economist](https://www.economist.com/interactive/briefing/2026/12/03/china-is-defying-the-laws-of-economics-to-manufacture-ever-more)<span style="color:#1A6FDB">. Everything below is rebuilt from the primary data, in our own words.</span>
 
 ---
 
 # 1. A number that sounds impossible
+
+![[attachments/231226-photo-byd-showroom-berlin.jpg|640]]
+<span style="color:grey">BYD store, Berlin. Photo: Matti Blume, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BYD,_Westlight,_Berlin_(P1031497).jpg)</span>
+
 
 <span style="color:#0B4FA8">Five years ago, Chinese car brands barely cleared 1% of Europe's new-car market (</span>[Briefs, citing Dataforce](https://www.briefs.co/news/chinese-brands-double-their-share-of-european-car-registrati/#:~:text=barely%20cleared%201%25)<span style="color:#0B4FA8">).</span>
 <span style="color:#0B4FA8">In September 2026 they set a record of 14.5% of registrations in a single month.</span>
@@ -39,6 +34,13 @@ topic: Chinese car brands in Europe
 ---
 
 # 2. Who counts
+
+![[attachments/231226-photo-mg4-germany.jpg|640]]
+<span style="color:grey">MG4 Electric in Radolfzell, Germany. Photo: JoachimKohler-HB, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MG4_Electric_in_Radolfzell_(2025).jpg)</span>
+
+![[attachments/231226-photo-jaecoo-7.jpg|640]]
+<span style="color:grey">Jaecoo 7, a Chery brand. Photo: Harvey Bold, CC0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2025_Jaecoo_7_Luxury_-_1598cc_1.6_(150PS)_Petrol_-_Silver_-_02-2025,_Front.jpg)</span>
+
 
 <span style="color:#9A4700">Let's open the industry's own table.</span>
 <span style="color:#9A4700">ACEA, the European carmakers' association, publishes registrations by manufacturer every month; the November 2026 release came out on 22 December (</span>[ACEA PDF](https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf)<span style="color:#9A4700">).</span>
@@ -66,6 +68,10 @@ topic: Chinese car brands in Europe
 
 ## 3.1 Tariffs that missed
 
+![[attachments/231226-photo-berlaymont-brussels.jpg|640]]
+<span style="color:grey">The Berlaymont, European Commission, Brussels. Photo: Superbass, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2022-05-12-Berlaymont_building-8831.jpg)</span>
+
+
 <span style="color:#14693A">You might think the EU's tariffs would have stopped this.</span>
 <span style="color:#14693A">In October 2024 the European Commission imposed definitive duties on Chinese battery-electric cars for five years: 17.0% on BYD, 18.8% on Geely, 35.3% on SAIC and on any company that did not cooperate (</span>[European Commission, 29 Oct 2024](https://ec.europa.eu/commission/presscorner/detail/en/ip_24_5589#:~:text=BYD%3A%2017.0%25)<span style="color:#14693A">).</span>
 
@@ -79,6 +85,13 @@ topic: Chinese car brands in Europe
 <span style="color:#3BAA6A">The duties cover battery-electric cars only.</span>
 
 ## 3.2 Growth on hybrids
+
+![[attachments/231226-photo-byd-seal-munich.jpg|640]]
+<span style="color:grey">BYD Seal at IAA Munich 2023. Photo: Alexander-93, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BYD_Seal_IAA_2023_1X7A0501.jpg)</span>
+
+![[attachments/231226-photo-tesla-model-y.jpg|640]]
+<span style="color:grey">Tesla Model Y. Photo: Jan Ainali, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tesla-Model-Y-Long-Range-Dual-front-left.jpg)</span>
+
 
 <span style="color:#0A5E63">Bloomberg's report of the August record carried the explanation in its headline: "Chinese Car Brands Hit Record European Share on Hybrid Sales" (</span>[Bloomberg, 23 Sep 2026](https://news.bgov.com/international-trade/chinese-car-brands-hit-record-european-share-on-hybrid-sales-1)<span style="color:#0A5E63">).</span>
 <span style="color:#0A5E63">Plug-in hybrids and petrol-electric hybrids are not covered by the 2024 duties, and ACEA's own release notes that electrified cars are "benefiting from demand-side incentives, an expanding range of models and increasing market competition" (</span>[ACEA, page 1](https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf)<span style="color:#0A5E63">).</span>
@@ -94,6 +107,10 @@ topic: Chinese car brands in Europe
 # 4. What it means
 
 ## 4.1 For a European carmaker
+
+![[attachments/231226-photo-vw-wolfsburg-plant.jpg|640]]
+<span style="color:grey">Volkswagen plant, Wolfsburg. Photo: Jorge Franganillo, CC BY 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wolfsburg_Volkswagen_Plant.jpg)</span>
+
 
 <span style="color:#7A5C00">Look at the first row of the same table.</span>
 <span style="color:#7A5C00">Volkswagen Group's share fell from 27.8% in November 2025 to 24.8% in November 2026, three points in twelve months, while the whole market grew.</span>
@@ -125,7 +142,7 @@ topic: Chinese car brands in Europe
 - <span style="color:#7B3FB5">European Commission. EU imposes duties on unfairly subsidised electric vehicles from China while discussions on price undertakings continue. 29 October 2024.</span> [IP/24/5589](https://ec.europa.eu/commission/presscorner/detail/en/ip_24_5589)<span style="color:#7B3FB5">.</span>
 - <span style="color:#A066D3">Briefs, reporting Dataforce quarterly figures.</span> [Chinese brands double their share of European car registrations](https://www.briefs.co/news/chinese-brands-double-their-share-of-european-car-registrati/)<span style="color:#A066D3">.</span>
 - <span style="color:#4A1F7A">Bloomberg. Chinese Car Brands Hit Record European Share on Hybrid Sales. 23 September 2026.</span> [Bloomberg Government](https://news.bgov.com/international-trade/chinese-car-brands-hit-record-european-share-on-hybrid-sales-1) <span style="color:#4A1F7A">(paywalled; only the first paragraph was read).</span>
-- <span style="color:#7B3FB5">Story picked from The Economist, World in Brief, 22 December 2026.</span> [economist.com](https://www.economist.com/)<span style="color:#7B3FB5">. No Economist text or images are used.</span>
+- <span style="color:#7B3FB5">Story from The Economist, World in Brief, 22 December 2026.</span> [Read the full brief at The Economist](https://www.economist.com/interactive/briefing/2026/12/03/china-is-defying-the-laws-of-economics-to-manufacture-ever-more)<span style="color:#7B3FB5">. No Economist text or images are used.</span>
 
 ---
 

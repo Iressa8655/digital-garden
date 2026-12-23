@@ -11,16 +11,7 @@ topic: Glutes and legs
 status: hold
 ---
 
-<div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
-<video src="https://iressa8655.github.io/digital-garden/attachments/231226-squat-depth.mp4" controls preload="none" width="260"></video>
-<div style="flex:1; min-width:240px">
-
-<span style="color:#0B4FA8">📱</span> **<span style="color:#0B4FA8">The 60-second reel is on the left.</span>**
-
-<span style="color:#1A6FDB">Tuesday is glutes and legs. Today's guided reading follows one coaching video and two studies on one question: should your knees pass your toes when you squat?</span>
-
-</div>
-</div>
+<span style="color:#0B4FA8">📱</span> <span style="color:#1A6FDB">Tuesday is glutes and legs. Today's guided reading follows one coaching video and two studies on one question: should your knees pass your toes when you squat?</span>
 
 ---
 

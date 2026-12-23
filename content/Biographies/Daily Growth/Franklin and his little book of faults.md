@@ -11,10 +11,6 @@ book: The Autobiography of Benjamin Franklin
 status: hold
 ---
 
-<div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
-<video src="https://iressa8655.github.io/digital-garden/attachments/231226-franklin.mp4" controls preload="none" width="260"></video>
-<div style="flex:1; min-width:240px">
-
 <span style="color:#3D1755">📖</span> **<span style="color:#3D1755">Benjamin Franklin, The Autobiography of Benjamin Franklin</span>** <span style="color:#3D1755">(written 1771–1790; Project Gutenberg eBook #20203, public domain)</span>
 
 ![[attachments/231226-bio-franklin-duplessis.jpg|160]]
@@ -22,9 +18,6 @@ status: hold
 <span style="color:grey">Benjamin Franklin, c. 1785, by Joseph Siffred Duplessis. <a href="https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg">Wikimedia Commons</a>, public domain.</span>
 
 <span style="color:#7B3FB5">📱 The 60-second reel is on the left.</span>
-
-</div>
-</div>
 
 ---
 

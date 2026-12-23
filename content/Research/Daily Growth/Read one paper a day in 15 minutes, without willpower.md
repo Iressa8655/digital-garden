@@ -9,16 +9,7 @@ reel: 231226-one-paper-a-day.mp4
 topic: How to read a paper
 ---
 
-<div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
-<video src="https://iressa8655.github.io/digital-garden/attachments/231226-one-paper-a-day.mp4" controls preload="none" width="260"></video>
-<div style="flex:1; min-width:240px">
-
-**<span style="color:#0B4FA8">The 60-second reel is on the left.</span>**
-
 <span style="color:#1A6FDB">Idea credit:</span> [Chihua Wang](https://www.facebook.com/chihua.wang.3/posts/pfbid02onnBiYFcWoC9qydGQodzd2ATpn5fGNVsfCwZXd71n9oXDzuQhckwGqve4oVuxfYDl)<span style="color:#1A6FDB">, whose post this week on studying with AI makes one point we borrow here: having the materials is not the same as knowing how to train yourself. The routine below is ours, built from two classic papers.</span>
-
-</div>
-</div>
 
 ---
 
