@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="300" fill="#faf6ec"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<!-- panel 1: accommodate, a room with beds -->
+<rect x="40" y="50" width="220" height="150" rx="8"/>
+<path d="M70 170 v-40 h60 v40 M170 170 v-40 h60 v40 M70 150 h60 M170 150 h60"/>
+<path d="M80 130 a12 12 0 0 1 24 0 M180 130 a12 12 0 0 1 24 0"/>
+<!-- panel 2: accustomed, alarm clock + slippers -->
+<circle cx="390" cy="115" r="48"/><path d="M390 85 v30 l20 12 M360 60 l-12 -12 M420 60 l12 -12"/>
+<path d="M470 170 c0 -22 30 -32 50 -20 c14 8 14 28 0 34 h-42 c-8 0 -8 -14 -8 -14 Z"/>
+<path d="M530 170 c0 -22 30 -32 50 -20 c14 8 14 28 0 34 h-42 c-8 0 -8 -14 -8 -14 Z"/>
+<!-- panel 3: abide by, rule sheet + tick -->
+<rect x="650" y="50" width="150" height="150" rx="8"/>
+<path d="M675 85 h100 M675 110 h100 M675 135 h60"/>
+<path d="M700 175 l18 18 l45 -45" stroke="#1E8E4E" stroke-width="6"/>
+</g>
+<g fill="#1a1a1a" font-size="22" text-anchor="middle">
+<text x="150" y="250">accommodate 容納</text><text x="450" y="250">accustomed 習慣於</text><text x="725" y="250">abide by 遵守</text>
+</g>
+</svg>
