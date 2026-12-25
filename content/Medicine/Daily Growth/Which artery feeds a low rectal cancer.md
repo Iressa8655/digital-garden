@@ -9,6 +9,7 @@ part: Part A
 area: Anatomy
 topic: Abdomen and pelvis
 reel: 251226-mrcs-q2-rectum.mp4
+ig: https://www.instagram.com/reel/DhX_q-pBx83/
 quiz:
   stem: "A 75-year-old woman who has a carcinoma of the distal rectum undergoes an anterior resection. The blood supply of the tumour arises from which of the following?"
   options: [Coeliac artery, Ileocolic artery, Inferior mesenteric artery, Internal iliac artery, Superior mesenteric artery]
