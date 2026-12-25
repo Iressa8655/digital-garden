@@ -132,9 +132,11 @@ Every word also comes as Anki cards. Here is what one card looks like:
 Short excerpts used for language teaching, all rights with the owners.
 
 **accommodate**
-- The Internet Academy, [Lou Downe, NCDT 2019](https://www.youtube.com/watch?v=D4Ik0d574nY&t=1401)
-- 10 Downing Street, [Prime Minister David Cameron's EU Speech](https://www.youtube.com/watch?v=ApcgQDKqXmE&t=842)
-- World From Above TV, [Italy From Above: From the Strait of Messina to the Bay of Naples](https://www.youtube.com/watch?v=FwQ2PTjKWOQ&t=695)
+- Soap News UK, [Coronation Street Cancelled Tonight by ITV Amid Sports Clash Shocker](https://www.youtube.com/watch?v=H2opoenL598&t=49)
+- UK Parliament, [Heathrow Airport power outage – Transport Committee](https://www.youtube.com/watch?v=zE_p5sthMYQ&t=5048)
+- Undercurrents Media, [The world's smallest solar powered cinema- BBC report](https://www.youtube.com/watch?v=Ye8gs1MN-eM&t=4)
+- ITV News, [Children forced to sleep on the street after council refused to help | ITV News](https://www.youtube.com/watch?v=vikhyLvuEGI&t=105)
+- This Morning, ['I Won £185,000 After Taking My Boss To Court For Indirect Sex Discrimination' | This Morning](https://www.youtube.com/watch?v=2xh7OQ1CVxk&t=3)
 
 **accustomed**
 - KernowDamo, [Starmer's GMB interview this morning showed a man still relying on not being Boris Johnson.](https://www.youtube.com/watch?v=9BAUh7vDZXc&t=61)
