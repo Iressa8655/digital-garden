@@ -7,6 +7,7 @@ category: Biographies
 cover: 251226-cover-bio.png
 description: "Marie Curie, in her own book. The woman who found radium owned none of it, because she gave the method to everyone, and then gave her own gram away too."
 reel: 251226-curie.mp4
+ig: https://www.instagram.com/reel/DhYUkl-H2Ft/
 person: Marie Curie
 book: Pierre Curie, with Autobiographical Notes
 ---
