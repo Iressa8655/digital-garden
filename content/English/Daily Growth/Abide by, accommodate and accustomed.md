@@ -8,7 +8,7 @@ description: "Two words and a phrase you need for hotels, new routines and rules
 ---
 
 Two words and one phrase from the same word family, the Latin *ad-* (towards) that turns into *ab-* and *ac-*.
-Each comes with its meaning, how to say it, an example, and its own Short of real speakers using it.
+Each comes with its meaning, how to say it, an example, and real British clips where we have them.
 
 ---
 
@@ -44,7 +44,6 @@ The noun is *accommodation*, the word on every booking site for where you sleep.
 [▶ Hear it on YouGlish (UK)](https://youglish.com/pronounce/accommodate/english/uk)
 
 <!-- SHORT:accommodate -->
-<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/231226-short-accommodate.mp4" controls playsinline preload="none" width="200" style="width:200px !important;max-width:200px !important;border-radius:12px"></video></div>
 <!-- /SHORT -->
 
 Once the hotel has accommodated you, how do you say the early mornings still feel strange?
@@ -131,7 +130,7 @@ Every word also comes as Anki cards. Here is what one card looks like:
 
 <img src="https://iressa8655.github.io/digital-garden/attachments/english-anki-preview.png" alt="Hhealth English Anki card, front and back" style="width:100%;max-width:900px">
 
-- **Free sample:** today's cards, [download the .apkg](https://iressa8655.github.io/digital-garden/attachments/Hhealth-English-sample-231226.apkg) and open it in Anki.
+- **Free sample:** one recent day's cards, [download the .apkg](https://iressa8655.github.io/digital-garden/attachments/Hhealth-English-sample-211226.apkg) and open it in Anki.
 - **Full deck, kept up to date:** subscribe once and I keep updating the Anki deck for you. Every week the new words and phrases are added, each with its Short, so your deck grows with the posts. [Get the Hhealth English Anki deck](https://hhealthaidaily.substack.com/subscribe)
 
 <iframe src="https://hhealthaidaily.substack.com/embed" width="100%" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
@@ -146,12 +145,19 @@ Short excerpts used for language teaching, all rights with the owners.
 - The Internet Academy, [Lou Downe, NCDT 2019](https://www.youtube.com/watch?v=D4Ik0d574nY&t=1401)
 - 10 Downing Street, [Prime Minister David Cameron's EU Speech](https://www.youtube.com/watch?v=ApcgQDKqXmE&t=842)
 - World From Above TV, [Italy From Above: From the Strait of Messina to the Bay of Naples](https://www.youtube.com/watch?v=FwQ2PTjKWOQ&t=695)
-<!-- TODO 231226: two more accommodate clips, then accustomed and abide by, once clip_cards has run again -->
 
 **accustomed**
-<!-- TODO 231226: clips pending -->
+- KernowDamo, [Starmer's GMB interview this morning showed a man still relying on not being Boris Johnson.](https://www.youtube.com/watch?v=9BAUh7vDZXc&t=61)
+- Celebrity Tonight, [ITV Emmerdale star shares devastating axe from huge Netflix show in emotional post](https://www.youtube.com/watch?v=xLGcQC0RIcc&t=22)
+- Newsy World, [British Woman Freed After More Than Six Months in Captivity](https://www.youtube.com/watch?v=6RQJ-4Y81W0&t=82)
+- Believe and Achieve, [Holly Willoughby's Departure from 'This Morning' Sparks Rumors of Ruth Langsford's Return](https://www.youtube.com/watch?v=82flnyNX0Tc&t=102)
+- SHARE-TOOL Free, [Inside Trump's Oval Office in the sky as he heads to the UK - Daily News](https://www.youtube.com/watch?v=XM4cyHiIvv4&t=21)
+- EWTN Great Britain, [Advent Reflections - Day 1 · Venial Sin](https://www.youtube.com/watch?v=LZFVCUmS1ZM&t=83)
 
 **abide by**
-<!-- TODO 231226: clips pending -->
+- Sky News, [Premier League clubs spend record-breaking sum during transfer window](https://www.youtube.com/watch?v=PfCg4nEwVv4&t=15)
+- Nigel Huddleston, [Talking about impartiality and the BBC](https://www.youtube.com/watch?v=oQjxhQ_l5Hw&t=31)
+- BBC News, [Social media companies face huge fines for failing to remove illegal content - BBC News](https://www.youtube.com/watch?v=pI8LVHXOSu4&t=10)
+- BBC, [A Conversation With... the cast of The Girl Before · BBC](https://www.youtube.com/watch?v=JhbaaVZDkZQ&t=100)
 
 <span style="color:grey">Pronunciation links: YouGlish (youglish.com), UK accent filter. Shorts voice: Chatterbox (open source). Music: Kevin MacLeod (incompetech.com), CC BY 4.0.</span>

@@ -8,7 +8,6 @@ description: "Book 1, Atomic Habits by James Clear. The 1 percent rule, the math
 reel: 231226-atomic-habits.mp4
 book: Atomic Habits
 author: James Clear
-status: hold
 ---
 
 <span style="color:#4A1F7A">📚</span> **<span style="color:#4A1F7A">James Clear, Atomic Habits</span>** <span style="color:#4A1F7A">(Cornerstone, 2018)</span>
@@ -20,6 +19,12 @@ status: hold
 ---
 
 # 1. Who wrote it and why it matters
+
+![[attachments/231226-pd-photo-sunrise-beach.jpg|600]]  
+<span style="color:grey">Photo: <a href="https://commons.wikimedia.org/wiki/File:Spring_Lake,_New_Jersey_Beach_at_Sunrise.jpg">Spring Lake beach at sunrise</a>, Nick Harris, CC BY 2.5, Wikimedia Commons.</span>
+
+![[attachments/231226-pd-photo-moleskine.jpg|600]]  
+<span style="color:grey">Photo: <a href="https://commons.wikimedia.org/wiki/File:Written_in_moleskine.JPG">a notebook</a>, Homonihilis, public domain, Wikimedia Commons.</span>
 
 <span style="color:#0B4FA8">Let's start on the author's own page for the book.</span>
 <span style="color:#0B4FA8">James Clear writes about habits, decision making and continuous improvement, and this is his best-known book.</span>
@@ -38,6 +43,12 @@ status: hold
 ---
 
 # 2. The one idea: 1 percent
+
+![[attachments/231226-pd-photo-jog-beach.jpg|600]]  
+<span style="color:grey">Photo: <a href="https://commons.wikimedia.org/wiki/File:Girls_jog_along_Morro_Strand_State_Beach.jpg">joggers on Morro Strand beach</a>, Mike Baird, CC BY 2.0, Wikimedia Commons.</span>
+
+![[attachments/231226-pd-photo-sprouting-acorn.jpg|600]]  
+<span style="color:grey">Photo: <a href="https://commons.wikimedia.org/wiki/File:Quercus_robur_-_sprouting_acorn.jpg">a sprouting acorn</a>, Amphis, CC BY-SA 3.0, Wikimedia Commons.</span>
 
 <span style="color:#9A4700">Open chapter 1, "The Surprising Power of Atomic Habits".</span>
 <span style="color:#9A4700">The idea is small on purpose.</span>
@@ -65,6 +76,9 @@ status: hold
 
 # 3. The maths, done in front of you
 
+![[attachments/231226-pd-photo-coins-heap.jpg|600]]  
+<span style="color:grey">Photo: <a href="https://commons.wikimedia.org/wiki/File:Kiloware.JPG">a heap of coins</a>, Michael Sander, CC BY-SA 4.0, Wikimedia Commons.</span>
+
 <span style="color:#14693A">Take 1 percent better as multiplying by 1.01, and do it 365 times.</span>
 
 ![[attachments/231226-pd-atomic-habits-maths.png|560]]  
@@ -82,6 +96,12 @@ status: hold
 
 # 4. Compound interest
 
+![[attachments/231226-pd-photo-pen-notes.jpg|600]]  
+<span style="color:grey">Photo: <a href="https://commons.wikimedia.org/wiki/File:Pen-writing-notes-studying.jpg">writing notes</a>, Tookapic, CC0, Wikimedia Commons.</span>
+
+![[attachments/231226-pd-photo-airliner.jpg|600]]  
+<span style="color:grey">Photo: <a href="https://commons.wikimedia.org/wiki/File:United_A320_N405UA_at_BOS_(33787222465).jpg">an airliner</a>, G B_NZ, CC BY-SA 2.0, Wikimedia Commons.</span>
+
 ![[attachments/231226-pd-atomic-habits-quote-compound.png|560]]  
 <span style="color:grey">James Clear, <em>Atomic Habits</em> (Cornerstone Digital, 2018), e-book p. 15 of 166, read through Oxford SOLO (VLeBooks).</span>
 
@@ -97,6 +117,9 @@ status: hold
 ---
 
 # 5. One thing to do tonight
+
+![[attachments/231226-pd-photo-running-shoes.jpg|600]]  
+<span style="color:grey">Photo: <a href="https://commons.wikimedia.org/wiki/File:New_Balance_Women%27s_990_Running_Shoes.jpg">running shoes</a>, slgckgc, CC BY 2.0, Wikimedia Commons.</span>
 
 1. <span style="color:#0A5E63"><strong>Pick one habit so small you cannot fail.</strong> Two minutes: open the paper, put on the running shoes, write one sentence.</span>
 2. <span style="color:#0E8A8F"><strong>Do it before bed tonight</strong>, and again tomorrow at the same cue.</span>

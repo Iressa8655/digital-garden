@@ -22,6 +22,9 @@ The book may not be copied, so this page quotes two short lines with their page 
 
 📱 The 60-second reel is on the left.
 
+![[attachments/231226-aw-photo-student-essay.jpg|600]]
+<span style="color:grey">A handwritten student essay: neat, full, correct, and the kind of page the book says can still be band 6. Photo: Pratishtha Pragyashree, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Handwriting.jpg">Wikimedia Commons</a>.</span>
+
 ---
 
 # 1. Open the book at page 10
@@ -124,6 +127,9 @@ Still in copyright, so this page quotes only two short lines. The book is sold t
 Previous section: [The Key to IELTS Writing, section 1.1](https://iressa8655.github.io/digital-garden/Academic-Writing/Daily-Growth/) 🟡 (page for 1.1 still to be written).
 Next section: 1.3 Under-use of cohesive devices, tomorrow.
 
+![[attachments/231226-aw-photo-loc-reading-room.jpg|600]]
+<span style="color:grey">The Main Reading Room of the Library of Congress, the closing shot of the reel. Photo: Carol M. Highsmith, public domain, via <a href="https://commons.wikimedia.org/wiki/File:LOC_Main_Reading_Room_Highsmith.jpg">Wikimedia Commons</a>.</span>
+
 ---
 
 # 7. Get the next one by email
@@ -132,4 +138,4 @@ One section of one IELTS book a day, explained in a minute, with the page to go 
 
 <iframe src="https://hhealthaidaily.substack.com/embed" width="100%" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
 
-<span style="color:grey">Reel voice: Chatterbox (Resemble AI, open source). Music: "Dreamer" by Kevin MacLeod (incompetech.com), CC BY 4.0. Book quoted briefly for review and commentary, with credit; no pages reproduced.</span>
+<span style="color:grey">Reel voice: Chatterbox (Resemble AI, open source). Music: "Brightly Fancy" by Kevin MacLeod (incompetech.com), CC BY 4.0. Book quoted briefly for review and commentary, with credit; no pages reproduced.</span>

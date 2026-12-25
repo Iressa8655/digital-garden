@@ -18,6 +18,9 @@ topic: How to read a paper
 <span style="color:#0B4FA8">You saved forty papers this month.</span>
 <span style="color:#0B4FA8">You read none of them.</span>
 
+![[attachments/231226-res-photo-pile.jpg|600]]
+<span style="color:grey">Photo John-Mark Kuznietsov, Unsplash via Wikimedia Commons, CC0. https://commons.wikimedia.org/wiki/File:John-Mark_Kuznietsov_2015_(Unsplash).jpg</span>
+
 <span style="color:#1A6FDB">The problem is rarely the papers.</span>
 <span style="color:#1A6FDB">It is that "read papers" is a wish, and a wish needs willpower every single day.</span>
 
@@ -26,12 +29,18 @@ topic: How to read a paper
 <span style="color:#0B4FA8">So here is a training plan for papers.</span>
 <span style="color:#0B4FA8">Three steps, fifteen minutes.</span>
 
+![[attachments/231226-res-photo-working.jpg|600]]
+<span style="color:grey">Photo Unsplash via Wikimedia Commons, CC0. https://commons.wikimedia.org/wiki/File:Working_From_Home_(Unsplash).jpg</span>
+
 ![[attachments/231226-three-step-routine.png|640]]
 <span style="color:grey">Our own diagram. Steps built from Keshav's three-pass method and Greenhalgh's BMJ series.</span>
 
 ---
 
 # 2. Step one: fix the slot and the source
+
+![[attachments/231226-res-photo-timer2.jpg|600]]
+<span style="color:grey">Photo Hustvedt, Wikimedia Commons, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Digital_kitchen_timer.jpg</span>
 
 <span style="color:#9A4700">Decide two things once, so you never decide them again.</span>
 
@@ -44,6 +53,12 @@ topic: How to read a paper
 ---
 
 # 3. Step two: the first pass, then keep or drop
+
+![[attachments/231226-res-photo-reading3.jpg|600]]
+<span style="color:grey">Photo Ben White, Unsplash via Wikimedia Commons, CC0. https://commons.wikimedia.org/wiki/File:Reading_in_Solitude_(Unsplash).jpg</span>
+
+![[attachments/231226-res-photo-bin.jpg|600]]
+<span style="color:grey">Photo Wikimedia Commons, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Older_man_holds_a_crumpled_paper_while_reviewing_documents_at_a_desk.jpg</span>
 
 <span style="color:#4A1F7A">Keshav's "How to Read a Paper" describes a three-pass method.</span>
 <span style="color:#4A1F7A">The first pass is a quick scan: title, abstract and introduction, then the section headings, then the conclusions, with a glance at the references (</span>[Keshav, p.1](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf)<span style="color:#4A1F7A">).</span>
@@ -75,6 +90,9 @@ topic: How to read a paper
 
 # 4. Step three: keepers only, three lines
 
+![[attachments/231226-res-photo-notebook.jpg|600]]
+<span style="color:grey">Photo Unsplash via Wikimedia Commons, CC0. https://commons.wikimedia.org/wiki/File:Coffee,_notebooks_and_pen_(Unsplash).jpg</span>
+
 <span style="color:#14693A">For a keeper, go to Keshav's second pass: read with care, look hard at the figures, ignore the proofs and details.</span>
 
 ![[attachments/231226-Keshav-second-pass.png|520]]
@@ -95,6 +113,9 @@ topic: How to read a paper
 ---
 
 # 5. Why it needs no willpower
+
+![[attachments/231226-res-photo-reading.jpg|600]]
+<span style="color:grey">Photo Unsplash via Wikimedia Commons, CC0. https://commons.wikimedia.org/wiki/File:Man_reading_in_office_(Unsplash).jpg</span>
 
 <span style="color:#0A5E63">Each step removes a decision.</span>
 <span style="color:#0A5E63">The slot removes "when", the source removes "which", the first pass removes "do I have to read all of this", and the three lines remove "what do I do with it".</span>
@@ -118,4 +139,4 @@ topic: How to read a paper
 
 <iframe src="https://hhealthaidaily.substack.com/embed" width="100%" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
 
-<span style="color:grey">Reel voice: Chatterbox (open-source TTS). Music: "Hyperfun" by Kevin MacLeod (incompetech.com), CC BY 4.0. Quotations from Keshav and Greenhalgh are short excerpts used for commentary with credit.</span>
+<span style="color:grey">Reel voice: Chatterbox (open-source TTS). Music: "Brightly Fancy" by Kevin MacLeod (incompetech.com), CC BY 4.0. Quotations from Keshav and Greenhalgh are short excerpts used for commentary with credit.</span>

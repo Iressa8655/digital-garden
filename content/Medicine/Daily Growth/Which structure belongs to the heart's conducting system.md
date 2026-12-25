@@ -37,6 +37,17 @@ The real question is what "conducting system" means, because once you can list i
 
 ---
 
+
+The reel shows four real pictures under the question stem. 影片題幹下方的四張真實圖片。
+
+![[attachments/231226-med-elderly-man.jpg|300]] ![[attachments/231226-med-hospital-room.jpg|300]]
+
+<span style="color:grey">Left: Will H. Towles, Portrait of an elderly man, public domain, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Will_H._Towles,_Portrait_of_an_elderly_man.jpg). Right: Tomasz Sienicki, Hospital room, public domain, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hospital_room_ubt.jpeg).</span>
+
+![[attachments/231226-med-afib-ecg.jpg|300]] ![[attachments/231226-med-conduction-system.png|300]]
+
+<span style="color:grey">Left: J. Heuser, Atrial fibrillation ECG, CC BY-SA 3.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Afib_ecg.jpg). Right: J. Heuser, Conduction system of the heart, CC BY 2.5, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reizleitungssystem_1.png).</span>
+
 ---
 
 # 2. What the conducting system is

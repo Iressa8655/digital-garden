@@ -15,7 +15,13 @@ topic: AI scribes
 
 **<span style="color:#0B4FA8">AI scribes, from trial to ward · Episode 2 of 6.</span>**
 
-**<span style="color:#1A6FDB">Short answer: a little, with one of the two apps tested, and less than the headline number suggests. To see why, you have to ask "compared with whom?"</span>**
+**<span style="color:#1A6FDB">Short answer: UCLA ran a trial that split 238 doctors into three groups by chance.</span>**
+
+- <span style="color:#1A6FDB">The **DAX** group, given Microsoft's AI scribe, showed no clear effect.</span>
+- <span style="color:#1A6FDB">The **Nabla** group, given a rival AI scribe, did save time, but only a little.</span>
+- <span style="color:#1A6FDB">The **traditional** group, with no AI at all, got faster too.</span>
+
+**<span style="color:#1A6FDB">So we have to ask: compared with whom? And is there something we haven't thought of, like the time doctors spend editing the text inside the app?</span>**
 
 ---
 

@@ -9,7 +9,6 @@ description: "Paul Kalanithi, When Breath Becomes Air. A Stanford neurosurgeon d
 reel: 241226-kalanithi.mp4
 person: Paul Kalanithi
 book: When Breath Becomes Air
-status: hold, for her check 2026-12-24
 ---
 
 <span style="color:#3D1755">📖</span> **<span style="color:#3D1755">Paul Kalanithi, When Breath Becomes Air</span>** <span style="color:#3D1755">(Random House, 12 January 2016, published after his death)</span>
