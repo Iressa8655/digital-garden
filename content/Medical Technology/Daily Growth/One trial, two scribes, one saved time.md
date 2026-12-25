@@ -111,38 +111,68 @@ topic: AI scribes
 <span style="color:#2BA9AE">If the answer is "faster than before", you have heard only half the story.</span>
 <span style="color:#2BA9AE">You still need the doctors who got nothing.</span>
 
-<span style="color:#0A5E63">Even a fair comparison has limits, and this one has two worth knowing.</span>
+<span style="color:#0A5E63">Even this fair comparison has three limits worth knowing.</span>
 
-- **<span style="color:#0E8A8F">The clock missed some of the work.</span>** <span style="color:#0E8A8F">It did not count time spent fixing the draft inside the scribe's own app, so the authors say the saving "may represent an overestimation" (</span>[Limitations](https://pmc.ncbi.nlm.nih.gov/articles/PMC12768499/#:~:text=Epic%E2%80%99s%20Signal%20metrics%20do%20not%20account%20for%20platform%20time)<span style="color:#0E8A8F">).</span>
-- **<span style="color:#2BA9AE">It does not crown a better app.</span>** <span style="color:#2BA9AE">Each scribe was tested against no scribe, not against the other. It was also one hospital system, for two months, and doctors used the scribes in only about a third of visits (</span>[Participants](https://pmc.ncbi.nlm.nih.gov/articles/PMC12768499/#:~:text=DAX%20was%20used%20at%208271%20of%2024%2C696)<span style="color:#2BA9AE">).</span>
+## <span style="color:#8E1B5E">5.1 Some of the work was never timed</span>
+
+<span style="color:#8E1B5E">Picture a doctor checking the note her scribe has drafted.</span>
+<span style="color:#8E1B5E">She spends two minutes fixing mistakes in the scribe app.</span>
+<span style="color:#8E1B5E">Then she opens Epic, the hospital's record system, and spends one more minute finishing the note there.</span>
+
+<span style="color:#C2338A">She worked for three minutes.</span>
+<span style="color:#C2338A">The trial wrote down one, because its clock only ran inside Epic.</span>
 
 ![[attachments/231226-Ep2-d4-step2.png|620]]
-<span style="color:grey">① Typing in Epic was counted. ② Editing the draft inside the scribe app was not. Our own diagram.</span>
+<span style="color:grey">① Time spent typing in Epic was counted. ② Time spent fixing the draft in the scribe app was not. Our own diagram; the minutes in the example are made up to show the idea.</span>
+
+<span style="color:#8E1B5E">So doctors with a scribe may look faster than they really were, and the true saving may be smaller than the trial reports.</span>
+<span style="color:#8E1B5E">The authors say so themselves: the saving "may represent an overestimation" (</span>[Limitations](https://pmc.ncbi.nlm.nih.gov/articles/PMC12768499/#:~:text=Epic%E2%80%99s%20Signal%20metrics%20do%20not%20account%20for%20platform%20time)<span style="color:#8E1B5E">).</span>
+
+## <span style="color:#7A5C00">5.2 Most visits happened without the scribe</span>
+
+<span style="color:#7A5C00">Think of a gym that gives 100 people a free membership, then checks how much fitter they are.</span>
+<span style="color:#7A5C00">Some go every day, some go once a week, and some never go at all.</span>
+<span style="color:#7A5C00">If you measure all 100, you learn what handing out memberships does.</span>
+<span style="color:#7A5C00">You do not learn what going to the gym every day does.</span>
+
+<span style="color:#A67C00">This trial was the same.</span>
+<span style="color:#A67C00">Doctors who had a scribe switched it on in only about one visit in three, and about 15% of them never used it once (</span>[Participants](https://pmc.ncbi.nlm.nih.gov/articles/PMC12768499/#:~:text=DAX%20was%20used%20at%208271%20of%2024%2C696)<span style="color:#A67C00">).</span>
+<span style="color:#A67C00">All of them were still counted.</span>
+
+<span style="color:#C99700">That is fair, because a hospital that buys a scribe will also have doctors who never open it.</span>
+<span style="color:#C99700">So the trial tells you what happens when you give doctors a scribe.</span>
+<span style="color:#C99700">It does not tell you what would happen if they used it with every patient.</span>
+
+## <span style="color:#0B4FA8">5.3 It does not tell you which app is better</span>
+
+<span style="color:#0B4FA8">Each app was compared with having no scribe.</span>
+<span style="color:#0B4FA8">The two apps were never compared directly with each other.</span>
+<span style="color:#0B4FA8">It was also one hospital system, for two months, so other hospitals may see something different.</span>
 
 ---
 
-# <span style="color:#8E1B5E">6. Next episode</span>
+# <span style="color:#9A4700">6. Next episode</span>
 
-<span style="color:#8E1B5E">Episode 3 takes the same question to London, where Great Ormond Street Hospital led a study of an AI scribe across nine NHS sites (</span>[GOSH news](https://www.gosh.nhs.uk/news/researchgosh-led-trial-of-ai-scribe-technology-shows-transformative-benefits-for-patients-and-clinicians-across-london/#:~:text=conducted%20across%20nine%20NHS%20sites%20in%20London)<span style="color:#8E1B5E">).</span>
-<span style="color:#8E1B5E">The headline there is "transformative".</span>
-<span style="color:#8E1B5E">You already know what to ask.</span>
+<span style="color:#9A4700">Episode 3 takes the same question to London, where Great Ormond Street Hospital led a study of an AI scribe across nine NHS sites (</span>[GOSH news](https://www.gosh.nhs.uk/news/researchgosh-led-trial-of-ai-scribe-technology-shows-transformative-benefits-for-patients-and-clinicians-across-london/#:~:text=conducted%20across%20nine%20NHS%20sites%20in%20London)<span style="color:#9A4700">).</span>
+<span style="color:#9A4700">The headline there is "transformative".</span>
+<span style="color:#9A4700">You already know what to ask.</span>
 
 ![[attachments/231226-photo-Great-Ormond-Street.jpg|600]]
 <span style="color:grey">Great Ormond Street Hospital. Photo: David Hawgood, geograph.org.uk, CC BY-SA 2.0, via Wikimedia Commons ([source](https://commons.wikimedia.org/wiki/File:Great_Ormond_Street_hospital_-_geograph.org.uk_-_1839059.jpg)).</span>
 
-<span style="color:#DA5FA8">Missed the start?</span> [Episode 1: AI scribes save a little time, and make some errors](https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growth/AI-scribes-save-a-little-time-and-make-some-errors)<span style="color:#DA5FA8">.</span>
+<span style="color:#E07B1A">Missed the start?</span> [Episode 1: AI scribes save a little time, and make some errors](https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growth/AI-scribes-save-a-little-time-and-make-some-errors)<span style="color:#E07B1A">.</span>
 
 ---
 
-# <span style="color:#7A5C00">7. Source</span>
+# <span style="color:#4A1F7A">7. Source</span>
 
-- <span style="color:#7A5C00">Lukac PJ, Turner W, Vangala S, et al. Ambient AI Scribes in Clinical Practice: A Randomized Trial. *NEJM AI* 2025;2(12).</span> [doi 10.1056/AIoa2501000](https://doi.org/10.1056/AIoa2501000) <span style="color:#7A5C00">· open author manuscript</span> [PMC12768499](https://pmc.ncbi.nlm.nih.gov/articles/PMC12768499/) <span style="color:#7A5C00">· trial registration NCT06792890. Funded by the UCLA Department of Medicine and others, as stated in the abstract.</span>
+- <span style="color:#4A1F7A">Lukac PJ, Turner W, Vangala S, et al. Ambient AI Scribes in Clinical Practice: A Randomized Trial. *NEJM AI* 2025;2(12).</span> [doi 10.1056/AIoa2501000](https://doi.org/10.1056/AIoa2501000) <span style="color:#4A1F7A">· open author manuscript</span> [PMC12768499](https://pmc.ncbi.nlm.nih.gov/articles/PMC12768499/) <span style="color:#4A1F7A">· trial registration NCT06792890. Funded by the UCLA Department of Medicine and others, as stated in the abstract.</span>
 
 ---
 
-# <span style="color:#0B4FA8">8. Get the next episode by email</span>
+# <span style="color:#14693A">8. Get the next episode by email</span>
 
-<span style="color:#0B4FA8">One short guided reading like this, every day, across medical technology, business, research, sport and personal development.</span>
+<span style="color:#14693A">One short guided reading like this, every day, across medical technology, business, research, sport and personal development.</span>
 
 <iframe src="https://hhealthaidaily.substack.com/embed" width="100%" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
 
