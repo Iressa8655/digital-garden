@@ -11,6 +11,7 @@ One short guided reading a day in each section, each with a 60-second reel. Newe
 - 🏸 **Sports.** ![[attachments/251226-cover-spo.png|160]] [[Sports/Daily Growth/Why do you run out of breath in freestyle|Why do you run out of breath in freestyle?]]
 - 🌱 **Personal Development.** ![[attachments/251226-cover-pd.png|160]] [[Personal Development/Daily Growth/The remark is theirs, the story is yours|The remark is theirs, the story is yours]]
 - 📖 **Biographies.** ![[attachments/251226-cover-bio.png|160]] [[Biographies/Daily Growth/The woman who found radium owned none|Marie Curie: A scientist who discovered radium and owned none of it]]
+- ✍️ **Academic Writing.** ![[attachments/251226-cover-aw.png|160]] [[Academic Writing/Daily Growth/Should you drop linking words to sound native|Should you drop linking words to sound native?]]
 
 ## 24 December 2026
 
