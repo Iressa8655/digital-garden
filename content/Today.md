@@ -9,6 +9,7 @@ One short guided reading a day in each section, each with a 60-second reel. Newe
 ## 25 December 2026
 
 - 🏸 **Sports.** ![[attachments/251226-cover-spo.png|160]] [[Sports/Daily Growth/Why do you run out of breath in freestyle|Why do you run out of breath in freestyle?]]
+- 🌱 **Personal Development.** ![[attachments/251226-cover-pd.png|160]] [[Personal Development/Daily Growth/The remark is theirs, the story is yours|The remark is theirs, the story is yours]]
 
 ## 24 December 2026
 
