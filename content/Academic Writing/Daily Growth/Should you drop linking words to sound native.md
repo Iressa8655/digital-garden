@@ -9,6 +9,7 @@ description: "The Key to IELTS Writing, section 1.3: native writers do skip link
 part: Book 1
 topic: The Key to IELTS Writing, section 1.3
 reel: 251226-aw-key-to-ielts-1-3.mp4
+ig: https://www.instagram.com/reel/DhYX9WWAnhY/
 ---
 
 <span style="color:#0B4FA8">✍️</span> **<span style="color:#0B4FA8">Today's section</span>**
