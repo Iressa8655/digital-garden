@@ -6,6 +6,7 @@ category: Personal Development
 cover: 251226-cover-pd.png
 description: "Meditations by Marcus Aurelius. An emperor's morning note on difficult people, and why the hurt sits in the story you tell yourself."
 reel: 251226-meditations.mp4
+ig: https://www.instagram.com/reel/DhYRfkpJ8-I/
 book: Meditations
 author: Marcus Aurelius
 ---
