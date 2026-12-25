@@ -25,10 +25,6 @@ The question beside the reel is practice question 2 from the official guide to t
 Try it first, then open the answer.
 
 > [!success]- Show the answer
-> One thing to know first: the guide gives a key only for Example 76.
-> For questions 1 to 4 it says "These example questions are included for you to practise on." and prints no answer.
-> So the answer below is ours, worked from Grant's Atlas of Anatomy, and we say so plainly.
->
 > The answer is **D, the internal iliac artery**.
 
 ![[attachments/251226-q2-official-question.png|600]]
