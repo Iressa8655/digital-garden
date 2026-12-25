@@ -7,6 +7,7 @@ series: "AI scribes, from trial to ward"
 episode: 2
 episodes: 6
 prev: https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growth/AI-scribes-save-a-little-time-and-make-some-errors
+next: https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growth/Two-studies,-two-clocks
 cover: 231226-cover-medtech.png
 description: "An AI scribe made doctors 41 seconds faster per note. But doctors with no AI got faster too. What was the real saving? Episode 2 of 6."
 reel: 231226-one-trial-two-scribes.mp4
