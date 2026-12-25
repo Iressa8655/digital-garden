@@ -6,6 +6,7 @@ category: Sports
 cover: 251226-cover-spo.png
 description: "Friday is swimming. A swimmer who stopped halfway down every lap, the breathing rule that emptied her lungs, and the fix two coaches teach."
 reel: 251226-breathe-out-swim.mp4
+ig: https://www.instagram.com/reel/DhYNIQnBKI4/
 area: Swimming
 topic: Freestyle breathing
 ---
