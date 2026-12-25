@@ -1,5 +1,6 @@
 ---
-title: "Franklin and his little book of faults"
+title: "Benjamin Franklin"
+subtitle: "A Founding Father who kept a notebook of his own faults"
 date: 2026-12-23
 tags: [biographies, autobiography, habits, benjamin-franklin, daily-growth]
 category: Biographies
@@ -22,6 +23,13 @@ status: hold
 ---
 
 # 1. Who he was, in one line
+
+![[attachments/231226-bio-franklin-printer.jpg|600]]  
+<span style="color:grey">Franklin the printer, painting by Charles E. Mills, public domain. <a href="https://commons.wikimedia.org/wiki/File:Franklin_the_printer2.jpg">Wikimedia Commons</a></span>
+
+![[attachments/231226-bio-franklin-feke.jpg|600]]  
+<span style="color:grey">Benjamin Franklin c. 1746–1750, by Robert Feke, public domain. <a href="https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Robert_Feke.jpg">Wikimedia Commons</a></span>
+
 
 <span style="color:#0B4FA8">Benjamin Franklin (1706–1790) was a printer, a writer, a scientist and one of the founders of the United States, and he wrote his own life down.</span>
 <span style="color:#0B4FA8">The autobiography is out of copyright, so the whole book is free to read and to hear.</span>
@@ -92,6 +100,10 @@ status: hold
 
 # 5. What a researcher can take from it
 
+![[attachments/231226-bio-join-or-die.jpg|600]]  
+<span style="color:grey">Join, or Die, Franklin's 1754 cartoon in the Pennsylvania Gazette, public domain. <a href="https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_-_Join_or_Die.jpg">Wikimedia Commons</a></span>
+
+
 1. <span style="color:#0A5E63"><strong>One thing at a time.</strong> One virtue a week; for us, one working habit a week (write first, read the paper before the meeting, close the laptop at a fixed hour).</span>
 2. <span style="color:#0E8A8F"><strong>Two questions a day.</strong> What good shall I do this day? What good have I done to-day? Written, not thought.</span>
 3. <span style="color:#2BA9AE"><strong>Mark the misses.</strong> A black spot is data. Track it, don't trust it.</span>
@@ -103,6 +115,10 @@ status: hold
 ---
 
 # 6. Sources
+
+![[attachments/231226-bio-memoires.jpg|600]]  
+<span style="color:grey">Title page of the first edition of the autobiography, Paris 1791, public domain. <a href="https://commons.wikimedia.org/wiki/File:M%C3%A9moires_de_Franklin.jpg">Wikimedia Commons</a></span>
+
 
 - <span style="color:#0A5E63">Franklin B. The Autobiography of Benjamin Franklin, ed. F. W. Pine. Henry Holt, 1916. Chapter IX, Plan for Attaining Moral Perfection.</span> [Project Gutenberg #20203](https://www.gutenberg.org/ebooks/20203) <span style="color:#0A5E63">(public domain).</span>
 - <span style="color:#0E8A8F">LibriVox. The Autobiography of Benjamin Franklin, free audiobook.</span> [Link](https://librivox.org/the-autobiography-of-benjamin-franklin-by-benjamin-franklin/)

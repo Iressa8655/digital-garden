@@ -1,5 +1,6 @@
 ---
-title: "The neurologist who went too far"
+title: "Oliver Sacks"
+subtitle: "A neurologist who was warned not to go too far"
 date: 2026-12-21
 tags: [biographies, daily-growth, neurology, memoir]
 category: Biographies

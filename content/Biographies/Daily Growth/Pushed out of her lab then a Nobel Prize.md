@@ -1,5 +1,6 @@
 ---
-title: "Pushed out of her lab, then a Nobel Prize"
+title: "Katalin Karikó"
+subtitle: "A Nobel Prize winner who got pushed out of her lab"
 date: 2026-12-20
 tags: [biographies, daily-growth, science, mrna]
 category: Biographies

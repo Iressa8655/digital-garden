@@ -22,6 +22,7 @@ const SECTIONS: [string, string][] = [
 export type Post = {
   slug: string
   title: string
+  subtitle: string
   section: string
   date: string
   dek: string
@@ -83,6 +84,7 @@ export function collectPosts(allFiles: QuartzPluginData[]): Post[] {
       return {
         slug: f.slug!,
         title: String(fm.title ?? f.slug),
+        subtitle: String(fm.subtitle ?? ""),
         section,
         date: String(fm.date ?? "").slice(0, 10),
         dek: findDek(f, raw),
@@ -130,6 +132,7 @@ const FrontPage: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps
               <p>
                 {badge(p)}
                 {p.title}
+                {p.subtitle && <span class="card-subtitle">{p.subtitle}</span>}
               </p>
             </a>
           ))}
@@ -150,6 +153,7 @@ const FrontPage: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps
                 {p.cover && <img src={link(p.cover)} alt="" />}
                 <div class="kick">{p.section}</div>
                 <b>{p.title}</b>
+                {p.subtitle && <span class="card-subtitle">{p.subtitle}</span>}
               </a>
             ))}
           </div>
@@ -159,7 +163,10 @@ const FrontPage: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps
           {posts.slice(0, 3).map((p, i) => (
             <a class="numbered" href={link(p.slug)}>
               <i>{i + 1}</i>
-              <span>{p.title}</span>
+              <span>
+                {p.title}
+                {p.subtitle && <span class="card-subtitle">{p.subtitle}</span>}
+              </span>
             </a>
           ))}
           <div class="plus-box">

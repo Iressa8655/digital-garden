@@ -379,3 +379,6 @@ body:not([data-slug="index"]):not([data-slug$="/index"]) .breadcrumb-container {
   .breadcrumb-element:nth-last-child(2) p { display: none; }
 }
 @media all and (max-width: 700px) { article :is(h1, h2, h3) > a[role="anchor"] { display: none; } }
+
+// Optional second line under a card title (frontmatter `subtitle`)
+.card-subtitle { display: block; font-family: var(--headerFont); font-size: 0.95rem; font-weight: 400; line-height: 1.35; color: var(--darkgray); }

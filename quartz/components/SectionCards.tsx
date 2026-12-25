@@ -11,7 +11,7 @@ import { FullSlug, joinSegments, pathToRoot, resolveRelative } from "../util/pat
 //   filters: [Anatomy, Physiology, Pathology]               optional chips
 //
 // Each post's frontmatter feeds its card:
-//   cover, title, description (teaser), date,
+//   cover, title, subtitle (optional), description (teaser), date,
 //   part (e.g. "Part A"), topic (e.g. "Upper limb"),
 //   area (one of the filters, used by the chips).
 // Long nested tags stay in the frontmatter and are never shown here.
@@ -19,6 +19,7 @@ import { FullSlug, joinSegments, pathToRoot, resolveRelative } from "../util/pat
 type Card = {
   href: string
   title: string
+  subtitle: string
   teaser: string
   date: string
   meta: string
@@ -50,6 +51,7 @@ function toCard(current: FullSlug, page: QuartzPluginData): Card {
   return {
     href: resolveRelative(current, page.slug!),
     title: str(fm.title) || page.slug!,
+    subtitle: str(fm.subtitle),
     teaser: str(fm.description),
     date,
     meta,
@@ -108,6 +110,7 @@ export function SectionCards(props: {
             <div class="sc-text">
               {c.area && <span class="sc-area">{c.area}</span>}
               <b class="sc-title">{c.title}</b>
+              {c.subtitle && <span class="card-subtitle">{c.subtitle}</span>}
               {c.meta && <span class="sc-meta">{c.meta}</span>}
               {c.teaser && <p class="sc-teaser">{c.teaser}</p>}
             </div>

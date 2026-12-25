@@ -39,6 +39,7 @@ const SectionFront: QuartzComponent = ({ fileData, allFiles }: QuartzComponentPr
                 {p.members ? " · Members" : ""}
               </div>
               <b>{p.title}</b>
+              {p.subtitle && <span class="card-subtitle">{p.subtitle}</span>}
               {p.dek && <span>{p.dek}</span>}
             </a>
           ))}
