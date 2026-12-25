@@ -6,6 +6,10 @@ title: Today
 
 One short guided reading a day in each section, each with a 60-second reel. Newest first.
 
+## 25 December 2026
+
+- 🏸 **Sports.** ![[attachments/251226-cover-spo.png|160]] [[Sports/Daily Growth/Why do you run out of breath in freestyle|Why do you run out of breath in freestyle?]]
+
 ## 24 December 2026
 
 - 🌱 **Personal Development.** ![[attachments/241226-cover-pd.png|160]] [[Personal Development/Daily Growth/Eat the frog first|Eat the frog first]]
