@@ -1,5 +1,5 @@
 ---
-title: "The doctors with no AI got faster too"
+title: "Does AI scribing really save time?"
 date: 2026-12-23
 tags: [medicine, clinical-ai, daily-growth, ai-scribes, randomised-trials]
 category: Medical Technology
@@ -8,14 +8,14 @@ episode: 2
 episodes: 6
 prev: https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growth/AI-scribes-save-a-little-time-and-make-some-errors
 cover: 231226-cover-medtech.png
-description: "An AI scribe made doctors 41 seconds faster per note. Then the trial looked at the doctors who had no AI at all. Episode 2 of 6."
+description: "An AI scribe made doctors 41 seconds faster per note. But doctors with no AI got faster too. What was the real saving? Episode 2 of 6."
 reel: 231226-one-trial-two-scribes.mp4
 topic: AI scribes
 ---
 
 **<span style="color:#0B4FA8">AI scribes, from trial to ward · Episode 2 of 6.</span>**
 
-**<span style="color:#1A6FDB">The point: when someone tells you an AI saves time, ask "compared with whom?"</span>**
+**<span style="color:#1A6FDB">Short answer: a little, with one of the two apps tested, and less than the headline number suggests. To see why, you have to ask "compared with whom?"</span>**
 
 ---
 
@@ -110,6 +110,10 @@ topic: AI scribes
 
 <span style="color:#2BA9AE">If the answer is "faster than before", you have heard only half the story.</span>
 <span style="color:#2BA9AE">You still need the doctors who got nothing.</span>
+
+<span style="color:#0A5E63">So, does AI scribing really save time?</span>
+<span style="color:#0A5E63">In this trial, one app did, by about 23 seconds a note once you compare fairly.</span>
+<span style="color:#0A5E63">The other showed no clear saving.</span>
 
 <span style="color:#0A5E63">Even this fair comparison has three limits worth knowing.</span>
 

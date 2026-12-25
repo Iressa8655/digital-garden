@@ -1,5 +1,5 @@
 import { QuartzTransformerPlugin } from "../types"
-import { Root } from "mdast"
+import { Heading, Root } from "mdast"
 import { visit } from "unist-util-visit"
 import { toString } from "mdast-util-to-string"
 import Slugger from "github-slugger"
@@ -24,6 +24,11 @@ interface TocEntry {
   slug: string // this is just the anchor (#some-slug), not the canonical slug
 }
 
+// Heading text without raw HTML tags, so a coloured heading
+// (<span style="color:…">1. Title</span>) shows clean text in the TOC and its
+// link matches the heading id, which is built from the visible text.
+const headingText = (node: Heading): string => toString(node, { includeHtml: false })
+
 const slugAnchor = new Slugger()
 export const TableOfContents: QuartzTransformerPlugin<Partial<Options>> = (userOpts) => {
   const opts = { ...defaultOptions, ...userOpts }
@@ -40,7 +45,7 @@ export const TableOfContents: QuartzTransformerPlugin<Partial<Options>> = (userO
               let highestDepth: number = opts.maxDepth
               visit(tree, "heading", (node) => {
                 if (node.depth <= opts.maxDepth) {
-                  const text = toString(node)
+                  const text = headingText(node)
                   highestDepth = Math.min(highestDepth, node.depth)
                   toc.push({
                     depth: node.depth,
