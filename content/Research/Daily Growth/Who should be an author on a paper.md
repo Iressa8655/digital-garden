@@ -7,6 +7,7 @@ category: Research
 cover: 251226-cover-res.png
 description: "Orphan, ghost, guest, forged: which kind of author are you? Four ways an author list goes wrong, and the two questions to ask on day one."
 reel: 251226-four-author-names.mp4
+ig: https://www.instagram.com/reel/DhX9WiPt0d8/
 topic: Peer review and publishing
 ---
 
