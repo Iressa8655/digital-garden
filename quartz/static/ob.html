@@ -8,6 +8,30 @@ var q = new URLSearchParams(location.search);
 var f = q.get("f") || "";
 var b = q.get("b");
 var v = "Iressa%27s%20note";
+// 2026-12-25, these folders left the main vault and are vaults of their own.
+// Old links still start with the folder name, so the first part picks the vault.
+var moved = [
+  ["Diary & Personal/", "Diary & Personal"],
+  ["useful cmoputerskills ; My setup/", "useful cmoputerskills ; My setup"],
+  ["Growth/", "Growth"],
+  ["Language/", "Language"],
+  ["English/", "Language"],
+  ["Snipd/Snipd/", "Snipd"],
+  ["Snipd/", "Snipd"],
+  ["Unsorted/", "Unsorted"],
+  ["Career & Applications/", "Career & Applications"],
+  ["People/", "People"],
+  ["DPhil/3. People/", "People"]
+];
+for (var i = 0; i < moved.length; i++) {
+  if (f.indexOf(moved[i][0]) === 0) {
+    v = encodeURIComponent(moved[i][1]);
+    f = f.slice(moved[i][0].length);
+    // the Snipd vault keeps its content in a Snipd folder
+    if (v === "Snipd") f = "Snipd/" + f;
+    break;
+  }
+}
 // 2026-12-22, always open in a NEW tab, so the note she is reading is
 // never replaced (adv-uri uses openmode, obsidian://open uses paneType).
 var hasExt = /\.[A-Za-z0-9]{2,5}$/.test(f);
