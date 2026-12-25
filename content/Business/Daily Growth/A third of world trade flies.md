@@ -6,6 +6,7 @@ category: Business
 cover: 251226-cover-biz.png
 description: "Planes carry less than 1% of world trade by weight, and more than a third of it by value. Why the answer depends on how you count."
 reel: 251226-air-cargo-a-third.mp4
+ig: https://www.instagram.com/reel/DhYDDLdsvyu/
 topic: Trade
 ---
 
