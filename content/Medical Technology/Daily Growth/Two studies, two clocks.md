@@ -10,6 +10,7 @@ prev: https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growt
 cover: 251226-cover-medtech.png
 description: "One AI scribe study saved seconds. Another gave doctors almost a quarter more time with patients. Both can be true. Episode 3 of 6."
 reel: 251226-ep3-two-clocks.mp4
+ig: https://www.instagram.com/reel/DhYBbrshC6U/
 topic: AI scribes
 ---
 
