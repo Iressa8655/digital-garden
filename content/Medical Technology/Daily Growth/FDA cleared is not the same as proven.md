@@ -11,7 +11,7 @@ description: "More than a thousand AI devices now carry FDA clearance. What that
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
-<video src="https://iressa8655.github.io/digital-garden/attachments/191226-reel-FDA-cleared-not-proven.mp4" controls preload="none" width="260" style="width:260px !important; max-width:260px !important; height:auto; border-radius:12px"></video>
+<iframe src="https://www.instagram.com/reel/DhKbAPNMpSw/embed" title="Reel on Instagram" width="320" height="620" style="width:320px; max-width:100%; height:620px; border:0; border-radius:12px; background:white" scrolling="no" allow="autoplay; encrypted-media; fullscreen" loading="lazy"></iframe>
 <div style="flex:1; min-width:240px">
 
 <span style="color:#0B4FA8">🎧</span> **<span style="color:#0B4FA8">The 18-minute podcast briefing</span>**

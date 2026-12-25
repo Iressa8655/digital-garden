@@ -9,6 +9,7 @@ part: Part A
 area: Anatomy
 topic: Upper limb
 reel: 221226-ex76-reel.mp4
+ig: https://www.instagram.com/reel/DhQ3Iydg2mh/
 quiz:
   stem: "A 67-year-old woman is brought to the Emergency department having fallen on her left arm. There is an obvious clinical deformity and X-ray demonstrates a mid-shaft fracture of the humerus. She has lost the ability to extend the left wrist joint. Which nerve has most likely been damaged with the fracture?"
   options: [Axillary nerve, Median nerve, Musculocutaneous nerve, Radial nerve, Ulnar nerve]

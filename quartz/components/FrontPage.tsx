@@ -28,6 +28,7 @@ export type Post = {
   dek: string
   cover?: string
   members: boolean
+  ig: string
 }
 
 // Quartz serves attachment names with spaces turned into hyphens.
@@ -74,6 +75,12 @@ function readRaw(file: QuartzPluginData): string {
   }
 }
 
+// First Instagram reel in frontmatter `ig` (one link or a list), else "".
+const igLink = (v: unknown): string =>
+  String((Array.isArray(v) ? v[0] : v) ?? "").match(
+    /^https:\/\/www\.instagram\.com\/reel\/[\w-]+/,
+  )?.[0] ?? ""
+
 export function collectPosts(allFiles: QuartzPluginData[]): Post[] {
   const posts = allFiles
     .filter((f) => f.slug?.includes("/Daily-Growth/") && !f.slug.endsWith("/index"))
@@ -90,6 +97,7 @@ export function collectPosts(allFiles: QuartzPluginData[]): Post[] {
         dek: findDek(f, raw),
         cover: findCover(f, raw),
         members: Boolean(fm.members),
+        ig: igLink(fm.ig),
       }
     })
   // newest first, then by section order so one day reads like the nav
@@ -114,6 +122,10 @@ const FrontPage: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps
     posts.find((p) => p.section === "Medical Technology" && p.cover) ?? posts[0]
   const rest = posts.filter((p) => p !== top)
   const three = rest.filter((p) => p.cover).slice(0, 3)
+  // newest reel of every section, embedded from Instagram (2026-12-25)
+  const reels = SECTIONS.map(([name]) => posts.find((p) => p.section === name && p.ig))
+    .filter((p): p is Post => Boolean(p))
+    .sort((a, b) => b.date.localeCompare(a.date))
   const badge = (p: Post) => (p.members ? <span class="splus">S+</span> : null)
   const kicker = (p: Post) => (
     <div class="kick">
@@ -123,6 +135,30 @@ const FrontPage: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps
 
   return (
     <section class="front">
+      {reels.length > 0 && (
+        <div class="watch">
+          <h3 class="rule">Watch</h3>
+          <div class="watch-row">
+            {reels.map((p) => (
+              <div class="watch-card">
+                <div class="watch-frame">
+                  <iframe
+                    src={`${p.ig}/embed`}
+                    title={p.title}
+                    loading="lazy"
+                    scrolling="no"
+                    allow="autoplay; encrypted-media; fullscreen"
+                  />
+                </div>
+                <a href={link(p.slug)}>
+                  <div class="kick">{p.section}</div>
+                  <b>{p.title}</b>
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
       <div class="front-grid">
         <div class="col-latest">
           <h3 class="rule">Latest</h3>

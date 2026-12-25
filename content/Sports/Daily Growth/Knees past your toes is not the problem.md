@@ -7,6 +7,7 @@ category: Sports
 cover: 231226-cover-spo.png
 description: "Legs day. Where the knees-past-toes rule came from, what a board in front of the knees did to the hips, and two cues to squat with today."
 reel: 231226-squat-depth.mp4
+ig: https://www.instagram.com/reel/DhXfChphz4V/
 area: Gym
 topic: Glutes and legs
 ---

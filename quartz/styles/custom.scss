@@ -167,6 +167,12 @@ body { background: #ffffff; }
   &::after { content: ""; flex: 1; height: 1px; background: $champ; }
 }
 .front .kick { font-size: 0.64rem; letter-spacing: 0.14em; font-weight: 700; color: #7B3FB5; text-transform: uppercase; }
+.watch { margin-bottom: 2.2rem; }
+.watch-row { display: flex; gap: 1.1rem; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 0.6rem; }
+.watch-card { flex: 0 0 280px; scroll-snap-align: start; b { display: block; font-size: 0.95rem; line-height: 1.35; } }
+.watch-frame { height: 404px; overflow: hidden; border: 1px solid var(--lightgray); border-radius: 12px; background: #fff; margin-bottom: 0.6rem;
+  iframe { display: block; width: 100%; height: 600px; border: 0; }
+}
 .front-grid { display: grid; grid-template-columns: 230px 1fr 280px; gap: 2.5rem; }
 .latest { display: block; border-bottom: 1px solid var(--lightgray); padding: 0.7rem 0; }
 .latest p { margin: 0.3rem 0 0; font-weight: 500; font-size: 0.95rem; line-height: 1.35; }
@@ -320,7 +326,7 @@ body[data-slug$="/index"] article > h1:first-child { display: none; }
 
 // reel as a 9:16 phone card, quiz beside it
 .reel-row {
-  display: flex; gap: 1.5rem; align-items: stretch; margin: 0 0 2.5rem;
+  display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; margin: 0 0 2.5rem;
 }
 .reel-card {
   flex: 0 0 260px; width: 260px; margin: 0;
@@ -330,8 +336,12 @@ body[data-slug$="/index"] article > h1:first-child { display: none; }
     box-shadow: 0 10px 30px rgba(61, 23, 85, 0.18);
   }
 }
+.reel-ig {
+  flex: 0 0 auto; width: 330px; max-width: 100%; margin: 0;
+  iframe { display: block; width: 100%; height: 625px; border: 1px solid var(--lightgray); border-radius: 12px; background: #fff; }
+}
 .your-turn {
-  flex: 1 1 0; min-width: 0; background: #F7F2EC; border-top: 3px solid $plum; padding: 1rem 1.1rem;
+  flex: 1 1 240px; min-width: 0; background: #F7F2EC; border-top: 3px solid $plum; padding: 1rem 1.1rem;
   font-size: 0.92rem; line-height: 1.5;
   .yt-kick { font-size: 0.66rem; letter-spacing: 0.14em; font-weight: 700; text-transform: uppercase; color: #7B3FB5; }
   .yt-stem { margin: 0.35rem 0 0.6rem; font-family: var(--headerFont); font-size: 0.95rem; line-height: 1.42; }
@@ -369,6 +379,7 @@ body[data-slug$="/index"] article > h1:first-child { display: none; }
 
 @media all and (max-width: 700px) {
   .reel-row { flex-direction: column; align-items: center; }
+  .reel-row .reel-ig { width: 100%; max-width: 360px; }
   .reel-card { flex: none; }
   .your-turn { width: 100%; box-sizing: border-box; }
   h1.article-title { font-size: 1.9rem; }

@@ -6,6 +6,7 @@ category: Research
 cover: 231226-cover-res.png
 description: "A three-step daily routine for reading papers: fix the slot, make a first pass and drop most of them, then write three lines for the keepers."
 reel: 231226-one-paper-a-day.mp4
+ig: https://www.instagram.com/reel/DhXfDeHNh3B/
 topic: How to read a paper
 ---
 

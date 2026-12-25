@@ -6,6 +6,7 @@ category: Personal Development
 cover: 241226-cover-pd.png
 description: "Book 2, Eat That Frog! by Brian Tracy. What the frog is, the Mark Twain line that Twain never said, the two rules worth keeping, and one thing to do tonight."
 reel: 241226-eat-that-frog.mp4
+ig: https://www.instagram.com/reel/DhXfCsKh_nN/
 book: Eat That Frog!
 author: Brian Tracy
 ---

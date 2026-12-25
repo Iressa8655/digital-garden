@@ -9,6 +9,7 @@ part: Part A
 area: Anatomy
 topic: Thorax
 reel: 231226-mrcs-q1-conducting-system.mp4
+ig: https://www.instagram.com/reel/DhXewMyhhBI/
 quiz:
   stem: "A 67-year-old man is admitted to hospital for investigation of an irregular heartbeat. The 'conducting system' of the heart includes which one of the following anatomical structures?"
   options: [Atrioventricular node, Chordae tendineae, Fibrous skeleton of the heart, Interatrial septum, Phrenic nerve]

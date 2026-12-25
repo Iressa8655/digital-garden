@@ -6,6 +6,7 @@ category: Business
 cover: 231226-cover-biz.png
 description: "Chinese brands went from barely 1% of Europe's car market to about 14% in five years. The ACEA table shows who they are and how tariffs missed them."
 reel: 231226-chinese-cars-one-in-seven.mp4
+ig: https://www.instagram.com/reel/DhULeL6MsXg/
 topic: Chinese car brands in Europe
 ---
 

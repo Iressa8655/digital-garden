@@ -5,6 +5,7 @@ tags: [english, daily-growth, vocabulary, british-english]
 category: English
 cover: 211226-cover-eng.png
 description: "Three things Brits say every day when life lets them down, tires them out or simply is not worth the effort, each with real clips."
+ig: [https://www.instagram.com/reel/DhNrdxhCHP9/, https://www.instagram.com/reel/DhNrrqbvJ0Y/, https://www.instagram.com/reel/DhOEI_Uqqpz/]
 ---
 
 <span style="color:#0B4FA8">Two words and one phrase you will hear all the time in Britain.</span>  
@@ -43,10 +44,6 @@ description: "Three things Brits say every day when life lets them down, tires t
 
 [▶ Hear it on YouGlish (UK)](https://youglish.com/pronounce/gutted/english/uk)
 
-<!-- SHORT:gutted -->
-<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/211226-short-gutted.mp4" controls playsinline preload="none" width="200" style="width:200px !important;max-width:200px !important;border-radius:12px"></video></div>
-<!-- /SHORT -->
-
 <span style="color:#A066D3">If you are that disappointed after a long shift, how do you say you are also exhausted?</span>
 
 <div style="clear:both"></div>
@@ -65,10 +62,6 @@ description: "Three things Brits say every day when life lets them down, tires t
 <span style="color:#14693A">You will often hear *completely knackered*, and for an old car or a broken laptop, *it's old and knackered*.</span>
 
 [▶ Hear it on YouGlish (UK)](https://youglish.com/pronounce/knackered/english/uk)
-
-<!-- SHORT:knackered -->
-<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/211226-short-knackered.mp4" controls playsinline preload="none" width="200" style="width:200px !important;max-width:200px !important;border-radius:12px"></video></div>
-<!-- /SHORT -->
 
 <span style="color:#3BAA6A">And when you are not too tired, you just do not want to?</span>
 
@@ -92,10 +85,6 @@ description: "Three things Brits say every day when life lets them down, tires t
 <span style="color:#8E1B5E">In the past it becomes *couldn't be bothered*.</span>
 
 [▶ Hear it on YouGlish (UK)](https://youglish.com/pronounce/can't%20be%20bothered/english/uk)
-
-<!-- SHORT:can't be bothered -->
-<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/211226-short-cant-be-bothered.mp4" controls playsinline preload="none" width="200" style="width:200px !important;max-width:200px !important;border-radius:12px"></video></div>
-<!-- /SHORT -->
 
 <div style="clear:both"></div>
 

@@ -10,6 +10,7 @@ prev: https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growt
 cover: 231226-cover-medtech.png
 description: "An AI scribe made doctors 41 seconds faster per note. But doctors with no AI got faster too. What was the real saving? Episode 2 of 6."
 reel: 231226-one-trial-two-scribes.mp4
+ig: https://www.instagram.com/reel/DhXfuDOQ9fi/
 topic: AI scribes
 ---
 

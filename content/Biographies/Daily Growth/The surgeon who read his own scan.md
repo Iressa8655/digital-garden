@@ -7,6 +7,7 @@ category: Biographies
 cover: 241226-cover-bio.png
 description: "Paul Kalanithi, When Breath Becomes Air. A Stanford neurosurgeon diagnosed with stage-4 lung cancer at 36 learns that the question he asked for patients has no answer for one person, so he changes the question: not how long, but what for."
 reel: 241226-kalanithi.mp4
+ig: https://www.instagram.com/reel/DhXfSl1Krfz/
 person: Paul Kalanithi
 book: When Breath Becomes Air
 ---

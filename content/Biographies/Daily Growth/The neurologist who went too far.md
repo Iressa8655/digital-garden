@@ -9,7 +9,7 @@ description: "Oliver Sacks read through his memoir On the Move: a motorbike, a h
 ---
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
-<video src="https://iressa8655.github.io/digital-garden/attachments/211226-reel-bio.mp4" controls preload="none" width="260"></video>
+<iframe src="https://www.instagram.com/reel/DhOK2mVNh4u/embed" title="Reel on Instagram" width="320" height="620" style="width:320px; max-width:100%; height:620px; border:0; border-radius:12px; background:white" scrolling="no" allow="autoplay; encrypted-media; fullscreen" loading="lazy"></iframe>
 <div style="flex:1; min-width:240px">
 
 <span style="color:#0B4FA8">📖</span> **<span style="color:#0B4FA8">Oliver Sacks, On the Move: A Life</span>** <span style="color:#0B4FA8">(Knopf, 2015)</span>

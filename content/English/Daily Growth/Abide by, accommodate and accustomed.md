@@ -5,6 +5,7 @@ tags: [english, daily-growth, vocabulary, british-english]
 category: English
 cover: 231226-cover-eng.png
 description: "Two words and a phrase you need for hotels, new routines and rules, from the ab- and ac- word family, each with real British clips."
+ig: [https://www.instagram.com/reel/DhXfXPeArhd/, https://www.instagram.com/reel/DhXfg-BBI0H/]
 ---
 
 Two words and one phrase from the same word family, the Latin *ad-* (towards) that turns into *ab-* and *ac-*.
@@ -43,9 +44,6 @@ The noun is *accommodation*, the word on every booking site for where you sleep.
 
 [▶ Hear it on YouGlish (UK)](https://youglish.com/pronounce/accommodate/english/uk)
 
-<!-- SHORT:accommodate -->
-<!-- /SHORT -->
-
 Once the hotel has accommodated you, how do you say the early mornings still feel strange?
 
 <div style="clear:both"></div>
@@ -63,10 +61,6 @@ You *grow accustomed to* the cold, you *become accustomed to* a new routine.
 It comes from *custom*, a habit, which is why the lesson taught it beside *accommodate*: both start with *ac-*, towards, and both are about fitting in.
 
 [▶ Hear it on YouGlish (UK)](https://youglish.com/pronounce/accustomed/english/uk)
-
-<!-- SHORT:accustomed -->
-<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/231226-short-accustomed.mp4" controls playsinline preload="none" width="200" style="width:200px !important;max-width:200px !important;border-radius:12px"></video></div>
-<!-- /SHORT -->
 
 And when fitting in is not a choice but a rule?
 
@@ -90,10 +84,6 @@ The picture behind the word is being tied to something, so you stay within it.
 Bonus: on its own, in the negative, *abide* means to stand something: *I can't abide cold tea.*
 
 [▶ Hear it on YouGlish (UK)](https://youglish.com/pronounce/abide%20by/english/uk)
-
-<!-- SHORT:abide by -->
-<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/231226-short-abide-by.mp4" controls playsinline preload="none" width="200" style="width:200px !important;max-width:200px !important;border-radius:12px"></video></div>
-<!-- /SHORT -->
 
 <div style="clear:both"></div>
 

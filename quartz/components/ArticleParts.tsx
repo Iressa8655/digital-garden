@@ -11,6 +11,8 @@ import { FullSlug, joinSegments, pathToRoot, resolveRelative } from "../util/pat
 // Post frontmatter used here (all optional):
 //   part: Part A            topic: Upper limb
 //   reel: 221226-ex76-reel.mp4          (file in content/attachments/)
+//   ig: https://www.instagram.com/reel/…/   (one link or a list; shown instead
+//                                         of the reel file, 2026-12-25)
 //   poster: some-frame.jpg              (default: <reel name>-poster.jpg if it
 //                                         exists, else the post's cover)
 //   quiz:
@@ -56,7 +58,11 @@ const ReelQuiz: QuartzComponent = (props: QuartzComponentProps) => {
   const fm = fmOf(props)
   const reel = str(fm.reel)
   const quiz = (fm.quiz ?? undefined) as Record<string, unknown> | undefined
-  if (!reel && !quiz) return null
+  // Instagram embeds at the top of the page (2026-12-25)
+  const igs = (Array.isArray(fm.ig) ? fm.ig : [fm.ig])
+    .map((v) => str(v).match(/^https:\/\/www\.instagram\.com\/reel\/[\w-]+/)?.[0] ?? "")
+    .filter(Boolean)
+  if (!reel && !quiz && igs.length === 0) return null
   const slug = props.fileData.slug as FullSlug
 
   let poster = str(fm.poster)
@@ -73,7 +79,18 @@ const ReelQuiz: QuartzComponent = (props: QuartzComponentProps) => {
 
   return (
     <div class={`reel-row${quiz ? " has-quiz" : ""}`}>
-      {reel && (
+      {igs.map((link) => (
+        <figure class="reel-ig">
+          <iframe
+            src={`${link}/embed`}
+            title="Reel on Instagram"
+            loading="lazy"
+            scrolling="no"
+            allow="autoplay; encrypted-media; fullscreen"
+          />
+        </figure>
+      ))}
+      {reel && igs.length === 0 && (
         <figure class="reel-card">
           <video
             src={attachment(slug, reel)}
