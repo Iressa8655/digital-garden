@@ -6,6 +6,7 @@ category: Sports
 cover: 261226-cover-spo.png
 description: "Saturday is badminton. Why an Olympic champion tells a player to hop lower, and the small drop, timed to your opponent's hit, that gets you moving first."
 reel: 261226-split-step.mp4
+ig: https://www.instagram.com/reel/DhZW3n8Pm4L/
 area: Badminton
 topic: Split step
 ---
