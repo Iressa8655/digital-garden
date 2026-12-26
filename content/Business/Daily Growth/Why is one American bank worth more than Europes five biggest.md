@@ -6,6 +6,7 @@ category: Business
 cover: 261226-cover-biz.png
 description: "JPMorgan is worth more than the EU's five largest banks combined. The European Commission says the reason is borders, not size."
 reel: 261226-business-european-banks.mp4
+ig: https://www.instagram.com/reel/DhZOnNfRjvv/
 topic: Banking
 ---
 
