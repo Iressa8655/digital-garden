@@ -20,13 +20,16 @@ var moved = [
   ["Snipd/", "Snipd"],
   ["Unsorted/", "Unsorted"],
   ["Career & Applications/", "Career & Applications"],
-  ["People/", "People"],
-  ["DPhil/3. People/", "People"]
+  ["Coffee Chat/", "Coffee Chat"],
+  // 2026-12-26, the People vault was renamed Coffee Chat; old links still work.
+  ["People/Follow-up tracker", "Coffee Chat", "Track board"],
+  ["People/", "Coffee Chat"],
+  ["DPhil/3. People/", "Coffee Chat"]
 ];
 for (var i = 0; i < moved.length; i++) {
   if (f.indexOf(moved[i][0]) === 0) {
     v = encodeURIComponent(moved[i][1]);
-    f = f.slice(moved[i][0].length);
+    f = (moved[i][2] || "") + f.slice(moved[i][0].length);
     // the Snipd vault keeps its content in a Snipd folder
     if (v === "Snipd") f = "Snipd/" + f;
     break;
