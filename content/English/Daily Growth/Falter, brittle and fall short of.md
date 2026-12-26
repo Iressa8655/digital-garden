@@ -32,9 +32,7 @@ They are in sections 2 and 3 below. 答案在下面第 2 和第 3 節。
 
 ## 2.1 falter
 
-<!-- SHORT:falter -->
-<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/201226-short-falter.mp4" controls playsinline preload="metadata" style="width:200px !important;max-width:200px !important;border-radius:12px"></video></div>
-<!-- /SHORT -->
+<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><iframe width="200" height="356" src="https://www.youtube.com/embed/g8E30CH_1YI" title="falter Short" frameborder="0" allowfullscreen></iframe></div>
 
 
 **<span style="color:#4A1F7A">falter</span>** <span style="color:#4A1F7A">/ˈfɔːltə/</span>
@@ -57,9 +55,7 @@ They are in sections 2 and 3 below. 答案在下面第 2 和第 3 節。
 
 ## 2.2 brittle
 
-<!-- SHORT:brittle -->
-<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/201226-short-brittle.mp4" controls playsinline preload="metadata" style="width:200px !important;max-width:200px !important;border-radius:12px"></video></div>
-<!-- /SHORT -->
+<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><iframe width="200" height="356" src="https://www.youtube.com/embed/YQgwxZkbPok" title="brittle Short" frameborder="0" allowfullscreen></iframe></div>
 
 
 **<span style="color:#14693A">brittle</span>** <span style="color:#14693A">/ˈbrɪtl/</span>
