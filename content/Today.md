@@ -14,6 +14,7 @@ One short guided reading a day in each section, each with a 60-second reel. Newe
 - 🔬 **Research.** ![[attachments/261226-cover-res.png|160]] [[Research/Daily Growth/What will people remember a week after your talk|What will people remember a week after your talk?]]
 - 🏸 **Sports.** ![[attachments/261226-cover-spo.png|160]] [[Sports/Daily Growth/Should you jump higher in the split step|Should you jump higher in the split step?]]
 - 🌱 **Personal Development.** ![[attachments/261226-cover-pd.png|160]] [[Personal Development/Daily Growth/Is saying no enough to be free|Is saying no enough to be free?]]
+- 📚 **Personal Development, one book in nine reels.** ![[attachments/261226-cover-pd-talk.png|160]] [[Personal Development/Daily Growth/How do you talk to anyone|How do you talk to anyone?]]
 - 📖 **Biographies.** ![[attachments/261226-cover-bio.png|160]] [[Biographies/Daily Growth/He found penicillin then warned us|Alexander Fleming: he found penicillin, then warned us]]
 - 🗣️ **English.** ![[attachments/261226-cover-eng.png|160]] [[English/Daily Growth/Abandon, abolish and on the off chance|Abandon, abolish and on the off chance]]
 - ✍️ **Academic Writing.** ![[attachments/261226-cover-aw.png|160]] [[Academic Writing/Daily Growth/Does writing In my view make your position clear|Does writing “In my view” make your position clear?]]
