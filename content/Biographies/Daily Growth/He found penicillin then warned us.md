@@ -7,6 +7,7 @@ category: Biographies
 cover: 261226-cover-bio.png
 description: "Alexander Fleming, in his own Nobel lecture. The man who found penicillin by chance warned that too little of it teaches germs to resist."
 reel: 261226-fleming.mp4
+ig: https://www.instagram.com/reel/DhZiLfvNxUY/
 person: Alexander Fleming
 book: Nobel Lecture, Penicillin (1945)
 ---
