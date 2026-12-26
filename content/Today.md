@@ -9,6 +9,7 @@ One short guided reading a day in each section, each with a 60-second reel. Newe
 ## 26 December 2026
 
 - 💼 **Business.** ![[attachments/261226-cover-biz.png|160]] [[Business/Daily Growth/Why is one American bank worth more than Europes five biggest|Why is one American bank worth more than Europe's five biggest?]]
+- 🔬 **Research.** ![[attachments/261226-cover-res.png|160]] [[Research/Daily Growth/What will people remember a week after your talk|What will people remember a week after your talk?]]
 
 ## 25 December 2026
 
