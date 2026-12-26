@@ -9,6 +9,7 @@ description: "The Key to IELTS Writing, Lesson 2: every point in your essay is a
 part: Book 1
 topic: The Key to IELTS Writing, Lesson 2, section 2.1
 reel: 261226-aw-key-to-ielts-2-1.mp4
+ig: https://www.instagram.com/reel/DhaHf0jO3KR/
 ---
 
 <span style="color:#0B4FA8">✍️</span> **<span style="color:#0B4FA8">Today's section</span>**
