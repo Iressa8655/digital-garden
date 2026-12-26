@@ -8,9 +8,15 @@ One short guided reading a day in each section, each with a 60-second reel. Newe
 
 ## 26 December 2026
 
+- 🩻 **Medicine.** ![[attachments/261226-cover-med.png|160]] [[Medicine/Daily Growth/Which parathyroid problem gives low calcium and high PTH|Low calcium, high PTH: which parathyroid problem?]]
+- 🩺 **Medical Technology.** ![[attachments/261226-cover-medtech.png|160]] [[Medical Technology/Daily Growth/Who has to say yes to an AI scribe|Who has to say yes to an AI scribe?]]
 - 💼 **Business.** ![[attachments/261226-cover-biz.png|160]] [[Business/Daily Growth/Why is one American bank worth more than Europes five biggest|Why is one American bank worth more than Europe's five biggest?]]
 - 🔬 **Research.** ![[attachments/261226-cover-res.png|160]] [[Research/Daily Growth/What will people remember a week after your talk|What will people remember a week after your talk?]]
 - 🏸 **Sports.** ![[attachments/261226-cover-spo.png|160]] [[Sports/Daily Growth/Should you jump higher in the split step|Should you jump higher in the split step?]]
+- 🌱 **Personal Development.** ![[attachments/261226-cover-pd.png|160]] [[Personal Development/Daily Growth/Is saying no enough to be free|Is saying no enough to be free?]]
+- 📖 **Biographies.** ![[attachments/261226-cover-bio.png|160]] [[Biographies/Daily Growth/He found penicillin then warned us|Alexander Fleming: he found penicillin, then warned us]]
+- 🗣️ **English.** ![[attachments/261226-cover-eng.png|160]] [[English/Daily Growth/Abandon, abolish and on the off chance|Abandon, abolish and on the off chance]]
+- ✍️ **Academic Writing.** ![[attachments/261226-cover-aw.png|160]] [[Academic Writing/Daily Growth/Does writing In my view make your position clear|Does writing “In my view” make your position clear?]]
 
 ## 25 December 2026
 
