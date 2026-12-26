@@ -6,6 +6,10 @@ title: Today
 
 One short guided reading a day in each section, each with a 60-second reel. Newest first.
 
+## 26 December 2026
+
+- 💼 **Business.** ![[attachments/261226-cover-biz.png|160]] [[Business/Daily Growth/Why is one American bank worth more than Europes five biggest|Why is one American bank worth more than Europe's five biggest?]]
+
 ## 25 December 2026
 
 - 🏸 **Sports.** ![[attachments/251226-cover-spo.png|160]] [[Sports/Daily Growth/Why do you run out of breath in freestyle|Why do you run out of breath in freestyle?]]
