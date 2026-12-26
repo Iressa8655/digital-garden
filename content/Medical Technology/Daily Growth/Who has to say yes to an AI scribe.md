@@ -10,6 +10,7 @@ prev: https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growt
 cover: 261226-cover-medtech.png
 description: "NHS England's rules for AI scribes put a person at both ends: the patient is told first and can say no, and the doctor signs off the draft. Episode 4 of 6."
 reel: 261226-ep4-nhs-rules.mp4
+ig: https://www.instagram.com/reel/DhZIHcUl4Uw/
 topic: AI scribes
 ---
 
