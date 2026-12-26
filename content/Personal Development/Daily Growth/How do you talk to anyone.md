@@ -6,7 +6,7 @@ category: Personal Development
 cover: 261226-cover-pd-talk.png
 description: "How to Talk to Anyone by Leil Lowndes in nine short reels: 32 tricks, each with a scene, a drawing and her own words."
 reel: 261226-talk-anyone-ep1.mp4
-ig: [https://www.instagram.com/reel/DhaaJjnhR1s/, https://www.instagram.com/reel/DhabgCtRoSX/, https://www.instagram.com/reel/Dhab6KMBRPd/]
+ig: [https://www.instagram.com/reel/DhaaJjnhR1s/, https://www.instagram.com/reel/DhabgCtRoSX/, https://www.instagram.com/reel/Dhab6KMBRPd/, https://www.instagram.com/reel/Dhacms0Bwct/]
 book: How to Talk to Anyone
 author: Leil Lowndes
 ---
