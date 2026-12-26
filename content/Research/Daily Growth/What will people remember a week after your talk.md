@@ -7,6 +7,7 @@ category: Research
 cover: 261226-cover-res.png
 description: "Twenty-five slides in ten minutes feels safe. A week later, your audience should remember three points. Make sure they are yours."
 reel: 261226-three-points.mp4
+ig: https://www.instagram.com/reel/DhZSzIGhSdQ/
 topic: Talks and posters
 ---
 
