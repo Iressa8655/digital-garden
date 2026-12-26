@@ -12,6 +12,8 @@ person: Alexander Fleming
 book: Nobel Lecture, Penicillin (1945)
 ---
 
+![[261226-fleming.mp4]]
+
 <span style="color:#0B4FA8">📖</span> **<span style="color:#0B4FA8">Alexander Fleming, "Penicillin", Nobel Lecture, 11 December 1945</span>**<span style="color:#0B4FA8">, printed in *Nobel Lectures, Physiology or Medicine 1942–1962* (Elsevier, 1964), pages 83 to 93.</span>
 
 ![[attachments/261226-bio-fleming-portrait.jpg|300]]  

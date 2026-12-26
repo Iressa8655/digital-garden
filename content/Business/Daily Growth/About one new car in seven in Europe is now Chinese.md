@@ -10,6 +10,8 @@ ig: https://www.instagram.com/reel/DhULeL6MsXg/
 topic: Chinese car brands in Europe
 ---
 
+![[231226-chinese-cars-one-in-seven.mp4]]
+
 <span style="color:#1A6FDB">Story from The Economist, World in Brief, 22 December 2026: "Dataforce, a research firm, said that Chinese brands took almost 14% of Europe’s car market in November, their second-highest ever." Read the full brief at </span>[The Economist](https://www.economist.com/interactive/briefing/2026/12/03/china-is-defying-the-laws-of-economics-to-manufacture-ever-more)<span style="color:#1A6FDB">. Everything below is rebuilt from the primary data, in our own words.</span>
 
 ---

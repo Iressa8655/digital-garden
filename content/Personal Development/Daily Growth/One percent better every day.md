@@ -10,6 +10,8 @@ book: Atomic Habits
 author: James Clear
 ---
 
+![[231226-atomic-habits.mp4]]
+
 <span style="color:#4A1F7A">📚</span> **<span style="color:#4A1F7A">James Clear, Atomic Habits</span>** <span style="color:#4A1F7A">(Cornerstone, 2018)</span>
 
 <span style="color:#7B3FB5">Book 1 of our reading list. One idea from chapter 1, the two sentences that carry it, and how to use it tonight.</span>

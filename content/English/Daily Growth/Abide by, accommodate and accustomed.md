@@ -8,6 +8,12 @@ description: "Two words and a phrase you need for hotels, new routines and rules
 ig: [https://www.instagram.com/reel/DhXfXPeArhd/, https://www.instagram.com/reel/DhXfg-BBI0H/, https://www.instagram.com/reel/DhYagPhxRzY/]
 ---
 
+![[231226-short-abide-by.mp4]]
+
+![[251226-short-accommodate.mp4]]
+
+![[231226-short-accustomed.mp4]]
+
 Two words and one phrase from the same word family, the Latin *ad-* (towards) that turns into *ab-* and *ac-*.
 Each comes with its meaning, how to say it, an example, and real British clips where we have them.
 

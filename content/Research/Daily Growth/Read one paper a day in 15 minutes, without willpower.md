@@ -10,6 +10,8 @@ ig: https://www.instagram.com/reel/DhXfDeHNh3B/
 topic: How to read a paper
 ---
 
+![[231226-one-paper-a-day.mp4]]
+
 <span style="color:#1A6FDB">Idea credit:</span> [Chihua Wang](https://www.facebook.com/chihua.wang.3/posts/pfbid02onnBiYFcWoC9qydGQodzd2ATpn5fGNVsfCwZXd71n9oXDzuQhckwGqve4oVuxfYDl)<span style="color:#1A6FDB">, whose post this week on studying with AI makes one point we borrow here: having the materials is not the same as knowing how to train yourself. The routine below is ours, built from two classic papers.</span>
 
 ---

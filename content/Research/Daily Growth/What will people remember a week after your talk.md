@@ -11,6 +11,8 @@ ig: https://www.instagram.com/reel/DhZSzIGhSdQ/
 topic: Talks and posters
 ---
 
+![[261226-three-points.mp4]]
+
 **<span style="color:#0B4FA8">Ten minutes on stage, twenty-five slides ready. Would you cut any?</span>**
 
 <span style="color:#1A6FDB">Imagine your first conference talk.</span>

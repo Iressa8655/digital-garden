@@ -10,6 +10,8 @@ ig: https://www.instagram.com/reel/DhYDDLdsvyu/
 topic: Trade
 ---
 
+![[251226-air-cargo-a-third.mp4]]
+
 **Short answer: planes carry less than 1% of world trade by volume, and more than 33% by value.**
 
 - Weigh world trade, and ships win easily.

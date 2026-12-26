@@ -12,6 +12,8 @@ person: Marie Curie
 book: Pierre Curie, with Autobiographical Notes
 ---
 
+![[251226-curie.mp4]]
+
 <span style="color:#0B4FA8">📖</span> **<span style="color:#0B4FA8">Marie Curie, Pierre Curie, with Autobiographical Notes</span>** <span style="color:#0B4FA8">(Macmillan, New York, 1923; translated by Charlotte and Vernon Kellogg)</span>
 
 ![[attachments/251226-bio-curie-portrait.jpg|300]]  

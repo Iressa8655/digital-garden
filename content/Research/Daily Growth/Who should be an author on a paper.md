@@ -11,6 +11,8 @@ ig: https://www.instagram.com/reel/DhX9WiPt0d8/
 topic: Peer review and publishing
 ---
 
+![[251226-four-author-names.mp4]]
+
 **<span style="color:#0B4FA8">Orphan, ghost, guest, forged: which kind of author are you?</span>**
 
 <span style="color:#1A6FDB">It sounds like a joke.</span>

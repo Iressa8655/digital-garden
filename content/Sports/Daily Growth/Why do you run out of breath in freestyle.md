@@ -11,6 +11,8 @@ area: Swimming
 topic: Freestyle breathing
 ---
 
+![[251226-breathe-out-swim.mp4]]
+
 **<span style="color:#0B4FA8">Short answer.</span>** <span style="color:#0B4FA8">A swim coach at Effortless Swimming met a swimmer who had swum for nine months and still stopped halfway down a 50 m lap.</span>
 - **<span style="color:#1A6FDB">What she did</span>**<span style="color:#1A6FDB">: breathed out hard the moment her face went back in the water, so her lungs were empty before her next breath, and she sank a little.</span>
 - **<span style="color:#3F8AE8">What changed</span>**<span style="color:#3F8AE8">: she kept most of her air, let a little out, and breathed out hard only as she turned to breathe. She then swam past 50 m without stopping.</span>

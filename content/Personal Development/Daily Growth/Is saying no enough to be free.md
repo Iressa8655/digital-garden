@@ -11,6 +11,8 @@ book: Thus Spoke Zarathustra
 author: Friedrich Nietzsche
 ---
 
+![[261226-zarathustra.mp4]]
+
 <span style="color:#0B4FA8">📚</span> **<span style="color:#0B4FA8">Friedrich Nietzsche, Thus Spoke Zarathustra</span>** <span style="color:#0B4FA8">(published in four parts, 1883 to 1885; translated by Thomas Common)</span>
 
 ![[attachments/261226-pd-zarathustra-1883.jpg|300]]  

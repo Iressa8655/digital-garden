@@ -15,6 +15,8 @@ ig: https://www.instagram.com/reel/DhYBbrshC6U/
 topic: AI scribes
 ---
 
+![[251226-ep3-two-clocks.mp4]]
+
 **AI scribes, from trial to ward · Episode 3 of 6.**
 
 **Short answer: before you compare two AI studies, ask what each one timed.**

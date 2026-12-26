@@ -11,6 +11,8 @@ book: Meditations
 author: Marcus Aurelius
 ---
 
+![[251226-meditations.mp4]]
+
 <span style="color:#4A1F7A">📚</span> **<span style="color:#4A1F7A">Marcus Aurelius, Meditations</span>** <span style="color:#4A1F7A">(written in Greek about AD 170 to 180; translated by George Long, 1862)</span>
 
 ![[attachments/251226-pd-meditations-1558.jpg|300]]  

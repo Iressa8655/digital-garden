@@ -11,6 +11,8 @@ area: Badminton
 topic: Split step
 ---
 
+![[261226-split-step.mp4]]
+
 **<span style="color:#0B4FA8">Short answer.</span>** <span style="color:#0B4FA8">Two coaching videos look at the split step, the small move badminton players make before every shot.</span>
 - **<span style="color:#1A6FDB">Viktor Axelsen</span>**<span style="color:#1A6FDB">, two-time Olympic men's singles champion: watches a player try it and tells him "It's too high. A bit lower."</span>
 - **<span style="color:#3F8AE8">Greg and Jenny of Badminton Insight</span>**<span style="color:#3F8AE8">, two professional players: "it's not a jump". It is a quick drop onto bent, loaded legs, started just before your opponent hits.</span>

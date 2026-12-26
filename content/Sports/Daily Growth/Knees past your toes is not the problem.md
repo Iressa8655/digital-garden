@@ -12,6 +12,8 @@ area: Gym
 topic: Glutes and legs
 ---
 
+![[231226-squat-depth.mp4]]
+
 <span style="color:#0B4FA8">📱</span> <span style="color:#1A6FDB">Tuesday is glutes and legs. Today's guided reading follows one coaching video and two studies on one question: should your knees pass your toes when you squat?</span>
 
 ---

@@ -11,6 +11,8 @@ book: Eat That Frog!
 author: Brian Tracy
 ---
 
+![[241226-eat-that-frog.mp4]]
+
 <span style="color:#4A1F7A">📚</span> **<span style="color:#4A1F7A">Brian Tracy, Eat That Frog!</span>** <span style="color:#4A1F7A">(Berrett-Koehler, 2001; 2nd edition 2007)</span>
 
 ![[attachments/241226-pd-cover-eat-that-frog.jpg|160]]

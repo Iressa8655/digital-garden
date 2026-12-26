@@ -8,6 +8,10 @@ ig: [https://www.instagram.com/reel/DhZ0i_FBYKM/, https://www.instagram.com/reel
 description: "Two strong ab- words for giving things up and getting rid of rules, plus the phrase Brits use when they try something just in case, with real British clips."
 ---
 
+![[261226-short-abandon.mp4]]
+
+![[261226-short-abolish.mp4]]
+
 Two words from the same Latin family, *ab-* (away from), and one everyday phrase you will hear in every British shop and office.
 Each comes with its meaning, how to say it and an example, and the two words each have a Short of real British clips.
 

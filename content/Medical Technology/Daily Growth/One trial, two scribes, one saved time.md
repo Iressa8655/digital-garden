@@ -15,6 +15,8 @@ ig: https://www.instagram.com/reel/DhXfuDOQ9fi/
 topic: AI scribes
 ---
 
+![[231226-one-trial-two-scribes.mp4]]
+
 **<span style="color:#0B4FA8">AI scribes, from trial to ward · Episode 2 of 6.</span>**
 
 **<span style="color:#1A6FDB">Short answer: UCLA ran a trial that split 238 doctors into three groups by chance.</span>**

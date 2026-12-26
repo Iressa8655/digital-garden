@@ -14,6 +14,8 @@ ig: https://www.instagram.com/reel/DhZIHcUl4Uw/
 topic: AI scribes
 ---
 
+![[261226-ep4-nhs-rules.mp4]]
+
 **AI scribes, from trial to ward · Episode 4 of 6.**
 
 **Short answer: in the NHS, an AI scribe never works alone. The AI drafts, you agree, the doctor signs.**

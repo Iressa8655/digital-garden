@@ -10,6 +10,8 @@ ig: https://www.instagram.com/reel/DhZOnNfRjvv/
 topic: Banking
 ---
 
+![[261226-business-european-banks.mp4]]
+
 **<span style="color:#0B4FA8">Short answer: Europe's banks are boxed in by national borders, so even the biggest one reaches only a small slice of the market.</span>**
 
 - <span style="color:#1A6FDB">The European Commission's banking report (July 2026) says the single largest US bank is now worth more than the EU's five largest banks combined.</span>

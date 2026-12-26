@@ -12,6 +12,8 @@ book: The Autobiography of Benjamin Franklin
 status: hold
 ---
 
+![[231226-franklin.mp4]]
+
 <span style="color:#3D1755">📖</span> **<span style="color:#3D1755">Benjamin Franklin, The Autobiography of Benjamin Franklin</span>** <span style="color:#3D1755">(written 1771–1790; Project Gutenberg eBook #20203, public domain)</span>
 
 ![[attachments/231226-bio-franklin-duplessis.jpg|160]]

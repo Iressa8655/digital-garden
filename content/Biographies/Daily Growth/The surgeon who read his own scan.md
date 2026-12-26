@@ -12,6 +12,8 @@ person: Paul Kalanithi
 book: When Breath Becomes Air
 ---
 
+![[241226-kalanithi.mp4]]
+
 <span style="color:#3D1755">📖</span> **<span style="color:#3D1755">Paul Kalanithi, When Breath Becomes Air</span>** <span style="color:#3D1755">(Random House, 12 January 2016, published after his death)</span>
 
 ![[attachments/241226-bio-cover-when-breath-becomes-air.jpg|160]]
