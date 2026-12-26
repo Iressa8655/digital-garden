@@ -4,7 +4,7 @@ date: 2026-12-26
 tags: [english, daily-growth, vocabulary, british-english]
 category: English
 cover: 261226-cover-eng.png
-ig: [https://www.instagram.com/reel/DhZ0i_FBYKM/]
+ig: [https://www.instagram.com/reel/DhZ0i_FBYKM/, https://www.instagram.com/reel/DhZ2CZfBoXl/]
 description: "Two strong ab- words for giving things up and getting rid of rules, plus the phrase Brits use when they try something just in case, with real British clips."
 ---
 
@@ -52,9 +52,7 @@ So that is how you walk away from something. What if you want the thing itself t
 
 ## 2.2 abolish
 
-<!-- SHORT:abolish -->
-<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/261226-short-abolish.mp4" controls playsinline preload="metadata" style="width:200px;border-radius:8px"></video></div>
-<!-- /SHORT -->
+<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><iframe width="200" height="356" src="https://www.youtube.com/embed/FloS_p9iCrM" title="abolish Short" frameborder="0" allowfullscreen></iframe></div>
 
 **abolish** /əˈbɒlɪʃ/
 
