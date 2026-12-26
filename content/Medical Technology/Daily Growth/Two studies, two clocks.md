@@ -7,6 +7,7 @@ series: "AI scribes, from trial to ward"
 episode: 3
 episodes: 6
 prev: https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growth/One-trial,-two-scribes,-one-saved-time
+next: https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growth/Who-has-to-say-yes-to-an-AI-scribe
 cover: 251226-cover-medtech.png
 description: "One AI scribe study saved seconds. Another gave doctors almost a quarter more time with patients. Both can be true. Episode 3 of 6."
 reel: 251226-ep3-two-clocks.mp4
@@ -111,7 +112,7 @@ So before you compare two AI studies, ask one question.
 
 **What did they time?**
 
-Next episode: NHS England's rules for AI scribes, and what patients must be told.
+Next episode: [NHS England's rules for AI scribes, and what patients must be told](https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growth/Who-has-to-say-yes-to-an-AI-scribe).
 
 ---
 
