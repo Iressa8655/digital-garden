@@ -4,6 +4,7 @@ date: 2026-12-26
 tags: [english, daily-growth, vocabulary, british-english]
 category: English
 cover: 261226-cover-eng.png
+ig: [https://www.instagram.com/reel/DhZ0i_FBYKM/]
 description: "Two strong ab- words for giving things up and getting rid of rules, plus the phrase Brits use when they try something just in case, with real British clips."
 ---
 
@@ -30,9 +31,7 @@ They are in sections 2 and 3 below. 答案在下面第 2 和第 3 節。
 
 ## 2.1 abandon
 
-<!-- SHORT:abandon -->
-<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/261226-short-abandon.mp4" controls playsinline preload="metadata" style="width:200px;border-radius:8px"></video></div>
-<!-- /SHORT -->
+<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><iframe width="200" height="356" src="https://www.youtube.com/embed/VppiKIhjf_Q" title="abandon Short" frameborder="0" allowfullscreen></iframe></div>
 
 **abandon** /əˈbændən/
 
@@ -54,6 +53,8 @@ So that is how you walk away from something. What if you want the thing itself t
 ## 2.2 abolish
 
 <!-- SHORT:abolish -->
+<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/261226-short-abolish.mp4" controls playsinline preload="metadata" style="width:200px;border-radius:8px"></video></div>
+<!-- /SHORT -->
 
 **abolish** /əˈbɒlɪʃ/
 
@@ -149,7 +150,6 @@ Short excerpts used for language teaching, all rights with the owners.
 - Good Morning Britain, [Should We End Lockdown Early? Opinion Is Divided In Heated Debate](https://www.youtube.com/watch?v=sD75ZbBwRtU&t=7)
 - BBC News, [Andy Burnham's 10-year plan to 'turn Britain around'](https://www.youtube.com/watch?v=94Kmc5zCQ10&t=10)
 - Sky News, [The House of Lords: Indefensible and outdated?](https://www.youtube.com/watch?v=o0CtaozB-r0&t=20)
-- Novara Media, [Westminster Is CORRUPT. Britain Needs a New Political System](https://www.youtube.com/watch?v=gNJcDx6B9VI&t=107)
 - BBC Politics, [Baroness Harman and Lord Vaizey clash over House of Lords reform](https://www.youtube.com/watch?v=Ma9OO1huqi0&t=116)
 - ITV News In Full, [Burnham's ten-year plan: all vibes, no volume?](https://www.youtube.com/watch?v=-kG_QAILovs&t=776)
 
