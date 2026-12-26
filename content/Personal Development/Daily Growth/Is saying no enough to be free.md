@@ -6,6 +6,7 @@ category: Personal Development
 cover: 261226-cover-pd.png
 description: "Nietzsche's camel, lion and child. Saying no to every should only clears space; building something of your own needs a fresh yes."
 reel: 261226-zarathustra.mp4
+ig: https://www.instagram.com/reel/DhZcB6MyerF/
 book: Thus Spoke Zarathustra
 author: Friedrich Nietzsche
 ---
