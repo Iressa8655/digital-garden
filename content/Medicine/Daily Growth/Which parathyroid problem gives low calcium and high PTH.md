@@ -9,6 +9,7 @@ part: Part A
 area: Physiology
 topic: Calcium and parathyroid hormone
 reel: 261226-mrcs-q3-pth.mp4
+ig: https://www.instagram.com/reel/DhZFDbXBXAh/
 quiz:
   stem: "A 63-year-old woman presents to her General Practitioner with a three-week history of back pain. She has lost 8 cm in height over the last four years. Adjusted calcium 2.05 mmol/L (2.15-2.55), phosphate 0.89 mmol/L (0.6-1.25), eGFR 92 ml/minute (>90), PTH 9.8 pmol/L (1.0-6.5). Which of the following is the most likely cause?"
   options: [Hypoparathyroidism, Primary hyperparathyroidism, Pseudohypoparathyroidism, Secondary hyperparathyroidism, Tertiary hyperparathyroidism]
