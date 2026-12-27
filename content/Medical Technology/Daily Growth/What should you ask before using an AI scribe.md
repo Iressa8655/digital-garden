@@ -11,6 +11,7 @@ topic: AI scribes
 cover: 271226b-cover-tech.png
 description: "NHS England has a list of questions to ask before switching on an AI scribe. Three of them catch the mistakes a tidy note hides. Episode 6 of 6."
 reel: 271226b-tech.mp4
+ig: https://www.instagram.com/reel/DhdGQZkTXFx/
 ---
 
 ![[271226b-tech.mp4]]
