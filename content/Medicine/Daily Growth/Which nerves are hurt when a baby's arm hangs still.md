@@ -9,6 +9,7 @@ part: Part A
 area: Anatomy
 topic: Brachial plexus, Erb's palsy
 reel: 271226b-med.mp4
+ig: https://www.instagram.com/reel/DhdHxligtu_/
 quiz:
   stem: "A newborn is examined after a birth complicated by shoulder dystocia. The left arm lies still at the side and is turned inwards. The elbow is straight and the palm faces backwards. The hand grips normally. Which part of the brachial plexus is most likely to be injured?"
   options: ["Lower trunk (C8, T1)", "Medial cord", "Posterior cord", "Radial nerve", "Upper trunk (C5, C6)"]
