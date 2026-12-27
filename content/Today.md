@@ -6,6 +6,10 @@ title: Today
 
 One short guided reading a day in each section, each with a 60-second reel. Newest first.
 
+## 27 December 2026
+
+- 🔬 **Research.** ![[attachments/271226-cover-res.png|160]] [[Research/Daily Growth/Did the AI make up that reference|Did the AI make up that reference?]]
+
 ## 26 December 2026
 
 - 🩻 **Medicine.** ![[attachments/261226-cover-med.png|160]] [[Medicine/Daily Growth/Which parathyroid problem gives low calcium and high PTH|Low calcium, high PTH: which parathyroid problem?]]
