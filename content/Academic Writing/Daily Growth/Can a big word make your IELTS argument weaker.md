@@ -9,6 +9,7 @@ topic: The Key to IELTS Writing, Lesson 2, section 2.3
 cover: 271226b-cover-aw.png
 description: "The Key to IELTS Writing, Lesson 2.3: when language problems hide your idea, and why a word like catastrophic can break a good argument."
 reel: 271226b-aw.mp4
+ig: https://www.instagram.com/reel/DhdRzfPN-Ve/
 ---
 
 ![[271226b-aw.mp4]]
