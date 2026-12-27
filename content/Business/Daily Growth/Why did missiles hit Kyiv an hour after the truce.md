@@ -6,6 +6,7 @@ category: Business
 cover: 271226-cover-biz.png
 description: "Kyiv had 48 quiet hours at Christmas. About an hour after the truce ran out, missiles came back. What a truce with an end time really means."
 reel: 271226-business-kyiv-truce.mp4
+ig: https://www.instagram.com/reel/DhcmSuDMuiJ/
 topic: World news
 ---
 
