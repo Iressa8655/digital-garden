@@ -12,9 +12,19 @@ reel: 231226-aw-key-to-ielts-1-2.mp4
 ig: https://www.instagram.com/reel/DhXfJosI_lo/
 ---
 
+![[231226-aw-key-to-ielts-1-2.mp4]]
+
 ✍️ **Today's section**
 
 *The Key to IELTS Writing* by Pauline Cullen (Cullen Education, 2020), section 1.2, "How and why you may be practising band 6: Coherence and cohesion", pages 10 to 11.
+
+**Where to read this**
+
+| Book | Lesson | Section | Page |
+|---|---|---|---|
+| *The Key to IELTS Writing* | Lesson 1, "What skills do you need to show?" | 1.2 How and why you may be practising band 6 Coherence and cohesion | PDF pp.10 to 11 |
+
+The book prints no page numbers, so these are PDF pages. If yours differ, look for the lesson name.
 
 Yesterday's section 1.1 showed that many online "band 9" samples are band 6 in two criteria.
 Today the book asks why so many writers stay there, and answers with three beliefs it hears again and again.

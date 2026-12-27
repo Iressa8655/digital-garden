@@ -12,9 +12,20 @@ reel: 251226-aw-key-to-ielts-1-3.mp4
 ig: https://www.instagram.com/reel/DhYX9WWAnhY/
 ---
 
+![[251226-aw-key-to-ielts-1-3.mp4]]
+
 <span style="color:#0B4FA8">✍️</span> **<span style="color:#0B4FA8">Today's section</span>**
 
 <span style="color:#1A6FDB">*The Key to IELTS Writing* by Pauline Cullen (Cullen Education, 2020), section 1.3, "Under-use of cohesive devices", pages 12 to 13.</span>
+
+**Where to read this**
+
+| Book | Lesson | Section | Page |
+|---|---|---|---|
+| *The Key to IELTS Writing* | Lesson 1, "What skills do you need to show?" | 1.3 Under-use of cohesive devices | PDF pp.12 to 13 |
+| *The Key to IELTS Writing* | Lesson 1, "What skills do you need to show?" | Extra practice | PDF p.16 |
+
+The book prints no page numbers, so these are PDF pages. If yours differ, look for the lesson name.
 
 **<span style="color:#3F8AE8">Short answer: no.</span>**
 - <span style="color:#0B4FA8">Native writers leave out a linking word only when the link is already clear from the words themselves.</span>

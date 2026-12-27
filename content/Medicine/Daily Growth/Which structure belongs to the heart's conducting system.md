@@ -19,6 +19,8 @@ quiz:
 description: "Official MRCS practice question 1, worked through: which of five heart structures actually carries the beat, and why the other four cannot."
 ---
 
+![[231226-mrcs-q1-conducting-system.mp4]]
+
 # 1. The official question
 
 The question beside the reel is practice question 1 from the official guide to the Intercollegiate MRCS examination, page 14, copied word for word ([MRCS content guide, p.14](https://rcpsg.ac.uk/sites/default/files/2025-04/MRCS%20content%20guide.pdf#page=14)).
@@ -30,135 +32,258 @@ Try it first, then open the answer.
 > ![[attachments/231226-q1-official-question.png|560]]
 > <span style="color:grey">Source: Intercollegiate Committee for Basic Surgical Examinations, Guide to the Intercollegiate MRCS Examination (2021), p.14. Highlights added.</span>
 
-The real question is what "conducting system" means, because once you can list its parts, four of the five options fall away on their own.
+---
+
+# 2. The answer in short
+
+**A, the atrioventricular node.**
+The conducting system is the heart's wiring, and the AV node is one of its parts.
+<mark>The other four hold, divide or insulate the heart, or supply the diaphragm. None of them carries the beat.</mark>
+
+The rest of this page follows one heartbeat from start to finish.
+After that, you can list the parts without memorising them.
 
 ---
 
+# 3. What each clue tells you
 
-The reel shows four real pictures under the question stem. 影片題幹下方的四張真實圖片。
+| Clue in the question | What it means |
+|---|---|
+| 67-year-old man | Rhythm problems are more common with age |
+| **Irregular heartbeat** | Think of the electrical system |
+| **"Conducting system"** | A fixed list of structures: is the option on it? |
+| "Includes which one" | Only one option is on the list |
 
-![[attachments/231226-med-elderly-man.jpg|300]] ![[attachments/231226-med-hospital-room.jpg|300]]
-
-<span style="color:grey">Left: Will H. Towles, Portrait of an elderly man, public domain, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Will_H._Towles,_Portrait_of_an_elderly_man.jpg). Right: Tomasz Sienicki, Hospital room, public domain, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hospital_room_ubt.jpeg).</span>
-
-![[attachments/231226-med-afib-ecg.jpg|300]] ![[attachments/231226-med-conduction-system.png|300]]
-
-<span style="color:grey">Left: J. Heuser, Atrial fibrillation ECG, CC BY-SA 3.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Afib_ecg.jpg). Right: J. Heuser, Conduction system of the heart, CC BY 2.5, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reizleitungssystem_1.png).</span>
-
----
-
-# 2. What the conducting system is
-
-## 2.1 A chain of four stations
-
-Look at the figure first and follow the red numbers.
-The conducting system "is a collection of nodes and specialised conduction cells that initiate and co-ordinate contraction of the heart muscle" ([TeachMeAnatomy, The Conducting System of the Heart](https://teachmeanatomy.info/thorax/organs/heart/conducting-system/#:~:text=is%20a%20collection%20of%20nodes%20and%20specialised%20conduction%20cells)).
-Its parts, in the order the impulse travels, are the sinoatrial node, the atrioventricular node, the atrioventricular bundle (bundle of His) with its right and left branches, and the Purkinje fibres.
-<mark>If a structure is not on that list, it is not part of the conducting system.</mark>
-
-![[attachments/231226-q1-beat2-pathway.png|560]]  
-<span style="color:grey">Grant's Atlas of Anatomy, 12th edn (Agur and Dalley, Lippincott Williams and Wilkins, 2009), Fig. 1.58 "Conduction system of heart, coronal section". Quoted for education; red circles, arrows and numbers added. Read the current edition through Oxford SOLO.</span>
-
-> [!quote]- Original sentences
-> "Sinoatrial node", "Atrioventricular node", "Atrioventricular bundle (bundle of His)", "Purkinje fibres". The bundle of His "serves to transmit the electrical impulse from the AV node to the Purkinje fibres of the ventricles." ([TeachMeAnatomy](https://teachmeanatomy.info/thorax/organs/heart/conducting-system/#:~:text=serves%20to%20transmit%20the%20electrical%20impulse%20from%20the%20AV%20node))
-
-Station two is the one the question is really about.
-So where exactly is the AV node, and what does it do that the others cannot?
+The story is short because the question is pure anatomy.
+You only need the list.
 
 ---
 
-## 2.2 The AV node: where it sits and why it waits
+# 4. How a heartbeat travels
 
-The AV node is "located within the atrioventricular septum, near the opening of the coronary sinus" ([TeachMeAnatomy](https://teachmeanatomy.info/thorax/organs/heart/conducting-system/#:~:text=located%20within%20the%20atrioventricular%20septum%2C%20near%20the%20opening%20of%20the%20coronary%20sinus)).
-Grant's puts it "in the interatrial septum superomedial to the opening of the coronary sinus" (Grant's Atlas, 12th edn, Fig. 1.58 text).
-Find the opening of the coronary sinus on the figure, then look just above and towards the middle: that is the node.
+## 4.1 The basics: why the heart needs wiring
 
-Its job is to pause.
-"The AV node acts to delay the impulses by approximately 120ms" ([TeachMeAnatomy](https://teachmeanatomy.info/thorax/organs/heart/conducting-system/#:~:text=The%20AV%20node%20acts%20to%20delay%20the%20impulses%20by%20approximately%20120ms)), so the atria finish emptying before the ventricles contract.
-<mark>A node that times the beat is conducting tissue by definition, which is why A is the answer.</mark>
+The heart is a pump with four rooms.
+The two **atria** sit on top and receive blood. The two **ventricles** sit below and push it out, to the lungs and to the body.
 
-![[attachments/231226-q1-beat1-av-node.png|560]]  
-<span style="color:grey">Grant's Atlas of Anatomy, 12th edn, Fig. 1.58, AV node circled in red. Quoted for education.</span>
+For the pump to work, the order matters:
 
-> [!quote]- Original sentences
-> "Contraction spreads through the atrial wall (myogenic induction) until it reaches the atrioventricular (AV) node in the interatrial septum superomedial to the opening of the coronary sinus." (Grant's Atlas of Anatomy, 12th edn, Fig. 1.58 text)
-> "Upon reaching the atrioventricular (AV) node, the signal is delayed." ([TeachMeAnatomy](https://teachmeanatomy.info/thorax/organs/heart/conducting-system/#:~:text=Upon%20reaching%20the%20atrioventricular%20%28AV%29%20node%2C%20the%20signal%20is%20delayed))
+1. The atria squeeze first and fill the ventricles.
+2. A short pause.
+3. The ventricles squeeze together and push the blood out.
 
-That settles A.
-But a single best answer is only safe when you can say why each of the other four is wrong.
+Heart muscle squeezes when an electrical signal reaches it.
+So something has to start the signal, hold it for a moment, and then deliver it to both ventricles at almost the same time.
+That is the job of the **conducting system**.
+It is made of **modified heart muscle**, so it is not a nerve (Ganong, p.490).
+Nerves only change its speed.
+
+Keep those three jobs in mind: **start, delay, deliver**.
+Each part below does one of them.
+
+## 4.2 The parts, in order
+
+![[attachments/231226-q1-ganong-fig30-1.png|620]]
+
+<span style="color:grey">Ganong's Review of Medical Physiology, 23rd edn (McGraw-Hill), Fig. 30-1 "Conducting system of the heart", p.490. The wiring is yellow. Quoted for education.</span>
+
+| Step | Part | Where it is | What it does |
+|---|---|---|---|
+| 1 | **SA node** | Top of the right atrium, by the superior vena cava | Starts the beat |
+| 2 | **AV node** | Lower interatrial septum, by the opening of the coronary sinus | Delays it |
+| 3 | **Bundle of His** and its branches | Interventricular septum | Carries it to the ventricles |
+| 4 | **Purkinje fibres** | Under the inner lining of the ventricles | Spreads it fast |
+
+Here is the same path in the anatomy atlas.
+Follow the red numbers.
+
+![[attachments/231226-q1-beat2-pathway.png|560]]
+
+<span style="color:grey">Grant's Atlas of Anatomy, 12th edn (Agur and Dalley, Lippincott Williams and Wilkins, 2009), Fig. 1.58 "Conduction system of heart, coronal section", p.64. Quoted for education; red circles, arrows and numbers added.</span>
+
+## 4.3 Why the SA node is in charge
+
+Several parts can fire on their own.
+The SA node is the fastest, so it sets the pace before the others get a turn (Ganong, p.489).
+That is why it is called the **pacemaker**.
+Sympathetic nerves speed it up, and parasympathetic nerves slow it down ([TeachMeAnatomy, The Conducting System](https://teachmeanatomy.info/thorax/organs/heart/conducting-system/#:~:text=Parasympathetic%20nervous%20system%20%E2%80%93%20decreases%20firing%20rate%20of%20the%20SA%20node)).
+
+## 4.4 Why the AV node waits
+
+![[attachments/231226-q1-beat1-av-node.png|560]]
+
+<span style="color:grey">Grant's Atlas of Anatomy, 12th edn (Agur and Dalley, Lippincott Williams and Wilkins, 2009), Fig. 1.58, p.64, AV node circled in red. Quoted for education.</span>
+
+Conduction speed tells the story.
+
+| Tissue | Speed (m/s) |
+|---|---|
+| SA node | 0.05 |
+| **AV node** | **0.05** |
+| Bundle of His | 1 |
+| Purkinje system | 4 |
+
+<span style="color:grey">Ganong's Review of Medical Physiology, 23rd edn (McGraw-Hill), Table 30-1, p.492 (selected rows).</span>
+
+The AV node is 80 times slower than the Purkinje system.
+It holds the signal for about 0.1 seconds (Ganong, p.492).
+TeachMeAnatomy gives "approximately 120ms", so that the atria have time to empty into the ventricles ([TeachMeAnatomy, The Conducting System](https://teachmeanatomy.info/thorax/organs/heart/conducting-system/#:~:text=The%20AV%20node%20acts%20to%20delay%20the%20impulses%20by%20approximately%20120ms)).
+
+## 4.5 Why there is only one way through
+
+A ring of fibrous tissue separates the atria from the ventricles, and electricity cannot cross it.
+"Normally the only conducting tissue between the atria and ventricles is the bundle of His" (Ganong, p.490).
+<mark>So every normal beat has to pass through the AV node and then the bundle of His.</mark>
 
 ---
 
+# 5. Why this matters for a patient
+
+## 5.1 The irregular heartbeat
+
+![[attachments/231226-med-afib-ecg.jpg|560]]
+
+<span style="color:grey">One common cause of an irregular heartbeat, atrial fibrillation (upper trace), beside a normal rhythm (lower trace). J. Heuser, CC BY-SA 3.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Afib_ecg.jpg).</span>
+
+The question does not say which rhythm he has.
+The first test is an **ECG**, because it shows where in the chain the signal goes wrong.
+
+## 5.2 When the chain breaks
+
+![[attachments/231226-q1-ganong-fig30-11.png|620]]
+
+<span style="color:grey">Ganong's Review of Medical Physiology, 23rd edn (McGraw-Hill), Fig. 30-11 "Heart block", p.498. P marks the atria, QRS the ventricles. Quoted for education.</span>
+
+| Problem | What happens | On the ECG |
+|---|---|---|
+| **First-degree block** | Every beat gets through, slowly | Long PR interval |
+| **Second-degree block** | Some beats do not get through | Some P waves have no QRS |
+| **Third-degree (complete) block** | No beats get through, and the ventricles beat alone, slowly | P waves and QRS are unrelated |
+| **Bundle branch block** | One ventricle is activated late | Wide, misshapen QRS |
+
+<span style="color:grey">From Ganong, 23rd edn, pp.497-498.</span>
+
+## 5.3 The blood supply
+
+The AV node is usually supplied by the **right coronary artery** (Grant's Atlas, section 1.58).
+So a blocked right coronary artery can also cause heart block.
+
+## 5.4 What can be done
+
+A pacemaker takes over the job of the wiring.
+"The most common indication for a pacemaker is bradycardia." ([TeachMeAnatomy, The Conducting System](https://teachmeanatomy.info/thorax/organs/heart/conducting-system/#:~:text=The%20most%20common%20indication%20for%20a%20pacemaker%20is%20bradycardia.))
+It is also used for certain types of heart block.
+
 ---
 
-# 3. Why not the others
+# 6. Why the other four are wrong
 
-Each wrong option does a real job in the heart, just not an electrical one.
+## 6.1 The five side by side
 
-![[attachments/231226-q1-beat3-why-not-others.png|600]]  
+| Option | What it is | Its job | Carries the beat? |
+|---|---|---|---|
+| **A** Atrioventricular node | Conducting tissue | Delays and passes on the signal | **Yes** |
+| **B** Chordae tendineae | Fibrous cords | Hold the valve flaps | No |
+| **C** Fibrous skeleton | Fibrous rings | Supports the valves, insulates | No, it blocks it |
+| **D** Interatrial septum | Muscular wall | Divides the atria | No |
+| **E** Phrenic nerve | Nerve from the neck | Moves the diaphragm | No |
+
+![[attachments/231226-q1-beat3-why-not-others.png|600]]
+
 <span style="color:grey">Left: interior of the right side of the heart, Gray's Anatomy (1918), [Fig. 493](https://commons.wikimedia.org/wiki/File:Gray493.png). Right: base of the ventricles with the valve rings, Gray's Anatomy (1918), [Fig. 495](https://commons.wikimedia.org/wiki/File:Gray495.png). Public domain, red marks and legend added.</span>
 
-- **B. Chordae tendineae.** Strings, not wires. "The mitral and tricuspid valves are supported by the attachment of fibrous cords (chordae tendineae) to the free edges of the valve cusps", there "to prevent prolapse of the valve leaflets into the atria" ([TeachMeAnatomy, Heart Valves](https://teachmeanatomy.info/thorax/organs/heart/heart-valves/#:~:text=fibrous%20cords%20%28chordae%20tendineae%29)).
-- **C. Fibrous skeleton of the heart.** The rings the valves sit in. It supports the heart "while also serving to electrically isolate the atria from the ventricles" ([Wikipedia, Cardiac skeleton](https://en.wikipedia.org/wiki/Cardiac_skeleton#:~:text=serving%20to%20electrically%20isolate%20the%20atria%20from%20the%20ventricles)), so it is the insulator, the opposite of a conductor. The AV bundle is the one path through it.
-- **D. Interatrial septum.** The AV node lies in it, but the septum itself is "a solid muscular wall that separates the right and left atria" ([TeachMeAnatomy, Atria and Ventricles](https://teachmeanatomy.info/thorax/organs/heart/atria-ventricles/#:~:text=The%20interatrial%20septum%20is%20a%20solid%20muscular%20wall)). The house is not the wiring.
-- **E. Phrenic nerve.** It runs down over the pericardium on its way to the diaphragm, which it supplies, and it plays no part in the heartbeat ([TeachMeAnatomy, The Phrenic Nerve](https://teachmeanatomy.info/thorax/nerves/phrenic-nerve/)).
+## 6.2 B, chordae tendineae: strings
 
-> [!quote]- Original sentences
-> Chordae: "The mitral and tricuspid valves are supported by the attachment of fibrous cords (chordae tendineae) to the free edges of the valve cusps."
-> Fibrous skeleton: "This provides crucial support and structure to the heart while also serving to electrically isolate the atria from the ventricles."
-> Septum: "The interatrial septum is a solid muscular wall that separates the right and left atria."
-> From the pages linked above.
+- **What they do:** tie the edges of the mitral and tricuspid valves to the papillary muscles, "to prevent prolapse of the valve leaflets into the atria" ([TeachMeAnatomy, Heart Valves](https://teachmeanatomy.info/thorax/organs/heart/heart-valves/#:~:text=to%20prevent%20prolapse%20of%20the%20valve%20leaflets%20into%20the%20atria)).
+- **If they break:** the valve leaks.
+- **Why it is wrong here:** they pull. They do not conduct.
 
-Four structures that hold, divide, insulate or breathe, and one that conducts.
-So why does the examiner mention an irregular heartbeat at all?
+## 6.3 C, fibrous skeleton: the insulator
 
----
+- **What it does:** forms the rings that the valves sit in, and separates the muscle of the atria from the muscle of the ventricles.
+- **Why it is wrong here:** it does the opposite of conducting. It stops the signal, except where the bundle of His passes through.
 
----
+## 6.4 D, interatrial septum: the closest trap
 
-# 4. Clinical pearl: when the chain breaks
+- **What it is:** "The interatrial septum is a solid muscular wall that separates the right and left atria" ([TeachMeAnatomy, Atria and Ventricles](https://teachmeanatomy.info/thorax/organs/heart/atria-ventricles/#:~:text=The%20interatrial%20septum%20is%20a%20solid%20muscular%20wall%20that)).
+- **Why it is tempting:** the AV node sits inside it.
+- **Why it is wrong here:** the wall contains the node, and the node is the conducting part. The question asks for the structure itself.
 
-The stem's "irregular heartbeat" is the clue that this is an electrical question.
-Grant's clinical note under the same figure gives the two patterns to remember.
+## 6.5 E, phrenic nerve: just passing by
 
-1. **AV node damage.** "Damage to the AV node results in 'heart block' because the atrial excitation wave does not reach the ventricles, which begin to contract independently at their own slower rate." (Grant's Atlas, 12th edn, Fig. 1.58 clinical note)
-2. **Bundle branch damage.** "Damage to one of the branches results in 'bundle branch block', in which excitation goes down the unaffected branch to cause systole of that ventricle; the impulse then spreads to the other ventricle, producing later, asynchronous contraction." (same note)
-3. **What usually causes it.** The note says damage comes "often by compromised blood supply as in coronary artery disease", which is why the AV nodal artery, a branch of the right coronary artery in most people, matters in the same figure.
+- **What it does:** runs down beside the heart, over the pericardium, to supply the diaphragm ([TeachMeAnatomy, The Phrenic Nerve](https://teachmeanatomy.info/neck/nerves/phrenic/#:~:text=It%20is%20the%20only%20source%20of%20motor%20innervation%20to%20the%20diaphragm)).
+- **Why it is wrong here:** the heart's rate is adjusted by the vagus and sympathetic nerves. The phrenic nerve has no part in it.
 
-> [!quote]- Original sentence
-> "Damage to the cardiac conduction system (often by compromised blood supply as in coronary artery disease) leads to disturbances of muscle contraction." (Grant's Atlas of Anatomy, 12th edn, Fig. 1.58)
+## 6.6 One question that sorts all five
 
-If one question has opened the whole chapter, where should you read next?
+Ask of each option: **does it carry the signal, or does it hold, divide, insulate or pass by?**
+Only the AV node carries it.
 
 ---
 
+# 7. Remember it
+
+![[attachments/231226-q1-mnemonic-sabp.png|600]]
+
+<span style="color:grey">Our own mnemonic.</span>
+
+- **S**A node: **s**tarts the beat.
+- **A**V node: **a**dds a delay.
+- **B**undle of His: **b**ridges to the ventricles.
+- **P**urkinje fibres: **p**ush it everywhere.
+
+**For the exam:**
+
+1. If it is not on the S, A, B, P list, it is not the conducting system.
+2. The SA node is the pacemaker because it fires fastest.
+3. The AV node is slow on purpose, so the atria can empty.
+4. The bundle of His is the only normal electrical path from atria to ventricles.
+5. The AV node is usually supplied by the right coronary artery.
+
 ---
 
-# 5. Where to read more
+# 8. Where each idea is taught
 
-The guide says "the level of knowledge required to pass the MRCS examination can be obtained by studying the recommended texts listed above" ([MRCS content guide, p.4](https://rcpsg.ac.uk/sites/default/files/2025-04/MRCS%20content%20guide.pdf#page=4)).
-These fit this question best.
+**Officially recommended** means the book is on the exam's own reading list ([MRCS content guide, p.4](https://rcpsg.ac.uk/sites/default/files/2025-04/MRCS%20content%20guide.pdf#page=4)).
 
-- **Agur AMR, Dalley AF. *Grant's Atlas of Anatomy*.** On the guide's anatomy list. Fig. 1.58 is the picture used on this page, with the clinical note on heart block under it ([p.4](https://rcpsg.ac.uk/sites/default/files/2025-04/MRCS%20content%20guide.pdf#page=4)).
-- **Netter FH. *Atlas of Human Anatomy*.** On the guide's anatomy list. Plate 213, "Conduction System of Heart", shows the same chain from the right and left sides ([p.4](https://rcpsg.ac.uk/sites/default/files/2025-04/MRCS%20content%20guide.pdf#page=4)).
-- **Barrett KE et al. *Ganong's Review of Medical Physiology*.** On the guide's physiology list, for why the AV node delays and what an ECG shows when it fails ([p.4](https://rcpsg.ac.uk/sites/default/files/2025-04/MRCS%20content%20guide.pdf#page=4)).
-- **TeachMeAnatomy, *The Conducting System of the Heart*.** Free, online, and the source for most sentences quoted here ([TeachMeAnatomy](https://teachmeanatomy.info/thorax/organs/heart/conducting-system/)).
+***Grant's Atlas of Anatomy***, 12th edition, officially recommended.
+Chapter 1, "Thorax".
+
+| Idea | Look at | Page |
+|---|---|---|
+| **The whole pathway and its blood supply** | **Section 1.58, "Conduction system of heart, coronal section"** | **64** |
+| The valves and their cords | Section 1.57, "Valves of the heart" | 63 to 64 |
+
+***Ganong's Review of Medical Physiology***, 23rd edition, officially recommended.
+Chapter 30, "Origin of the Heartbeat & the Electrical Activity of the Heart".
+
+| Idea | Look at | Page |
+|---|---|---|
+| The list of parts, and why the SA node leads | Introduction | 489 |
+| **Where each part is** | **Fig. 30-1** | **490** |
+| Why the AV node is slow | Table 30-1 and "Spread of cardiac excitation" | 492 |
+| Heart block | "Cardiac arrhythmias" and Fig. 30-11 | 497 to 498 |
+
+Short of time? Look at Ganong Fig. 30-1 on p.490, then read Grant's section 1.58 on p.64.
+In another edition the page numbers change, so look for the chapter name and the section title.
+
+Also on the official list: Netter's *Atlas of Human Anatomy*, Plate 213, "Conduction System of Heart".
+Free online: [TeachMeAnatomy, The Conducting System of the Heart](https://teachmeanatomy.info/thorax/organs/heart/conducting-system/).
 
 ---
 
----
-
-# 6. Sources
+# 9. Sources
 
 - Intercollegiate Committee for Basic Surgical Examinations. *Guide to the Intercollegiate MRCS Examination* (2021). [p.4 recommended texts](https://rcpsg.ac.uk/sites/default/files/2025-04/MRCS%20content%20guide.pdf#page=4), [p.14 practice question 1](https://rcpsg.ac.uk/sites/default/files/2025-04/MRCS%20content%20guide.pdf#page=14)
 - Agur AMR, Dalley AF. *Grant's Atlas of Anatomy*, 12th edn. Lippincott Williams and Wilkins, 2009, Fig. 1.58 and its text
-- TeachMeAnatomy. [The Conducting System of the Heart](https://teachmeanatomy.info/thorax/organs/heart/conducting-system/), [Heart Valves](https://teachmeanatomy.info/thorax/organs/heart/heart-valves/), [Atria and Ventricles](https://teachmeanatomy.info/thorax/organs/heart/atria-ventricles/), [The Phrenic Nerve](https://teachmeanatomy.info/thorax/nerves/phrenic-nerve/)
-- Wikipedia. [Cardiac skeleton](https://en.wikipedia.org/wiki/Cardiac_skeleton)
+- TeachMeAnatomy. [The Conducting System of the Heart](https://teachmeanatomy.info/thorax/organs/heart/conducting-system/), [Heart Valves](https://teachmeanatomy.info/thorax/organs/heart/heart-valves/), [Atria and Ventricles](https://teachmeanatomy.info/thorax/organs/heart/atria-ventricles/), [The Phrenic Nerve](https://teachmeanatomy.info/neck/nerves/phrenic/)
 - Gray H. *Anatomy of the Human Body*, 20th edn, 1918, public domain. [Fig. 493](https://commons.wikimedia.org/wiki/File:Gray493.png), [Fig. 495](https://commons.wikimedia.org/wiki/File:Gray495.png)
+- Barrett KE, Barman SM, Boitano S, Brooks HL. *Ganong's Review of Medical Physiology*, 23rd edn. McGraw-Hill, 2009. pp. 489-498
+- Pictures in the reel: Will H. Towles, [Portrait of an elderly man](https://commons.wikimedia.org/wiki/File:Will_H._Towles,_Portrait_of_an_elderly_man.jpg), public domain; Tomasz Sienicki, [Hospital room](https://commons.wikimedia.org/wiki/File:Hospital_room_ubt.jpeg), public domain; J. Heuser, [Atrial fibrillation ECG](https://commons.wikimedia.org/wiki/File:Afib_ecg.jpg), CC BY-SA 3.0; J. Heuser, [Conduction system of the heart](https://commons.wikimedia.org/wiki/File:Reizleitungssystem_1.png), CC BY 2.5
 
 ---
 
-# 7. Get the next one by email
+# 10. Get the next one by email
 
 One official-format MRCS question like this, worked through, every day.
 
