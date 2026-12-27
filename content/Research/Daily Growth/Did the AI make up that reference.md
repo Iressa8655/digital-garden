@@ -7,6 +7,7 @@ category: Research
 cover: 271226-cover-res.png
 description: "An AI gave a lecturer 52 references and he could find only two. Three quick checks before you cite anything a chatbot hands you."
 reel: 271226-ai-references.mp4
+ig: https://www.instagram.com/reel/DhcqlpVTKmQ/
 topic: Finding the literature
 ---
 
