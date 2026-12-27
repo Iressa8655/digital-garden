@@ -6,6 +6,10 @@ title: Today
 
 One short guided reading a day in each section, each with a 60-second reel. Newest first.
 
+## 28 December 2026
+
+- 🩺 **Medical Technology.** ![[attachments/271226b-cover-tech.png|160]] [[Medical Technology/Daily Growth/What should you ask before using an AI scribe|What should you ask before using an AI scribe?]]
+
 ## 27 December 2026
 
 - 🩻 **Medicine.** ![[attachments/271226-cover-med.png|160]] [[Medicine/Daily Growth/Which cell becomes lymphoma in Hashimoto's thyroiditis|Hashimoto's thyroid, then lymphoma: which cell?]]
