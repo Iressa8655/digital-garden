@@ -8,8 +8,16 @@ One short guided reading a day in each section, each with a 60-second reel. Newe
 
 ## 27 December 2026
 
+- 🩻 **Medicine.** ![[attachments/271226-cover-med.png|160]] [[Medicine/Daily Growth/Which cell becomes lymphoma in Hashimoto's thyroiditis|Hashimoto's thyroid, then lymphoma: which cell?]]
+- 🩺 **Medical Technology.** ![[attachments/271226-cover-medtech.png|160]] [[Medical Technology/Daily Growth/How often does an AI scribe get it wrong|How often does an AI scribe get it wrong?]]
+- 🩺 **Medical Technology.** ![[attachments/271226-cover-medtech-chips.png|160]] [[Medical Technology/Daily Growth/Why does a US chip law make China warn of chaos|Why does a US chip law make China warn of chaos?]]
+- 💼 **Business.** ![[attachments/271226-cover-biz.png|160]] [[Business/Daily Growth/Why did missiles hit Kyiv an hour after the truce|Why did missiles hit Kyiv an hour after the truce?]]
 - 🔬 **Research.** ![[attachments/271226-cover-res.png|160]] [[Research/Daily Growth/Did the AI make up that reference|Did the AI make up that reference?]]
 - 🏸 **Sports.** ![[attachments/271226-cover-spo.png|160]] [[Sports/Daily Growth/Should you lean back to stretch your hip flexors|Should you lean back to stretch your hip flexors?]]
+- 📚 **Personal Development, The Art of War, parts 1 and 2 of 7.** ![[attachments/271226-cover-pd-artofwar.png|160]] [[Personal Development/Daily Growth/How do you win without a fight|How do you win without a fight?]]
+- 📖 **Biographies.** ![[attachments/271226-cover-bio.png|160]] [[Biographies/Daily Growth/She missed the killer then made it rule one|Florence Nightingale: she missed the killer, then made it rule one]]
+- 🗣️ **English.** ![[attachments/271226-cover-eng.png|160]] [[English/Daily Growth/Abundant, accumulate and fair enough|Abundant, accumulate and fair enough]]
+- ✍️ **Academic Writing.** ![[attachments/271226-cover-aw.png|160]] [[Academic Writing/Daily Growth/Can perfect grammar still leave your argument unclear|Can perfect grammar still leave your argument unclear?]]
 
 ## 26 December 2026
 
