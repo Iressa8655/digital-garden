@@ -7,6 +7,8 @@ cover: 271226-cover-eng.png
 description: "A word for having plenty, a word for slowly piling things up, and the two-word reply Brits use to accept a reason without arguing."
 ---
 
+![[271226-eng-fair-enough.mp4]]
+
 Two words for having a lot of something, one that is already there and one that builds up slowly, and one everyday phrase you will hear in every British kitchen, office and pub.
 Each comes with its meaning, how to say it and an example.
 
@@ -76,8 +78,7 @@ Both words are rather formal. What do Brits say when someone gives a reason and 
 
 ## 3.1 fair enough
 
-<!-- SHORT:fair enough -->
-<!-- /SHORT -->
+<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><iframe width="200" height="356" src="https://www.youtube.com/embed/a2aNwuA_sx4" title="fair enough Short" frameborder="0" allowfullscreen></iframe></div>
 
 **fair enough** /ˌfeər ɪˈnʌf/
 
