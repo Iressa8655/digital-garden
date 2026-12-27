@@ -9,6 +9,7 @@ topic: Letting go
 cover: 271226b-cover-pd.png
 description: "Tennyson's New Year poem lets go of twelve things and asks for ten. Before you choose what to start, choose what to let go."
 reel: 271226b-pd.mp4
+ig: https://www.instagram.com/reel/DhdOmBQKToT/
 ---
 
 ![[271226b-pd.mp4]]
