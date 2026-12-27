@@ -8,6 +8,7 @@ topic: Seated cable row
 cover: 271226b-cover-spo.png
 description: "Locking your body upright on the seated cable row looks strict. One coach explains why a small lean forward and back trains your back better."
 reel: 271226b-spo.mp4
+ig: https://www.instagram.com/reel/DhdNGkjMoQw/
 ---
 
 ![[271226b-spo.mp4]]
