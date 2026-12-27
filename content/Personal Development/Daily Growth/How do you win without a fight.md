@@ -1,0 +1,170 @@
+---
+title: "How do you win without a fight?"
+date: 2026-12-27
+tags: [personal-development, books, strategy, conflict, sun-tzu, art-of-war, storyshots, daily-growth]
+category: Personal Development
+cover: 271226-cover-pd-artofwar.png
+description: "The Art of War by Sun Tzu in seven short reels: an ancient book on war, read as a guide to everyday hard conversations."
+reel: 271226-art-of-war-ep1.mp4
+book: The Art of War
+author: Sun Tzu
+---
+
+![[271226-art-of-war-ep1.mp4]]
+
+![[271226-art-of-war-ep2.mp4]]
+
+<span style="color:#3F8AE8">📚</span> **<span style="color:#3F8AE8">Sun Tzu, The Art of War, translated by Lionel Giles (1910)</span>**
+
+![[attachments/271226-art-of-war-book.jpg|240]]  
+<span style="color:grey">Title page of the 1910 Luzac edition, public domain, <a href="https://archive.org/details/the-art-of-war-by-sun-tzu-trans.-by-lionel-giles-m.-a.-1910">Internet Archive</a>.</span>
+
+**<span style="color:#1A6FDB">The short answer: the best win is the one you planned for, and often the one you never had to fight.</span>**
+
+<span style="color:#3F8AE8">You know the feeling. A hard conversation is coming, with a boss, a flatmate, a partner, and you walk in hoping it goes well.</span>
+<span style="color:#3F8AE8">This ancient Chinese book about war is, underneath, a book about not walking in like that.</span>
+<span style="color:#3F8AE8">We are reading it in seven short reels, two a day, one idea each. The reels so far are at the top.</span>
+
+<span style="color:#0B4FA8">Every quotation below is from Lionel Giles' 1910 translation, which is in the public domain, and links to the line in the <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm">Project Gutenberg text</a>. The book summary on <a href="https://app.getstoryshots.com/book-summary/the-art-of-war">StoryShots</a> gave us the spark; the reading is our own.</span>
+
+---
+
+# Part 1. Before the fight: five checks
+
+**<span style="color:#0B4FA8">Win it on paper before you walk in.</span>**
+
+<span style="color:#1A6FDB">Let's open chapter one. Its title in Giles' translation is *Laying Plans*, and it is about the hours before a battle, not the battle itself.</span>
+
+## 1.1 Five things to weigh
+
+<span style="color:#9A4700">Sun Tzu says a general must weigh five things before any battle: the Moral Law, Heaven, Earth, the Commander, and Method and discipline. The names are old, so the reel walks each one into an everyday hard conversation: Sam asking for a pay rise. Sam is our made-up example.</span>
+
+> “The art of war, then, is governed by five constant factors”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter I, 3. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=The%20art%20of%20war%2C%20then%2C%20is%20governed%20by%20five%20constant">Read the line</a>.</span>
+
+![[attachments/271226-art-of-war-ep1-b.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 1.2 People behind you, and the right time
+
+<span style="color:#4A1F7A">The Moral Law is whether people stand behind you. Heaven is timing. For Sam: has his manager seen his work, and is this the week the budget was cut?</span>
+
+> “The Moral Law causes the people to be in complete accord with their ruler”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter I, 5-6. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=The%20Moral%20Law%20causes%20the%20people%20to%20be%20in%20complete%20accord">Read the line</a>.</span>
+
+![[attachments/271226-art-of-war-ep1-c.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 1.3 The right place, and a calm you
+
+<span style="color:#14693A">Earth is the ground you stand on: a booked meeting, not a chat in the corridor. The Commander is you, and Sun Tzu's list of what a commander needs reads like a list for anyone walking into a hard talk.</span>
+
+> “The Commander stands for the virtues of wisdom, sincerity, benevolence, courage and strictness.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter I, 9. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=The%20Commander%20stands%20for%20the%20virtues%20of%20wisdom%2C%20sincerity%2C">Read the line</a>.</span>
+
+![[attachments/271226-art-of-war-ep1-d.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 1.4 Your numbers on one page
+
+<span style="color:#0A5E63">Method and discipline is supplies and organisation. For Sam, it is what he delivered this year, written down before the meeting. Then Sun Tzu gives his verdict on all five.</span>
+
+> “he who knows them will be victorious; he who knows them not will fail.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter I, 11. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=he%20who%20knows%20them%20will%20be%20victorious%3B%20he%20who%20knows%20them%20not">Read the line</a>.</span>
+
+![[attachments/271226-art-of-war-ep1-e.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 1.5 Many calculations
+
+<span style="color:#8E1B5E">The chapter ends with the line the whole episode rests on. The general who wins has done his sums in advance.</span>
+
+> “Thus do many calculations lead to victory, and few calculations to defeat”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter I, 26. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=Thus%20do%20many%20calculations%20lead%20to%20victory%2C%20and%20few">Read the line</a>.</span>
+
+![[attachments/271226-art-of-war-ep1-f.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+<span style="color:#DA5FA8">Chapter one also says “All warfare is based on deception.” That line is about the battlefield, so the reel leaves it out.</span> **<span style="color:#DA5FA8">The question it leaves:</span>** <span style="color:#DA5FA8">once you have planned, do you need to fight at all?</span>
+
+---
+
+# Part 2. Do you need to fight at all?
+
+**<span style="color:#7A5C00">The best win is the fight you never have.</span>**
+
+<span style="color:#A67C00">Chapters two and three answer the question part one left open. Our scene: Maya and her flatmate, two weeks of notes on the fridge over the dishes (a made-up example).</span>
+
+## 2.1 Long fights drain both sides
+
+<span style="color:#0B4FA8">Chapter two, *Waging War*, is about the cost of a long campaign: weapons grow dull, and the money runs out. Two weeks of cold silence in a flat is a long campaign too.</span>
+
+> “There is no instance of a country having benefited from prolonged warfare.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter II, 6. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=There%20is%20no%20instance%20of%20a%20country%20having%20benefited%20from">Read the line</a>.</span>
+
+![[attachments/271226-art-of-war-ep2-b.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 2.2 The best win needs no fight
+
+<span style="color:#9A4700">Chapter three, *Attack by Stratagem*, holds the book's most famous idea. Winning every battle is not the goal. For Maya, the best win is not winning the row. It is making the row unnecessary.</span>
+
+> “supreme excellence consists in breaking the enemy's resistance without fighting.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter III, 2. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=supreme%20excellence%20consists%20in%20breaking%20the%20enemy%27s">Read the line</a>.</span>
+
+![[attachments/271226-art-of-war-ep2-c.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 2.3 Fix it early
+
+<span style="color:#4A1F7A">The next line says how: stop the plan before it becomes a battle. In a flat, that is a dish rota on day one, five minutes of talking before the first note goes on the fridge.</span>
+
+> “the highest form of generalship is to baulk the enemy's plans”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter III, 3. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=the%20highest%20form%20of%20generalship%20is%20to%20baulk%20the%20enemy%27s">Read the line</a>.</span>
+
+![[attachments/271226-art-of-war-ep2-d.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 2.4 Know when, and know both sides
+
+<span style="color:#14693A">When a fight cannot be avoided, chapter three ends with two tests. Do you know when to fight? And do you know what each side wants? Maya wants a clean kitchen. Her flatmate perhaps wants not to be nagged.</span>
+
+> “If you know the enemy and know yourself, you need not fear the result of a hundred battles.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter III, 18. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=If%20you%20know%20the%20enemy%20and%20know%20yourself%2C%20you%20need%20not%20fear">Read the line</a>.</span>
+
+![[attachments/271226-art-of-war-ep2-e.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+**<span style="color:#3BAA6A">The question it leaves:</span>** <span style="color:#3BAA6A">if the best win needs no fight, how do you make yourself hard to beat while you wait? That is part three.</span>
+
+---
+
+# Coming next
+
+<span style="color:#0A5E63">Two parts a day, in order:</span>
+
+- **<span style="color:#0E8A8F">Part 3.</span>** <span style="color:#0E8A8F">Be hard to beat, then wait (chapters IV and V)</span>
+- **<span style="color:#2BA9AE">Part 4.</span>** <span style="color:#2BA9AE">Be like water (chapter VI)</span>
+- **<span style="color:#0A5E63">Part 5.</span>** <span style="color:#0A5E63">The long way round, and five faults of a leader (chapters VII and VIII)</span>
+- **<span style="color:#0E8A8F">Part 6.</span>** <span style="color:#0E8A8F">Read the ground and the signs (chapters IX to XI)</span>
+- **<span style="color:#2BA9AE">Part 7.</span>** <span style="color:#2BA9AE">Never act in anger, and the whole book in one go (chapters XII and XIII)</span>
+
+<span style="color:#0A5E63">📚</span> **<span style="color:#0A5E63">Get the book.</span>** <span style="color:#0A5E63">*The Art of War*, Sun Tzu, tr. Lionel Giles. Free and public domain at</span> [Project Gutenberg](https://www.gutenberg.org/ebooks/132)<span style="color:#0A5E63">.</span> [Audible UK](https://www.audible.co.uk/search?keywords=the+art+of+war+sun+tzu) <span style="color:#0A5E63">·</span> [Amazon UK](https://www.amazon.co.uk/s?k=the+art+of+war+sun+tzu+giles)
+
+---
+
+# Sources
+
+- <span style="color:#8E1B5E">Sun Tzu, *The Art of War*, translated by Lionel Giles, 1910.</span> [Project Gutenberg #132](https://www.gutenberg.org/files/132/132-h/132-h.htm)
+- <span style="color:#C2338A">1910 first edition, title page.</span> [Internet Archive](https://archive.org/details/the-art-of-war-by-sun-tzu-trans.-by-lionel-giles-m.-a.-1910)
+- <span style="color:#DA5FA8">StoryShots summary, where the idea for this series came from.</span> [StoryShots](https://app.getstoryshots.com/book-summary/the-art-of-war)
+
+---
+
+# Get the next one by email
+
+<span style="color:#7A5C00">One short guided reading like this, every day, across medical technology, business, research, sport and personal development.</span>
+
+<iframe src="https://hhealthaidaily.substack.com/embed" width="100%" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
+
+<span style="color:#A67C00">Reel voice: Chatterbox (open-source TTS). Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Drawings: our own.</span>
