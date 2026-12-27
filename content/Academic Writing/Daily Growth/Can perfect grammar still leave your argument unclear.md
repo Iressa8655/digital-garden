@@ -9,6 +9,7 @@ description: "The Key to IELTS Writing, Lesson 2.2: four ways a well-written IEL
 part: Book 1
 topic: The Key to IELTS Writing, Lesson 2, section 2.2
 reel: 271226-aw-key-to-ielts-2-2.mp4
+ig: https://www.instagram.com/reel/DhdETYuBHL9/
 ---
 
 ![[271226-aw-key-to-ielts-2-2.mp4]]
