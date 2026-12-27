@@ -10,6 +10,7 @@ prev: https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growt
 cover: 271226-cover-medtech.png
 description: "In a Norwegian hospital, doctors flagged a major error in about one in eight AI scribe notes they rated, and more began in the listening than the writing. Episode 5 of 6."
 reel: 271226-ep5-errors.mp4
+ig: https://www.instagram.com/reel/DhcfkJ3B7_f/
 topic: AI scribes
 ---
 
