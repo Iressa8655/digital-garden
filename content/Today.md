@@ -11,6 +11,7 @@ One short guided reading a day in each section, each with a 60-second reel. Newe
 - 🩺 **Medical Technology.** ![[attachments/271226b-cover-tech.png|160]] [[Medical Technology/Daily Growth/What should you ask before using an AI scribe|What should you ask before using an AI scribe?]]
 - 🩻 **Medicine.** ![[attachments/271226b-cover-med.png|160]] [[Medicine/Daily Growth/Which nerves are hurt when a baby's arm hangs still|A baby's arm hangs still, but the hand grips. Which nerves?]]
 - 💼 **Business.** ![[attachments/271226b-cover-biz.png|160]] [[Business/Daily Growth/Why is a country with no army breaking its own spending limit|Why is a country with 'no army' spending a record sum on defence?]]
+- 🔬 **Research.** ![[attachments/271226b-cover-res.png|160]] [[Research/Daily Growth/Who is really reading your grant application|Who is really reading your grant application?]]
 
 ## 27 December 2026
 
