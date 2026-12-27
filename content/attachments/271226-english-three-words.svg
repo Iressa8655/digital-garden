@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380">
+  <rect width="900" height="380" fill="#FBF6EC"/>
+  <g fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- abundant: basket of apples -->
+    <path d="M50 200 h200 l-25 110 h-150 z"/>
+    <line x1="62" y1="240" x2="238" y2="240"/>
+    <circle cx="85" cy="175" r="25"/>
+    <circle cx="135" cy="165" r="27"/>
+    <circle cx="190" cy="172" r="25"/>
+    <circle cx="112" cy="125" r="24"/>
+    <circle cx="165" cy="122" r="24"/>
+    <!-- accumulate: coin stacks -->
+    <line x1="350" y1="310" x2="560" y2="310"/>
+    <rect x="365" y="280" width="45" height="30" rx="6"/>
+    <rect x="430" y="240" width="45" height="70" rx="6"/>
+    <line x1="430" y1="275" x2="475" y2="275"/>
+    <rect x="495" y="180" width="45" height="130" rx="6"/>
+    <line x1="495" y1="223" x2="540" y2="223"/>
+    <line x1="495" y1="266" x2="540" y2="266"/>
+    <!-- fair enough: thumbs up -->
+    <path d="M700 300 v-70 h25 l25 -50 q15 0 12 25 l-5 25 h45 q15 0 12 18 l-10 45 q-3 12 -18 12 h-61"/>
+    <rect x="670" y="230" width="30" height="75" rx="4"/>
+  </g>
+  <g font-family="Georgia, serif" font-size="30" fill="#7A5C00" text-anchor="middle">
+    <text x="150" y="355">abundant</text>
+    <text x="452" y="355">accumulate</text>
+    <text x="745" y="355">fair enough</text>
+  </g>
+</svg>
