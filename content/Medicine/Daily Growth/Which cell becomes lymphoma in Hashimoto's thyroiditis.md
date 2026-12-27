@@ -9,6 +9,7 @@ part: Part A
 area: Pathology
 topic: Lymphoma in Hashimoto's thyroiditis
 reel: 271226-mrcs-q4-lymphoma.mp4
+ig: https://www.instagram.com/reel/DhcbFf-hZJE/
 quiz:
   stem: "A 50-year-old woman presents with a swelling in the left side of the neck that is shown to be of thyroid origin. Hemithyroidectomy shows Hashimoto's thyroiditis complicated by a lymphoma. What is the most likely cell type of the lymphoma?"
   options: [B cell, Macrophage, NK cell, Plasma cell, T cell]
