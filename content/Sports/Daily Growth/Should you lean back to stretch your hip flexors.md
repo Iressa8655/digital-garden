@@ -6,6 +6,7 @@ category: Sports
 cover: 271226-cover-spo.png
 description: "Sunday is a rest day. Tight hips from sitting? A physical therapist shows why you sink down and reach up, and why arching your lower back is the part to skip."
 reel: 271226-hip-flexor.mp4
+ig: https://www.instagram.com/reel/DhcuTiVhcBj/
 area: Stretching
 topic: Hip flexor stretch
 ---
