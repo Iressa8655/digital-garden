@@ -34,7 +34,11 @@ var moved = [
   ["People/", "Coffee Chat"],
   ["DPhil/3. People/", "Coffee Chat"]
 ];
-for (var i = 0; i < moved.length; i++) {
+// 2026-12-27, ?v=<vault name> names the vault directly, so a NEW vault works
+// without adding a line to the list above. f is then the path inside it.
+var named = q.get("v");
+if (named) v = encodeURIComponent(named);
+for (var i = 0; !named && i < moved.length; i++) {
   if (f.indexOf(moved[i][0]) === 0) {
     v = encodeURIComponent(moved[i][1]);
     f = (moved[i][2] || "") + f.slice(moved[i][0].length);
