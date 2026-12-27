@@ -6,6 +6,7 @@ category: Medical Technology
 cover: 271226-cover-medtech-chips.png
 description: "America's Congress passed a sweeping AI-chip export law and China warned of chaos in supply chains. The reason: a chip crosses many borders, and the law reaches past them."
 reel: 271226-tech-chip-controls.mp4
+ig: https://www.instagram.com/reel/DhchZdus2dz/
 topic: AI chips
 ---
 
