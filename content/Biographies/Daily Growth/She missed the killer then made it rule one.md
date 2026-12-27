@@ -7,6 +7,7 @@ category: Biographies
 cover: 271226-cover-bio.png
 description: "The Lady with the Lamp first blamed the food at Scutari. The real killer was the air from a broken sewer, and pure air became rule one of her book."
 reel: 271226-nightingale.mp4
+ig: https://www.instagram.com/reel/Dhc7GXTBqNd/
 person: Florence Nightingale
 book: Notes on Nursing (1859)
 ---
