@@ -32,8 +32,7 @@ They are in sections 2 and 3 below. 答案在下面第 2 和第 3 節。
 
 ## 2.1 abundant
 
-<!-- SHORT:abundant -->
-<!-- /SHORT -->
+<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><iframe width="200" height="356" src="https://www.youtube.com/embed/92lsM_1aQv8" title="abundant Short" frameborder="0" allowfullscreen></iframe></div>
 
 **abundant** /əˈbʌndənt/
 
