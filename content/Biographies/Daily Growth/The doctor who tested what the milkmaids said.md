@@ -9,6 +9,7 @@ book: An Inquiry into the Causes and Effects of the Variolae Vaccinae
 cover: 271226b-cover-bio.png
 description: "In 1796 Edward Jenner took fluid from a milkmaid's sore and put it into a boy's arm. Many had heard the saying. He tested it and wrote it down."
 reel: 271226b-bio.mp4
+ig: https://www.instagram.com/reel/DhdQJh_zKNH/
 ---
 
 ![[271226b-bio.mp4]]
