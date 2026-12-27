@@ -9,6 +9,7 @@ One short guided reading a day in each section, each with a 60-second reel. Newe
 ## 28 December 2026
 
 - 🩺 **Medical Technology.** ![[attachments/271226b-cover-tech.png|160]] [[Medical Technology/Daily Growth/What should you ask before using an AI scribe|What should you ask before using an AI scribe?]]
+- 🩻 **Medicine.** ![[attachments/271226b-cover-med.png|160]] [[Medicine/Daily Growth/Which nerves are hurt when a baby's arm hangs still|A baby's arm hangs still, but the hand grips. Which nerves?]]
 
 ## 27 December 2026
 
