@@ -7,6 +7,7 @@ series: "AI scribes, from trial to ward"
 episode: 4
 episodes: 6
 prev: https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growth/Two-studies,-two-clocks
+next: https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growth/How-often-does-an-AI-scribe-get-it-wrong
 cover: 261226-cover-medtech.png
 description: "NHS England's rules for AI scribes put a person at both ends: the patient is told first and can say no, and the doctor signs off the draft. Episode 4 of 6."
 reel: 261226-ep4-nhs-rules.mp4
