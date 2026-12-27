@@ -9,6 +9,7 @@ One short guided reading a day in each section, each with a 60-second reel. Newe
 ## 27 December 2026
 
 - 🔬 **Research.** ![[attachments/271226-cover-res.png|160]] [[Research/Daily Growth/Did the AI make up that reference|Did the AI make up that reference?]]
+- 🏸 **Sports.** ![[attachments/271226-cover-spo.png|160]] [[Sports/Daily Growth/Should you lean back to stretch your hip flexors|Should you lean back to stretch your hip flexors?]]
 
 ## 26 December 2026
 
