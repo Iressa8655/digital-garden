@@ -8,6 +8,7 @@ topic: Government budgets
 cover: 271226b-cover-biz.png
 description: "Japan's cabinet approved a record 13.4 trillion yen for defence, 48% more in one year. Why a country that capped its own spending changed its mind."
 reel: 271226b-biz.mp4
+ig: https://www.instagram.com/reel/DhdJmhMSagc/
 ---
 
 ![[271226b-biz.mp4]]
