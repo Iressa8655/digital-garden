@@ -16,6 +16,7 @@ One short guided reading a day in each section, each with a 60-second reel. Newe
 - 🌱 **Personal Development.** ![[attachments/271226b-cover-pd.png|160]] [[Personal Development/Daily Growth/What should you let go of before the new year|What should you let go of before the new year?]]
 - 📖 **Biographies.** ![[attachments/271226b-cover-bio.png|160]] [[Biographies/Daily Growth/The doctor who tested what the milkmaids said|Edward Jenner]]
 - ✍️ **Academic Writing.** ![[attachments/271226b-cover-aw.png|160]] [[Academic Writing/Daily Growth/Can a big word make your IELTS argument weaker|Can a big word make your IELTS argument weaker?]]
+- 🗣️ **English.** ![[attachments/271226b-cover-eng.png|160]] [[English/Daily Growth/Dampen, belittle and on the same page|Dampen, belittle and on the same page]]
 
 ## 27 December 2026
 
