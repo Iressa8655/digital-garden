@@ -8,6 +8,7 @@ topic: Writing for reviewers
 cover: 271226b-cover-res.png
 description: "Rule 6 of Ten Simple Rules for Getting Grants says reviewers are people, too. What that means for the first line of every section you write."
 reel: 271226b-res.mp4
+ig: https://www.instagram.com/reel/DhdK9gZvfEe/
 ---
 
 ![[271226b-res.mp4]]
