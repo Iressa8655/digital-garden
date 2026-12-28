@@ -8,6 +8,7 @@ topic: Ebola in eastern Congo
 cover: 281226b-cover-world.png
 description: "Congo has passed 14,000 confirmed Ebola cases. The head of the WHO says the greatest obstacle is the fighting, more than money or vaccines."
 reel: 281226b-world.mp4
+ig: https://www.instagram.com/reel/Dhftyhyzhe-/
 ---
 
 ![[281226b-world.mp4]]
