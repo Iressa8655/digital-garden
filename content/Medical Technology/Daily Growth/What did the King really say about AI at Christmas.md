@@ -6,11 +6,10 @@ category: Medical Technology
 topic: AI and society
 cover: 281226-cover-king.png
 description: "The King's Christmas message made headlines about AI, yet he never said the words. Here is what he did say, line by line."
-reel: 281226-king.mp4
-ig: https://www.instagram.com/reel/DhfKtTZig3N/
+reel: 281226-king-v2.mp4
 ---
 
-![[281226-king.mp4]]
+![[281226-king-v2.mp4]]
 
 **Short answer: he said new technology could do enormous good and enormous harm, and that caring for other people has to stay human.**
 
@@ -125,6 +124,6 @@ He gave no advice on how to use AI, and he named no company or product.
 - BBC News. [Watch: The King's Christmas message in full](https://www.bbc.co.uk/news/videos/cmjrr240nz4wo), 25 December 2026. Every quotation from the King was checked against the video and its subtitles.
 - British Library. [Harold Wilson: harness the white heat of a scientific revolution](https://www.bl.uk/stories/blogs/posts/recording-of-the-week-harold-wilson-s-1963-pledge-to-harness-the-white-heat-of-a-scientific-revolution), October 2023.
 
-<span style="color:grey">Reel voice: Chatterbox (open-source TTS). Music: "Clear Air" by Kevin MacLeod (incompetech.com), CC BY 4.0.</span>
+<span style="color:grey">Reel voice: Chatterbox (open-source TTS). Clips of the King in the reel: BBC News, The King's Christmas Message, 25 Dec 2026. Music: "When The Wind Blows" by Kevin MacLeod (incompetech.com), CC BY 4.0.</span>
 
 <iframe src="https://hhealthaidaily.substack.com/embed" width="100%" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>

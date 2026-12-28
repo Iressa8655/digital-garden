@@ -8,6 +8,7 @@ topic: Sudan's civil war
 cover: 271226b-cover-world.png
 description: "Sudan says fighters crossed from Ethiopia to attack it. Ethiopia denies it. What each side says, what has been checked, and who is already fleeing."
 reel: 281226-world-v2.mp4
+ig: https://www.instagram.com/reel/DhfbCNgq5YN/
 ---
 
 ![[281226-world-v2.mp4]]
