@@ -8,6 +8,7 @@ topic: Food and shopping
 cover: 281226b-cover-biz.png
 description: "A study matched the shopping of thousands of US homes with who had started a GLP-1 drug. They mostly didn't swap foods. They bought less."
 reel: 281226b-biz.mp4
+ig: https://www.instagram.com/reel/DhfyXQXBhQO/
 ---
 
 ![[281226b-biz.mp4]]
