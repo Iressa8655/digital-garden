@@ -5,7 +5,7 @@ tags: [english, daily-growth, vocabulary, british-english]
 category: English
 cover: 271226b-cover-eng.png
 description: "What you say when everyone agrees, the verb for making a feeling weaker, and the verb for making a person feel small, with real clips."
-ig: [https://www.instagram.com/reel/DhdTVgEhoPj/, https://www.instagram.com/reel/DhdTqgqqDKw/, https://www.instagram.com/reel/DhdT71ChNpC/]
+ig: [https://www.instagram.com/reel/DhdTVgEhoPj/, https://www.instagram.com/reel/DhfeLJmIveQ/, https://www.instagram.com/reel/DhfeLItIN28/]
 ---
 
 ![[271226b-eng-on-the-same-page.mp4]]

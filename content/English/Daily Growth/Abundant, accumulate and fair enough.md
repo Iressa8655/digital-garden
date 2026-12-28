@@ -5,6 +5,7 @@ tags: [english, daily-growth, vocabulary, british-english]
 category: English
 cover: 271226-cover-eng.png
 description: "A word for having plenty, a word for slowly piling things up, and the two-word reply Brits use to accept a reason without arguing."
+ig: [https://www.instagram.com/reel/DhfeK09zf1P/, https://www.instagram.com/reel/DhfeKwlMhAG/]
 ---
 
 ![[271226-eng-fair-enough.mp4]]
