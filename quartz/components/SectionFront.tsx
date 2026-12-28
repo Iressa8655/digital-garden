@@ -12,6 +12,7 @@ const SECTIONS = [
   "Sports",
   "Personal Development",
   "Biographies",
+  "World",
 ]
 
 // Section front door: the section's daily readings as cover cards, newest first.

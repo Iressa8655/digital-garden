@@ -1,0 +1,12 @@
+---
+title: Daily Growth, World
+layout: cards
+description: "One world story a day, from the primary sources. Watch the 60-second reel, then read the full story."
+follow:
+  YouTube: https://www.youtube.com/@hhealthbusiness
+  Instagram: https://www.instagram.com/hhealth.business/
+  Threads: https://www.threads.com/@hhealth.business
+  Facebook: https://www.facebook.com/profile.php?id=61597665374708
+---
+
+One world story a day, from the primary sources. Watch the 60-second reel, then read the full story.

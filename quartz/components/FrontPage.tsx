@@ -6,7 +6,7 @@ import { QuartzPluginData } from "../plugins/vfile"
 
 const SUBSTACK = "https://hhealthaidaily.substack.com"
 
-// The nine sections, in the order of the nav (her plan, 2026-12-20).
+// The ten sections, in the order of the nav (her plan, 2026-12-20; World added 2026-12-27).
 const SECTIONS: [string, string][] = [
   ["Medicine", "One MRCS topic a day, in depth"],
   ["Medical Technology", "AI methods and trends, explained"],
@@ -17,6 +17,7 @@ const SECTIONS: [string, string][] = [
   ["Sports", "Technique and training"],
   ["Personal Development", "The mind and the longer view"],
   ["Biographies", "One remarkable life a day"],
+  ["World", "World news and politics, explained"],
 ]
 
 export type Post = {
@@ -219,7 +220,7 @@ const FrontPage: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps
           </div>
         </div>
       </div>
-      <h3 class="rule sections-head">Nine sections</h3>
+      <h3 class="rule sections-head">Ten sections</h3>
       <div class="sections">
         {SECTIONS.map(([name, line]) => {
           const latest = posts.find((p) => p.section === name)
