@@ -10,6 +10,7 @@ topic: Claude Code
 cover: 281226b-cover-tech.png
 description: "Two answers you already know can catch a wrong list. We gave Claude Code eight made-up patients and a small check that says pass or fail. Episode 1 of 8."
 reel: 281226b-tech.mp4
+ig: https://www.instagram.com/reel/Dhf_em5BjHL/
 ---
 
 ![[281226b-tech.mp4]]
