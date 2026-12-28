@@ -15,6 +15,8 @@ author: Sun Tzu
 
 ![[271226-art-of-war-ep2.mp4]]
 
+![[281226b-art-of-war-ep3.mp4]]
+
 <span style="color:#3F8AE8">📚</span> **<span style="color:#3F8AE8">Sun Tzu, The Art of War, translated by Lionel Giles (1910)</span>**
 
 ![[attachments/271226-art-of-war-book.jpg|240]]  
@@ -140,11 +142,72 @@ author: Sun Tzu
 
 ---
 
+# Part 3. What if the fight comes to you?
+
+**<span style="color:#0B4FA8">Be hard to beat, then wait.</span>**
+
+<span style="color:#1A6FDB">Part two said the best win needs no fight. But sometimes somebody else brings the fight to you. Our scene: Ana runs a small café, and a big coffee chain opens across the road (a made-up example). She panics, cuts her prices, and a month later she is losing money on every cup.</span>
+
+## 3.1 Get safe first
+
+<span style="color:#9A4700">Chapter four, *Tactical Dispositions*, begins with a surprise. It does not begin with attacking. It begins with making sure you cannot lose.</span>
+
+> “The good fighters of old first put themselves beyond the possibility of defeat, and then waited for an opportunity of defeating the enemy.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter IV, 1. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=The%20good%20fighters%20of%20old%20first%20put%20themselves%20beyond">Read the line</a>.</span>
+
+![[attachments/281226b-art-of-war-ep3-b.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 3.2 The part that is in your hands
+
+<span style="color:#4A1F7A">Why start there? Because it is the half you control. For Ana that means normal prices again, regulars she knows by name, a coffee machine that works, and a little money put aside, so that one bad month cannot close her.</span>
+
+> “To secure ourselves against defeat lies in our own hands, but the opportunity of defeating the enemy is provided by the enemy himself.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter IV, 2. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=To%20secure%20ourselves%20against%20defeat%20lies%20in%20our%20own">Read the line</a>.</span>
+
+![[attachments/281226b-art-of-war-ep3-c.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 3.3 Winning is almost boring
+
+<span style="color:#14693A">We like stories about brave, clever wins. Sun Tzu's good fighter gets no applause at all. For Ana it is a list of things she does not do: no price war, and no loan taken out in a panic.</span>
+
+> “He wins his battles by making no mistakes.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter IV, 13. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=He%20wins%20his%20battles%20by%20making%20no%20mistakes.">Read the line</a>.</span>
+
+![[attachments/281226b-art-of-war-ep3-d.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 3.4 Wait, and watch
+
+<span style="color:#0A5E63">The other half is not in your hands. The opening comes from the other side, so the job is to watch for it. At eight one morning Ana sees the queue at the chain run right out of the door.</span>
+
+> “the victorious strategist only seeks battle after the victory has been won”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter IV, 15. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=the%20victorious%20strategist%20only%20seeks%20battle%20after%20the%20victory">Read the line</a>.</span>
+
+![[attachments/281226b-art-of-war-ep3-e.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 3.5 Then move, fast
+
+<span style="color:#8E1B5E">Chapter five, *Energy*, is about the moment you do act. The waiting is slow, and the move is quick. The next morning Ana has a table outside her door with hot coffee ready to go.</span>
+
+> “The quality of decision is like the well-timed swoop of a falcon which enables it to strike and destroy its victim.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter V, 13. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=The%20quality%20of%20decision%20is%20like%20the%20well%2Dtimed%20swoop">Read the line</a>.</span>
+
+![[attachments/281226b-art-of-war-ep3-f.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+<span style="color:#8E1B5E">Chapter five also teaches “simulated disorder”, which means pretending to be weak to fool the enemy. That belongs on a battlefield, so the reel leaves it out.</span>
+
+**<span style="color:#1A6FDB">The question it leaves:</span>** <span style="color:#1A6FDB">Ana's new plan works. What happens when the world changes and it stops working? That is part four.</span>
+
+---
+
 # Coming next
 
 <span style="color:#0A5E63">Two parts a day, in order:</span>
 
-- **<span style="color:#0E8A8F">Part 3.</span>** <span style="color:#0E8A8F">Be hard to beat, then wait (chapters IV and V)</span>
 - **<span style="color:#2BA9AE">Part 4.</span>** <span style="color:#2BA9AE">Be like water (chapter VI)</span>
 - **<span style="color:#0A5E63">Part 5.</span>** <span style="color:#0A5E63">The long way round, and five faults of a leader (chapters VII and VIII)</span>
 - **<span style="color:#0E8A8F">Part 6.</span>** <span style="color:#0E8A8F">Read the ground and the signs (chapters IX to XI)</span>
