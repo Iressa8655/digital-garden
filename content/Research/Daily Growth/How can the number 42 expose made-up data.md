@@ -8,6 +8,7 @@ topic: Random numbers in published data
 cover: 281226b-cover-res.png
 description: "Many programmers start their random numbers with 42, a joke from 1978. The same start always gives the same numbers, so made-up data can be spotted."
 reel: 281226b-res.mp4
+ig: https://www.instagram.com/reel/DhgADxOgyVR/
 ---
 
 ![[281226b-res.mp4]]
