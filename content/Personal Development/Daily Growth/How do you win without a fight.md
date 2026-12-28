@@ -17,6 +17,8 @@ author: Sun Tzu
 
 ![[281226b-art-of-war-ep3.mp4]]
 
+![[281226b-art-of-war-ep4.mp4]]
+
 <span style="color:#3F8AE8">📚</span> **<span style="color:#3F8AE8">Sun Tzu, The Art of War, translated by Lionel Giles (1910)</span>**
 
 ![[attachments/271226-art-of-war-book.jpg|240]]  
@@ -204,11 +206,70 @@ author: Sun Tzu
 
 ---
 
+# Part 4. What if the old plan stops working?
+
+**<span style="color:#7A5C00">Be like water.</span>**
+
+<span style="color:#A67C00">Our scene: Priya got fit last year by running every evening (a made-up example). This year she has a new job and late meetings. She tries the same plan, manages two runs in six weeks, and decides she is lazy. Chapter six, *Weak Points and Strong*, has a kinder explanation.</span>
+
+## 4.1 Blame the plan
+
+<span style="color:#0B4FA8">A plan that won once is easy to love. Sun Tzu says to let it go. Priya's life has changed, so the plan has to change too.</span>
+
+> “Do not repeat the tactics which have gained you one victory, but let your methods be regulated by the infinite variety of circumstances.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter VI, 28. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=Do%20not%20repeat%20the%20tactics%20which%20have%20gained%20you">Read the line</a>.</span>
+
+![[attachments/281226b-art-of-war-ep4-b.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 4.2 Water meets a rock
+
+<span style="color:#9A4700">Then comes the picture the whole chapter is remembered for. Water does not argue with a rock. It finds the way round.</span>
+
+> “Water shapes its course according to the nature of the ground over which it flows”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter VI, 31. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=Water%20shapes%20its%20course%20according%20to%20the%20nature%20of">Read the line</a>.</span>
+
+![[attachments/281226b-art-of-war-ep4-c.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 4.3 Go round what is strong
+
+<span style="color:#4A1F7A">So where is the rock? For Priya it is the evening, full of late meetings, with no energy left. The easy ground is her lunch break, because nobody ever books it.</span>
+
+> “the way is to avoid what is strong and to strike at what is weak.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter VI, 30. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=the%20way%20is%20to%20avoid%20what%20is%20strong%20and">Read the line</a>.</span>
+
+![[attachments/281226b-art-of-war-ep4-d.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 4.4 Put your effort in one place
+
+<span style="color:#14693A">New year, new diet, five a.m. alarm, evening runs. It feels like more effort, and it spreads you thin. Priya picks one change: twenty minutes, at lunch.</span>
+
+> “If he sends reinforcements everywhere, he will everywhere be weak.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter VI, 17. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=If%20he%20sends%20reinforcements%20everywhere%2C%20he%20will%20everywhere%20be">Read the line</a>.</span>
+
+![[attachments/281226b-art-of-war-ep4-e.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 4.5 No constant shape
+
+<span style="color:#0A5E63">The chapter's last word on it is worth keeping. Next year the ground will change again, and that is fine.</span>
+
+> “just as water retains no constant shape, so in warfare there are no constant conditions.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter VI, 32. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=just%20as%20water%20retains%20no%20constant%20shape%2C%20so%20in">Read the line</a>.</span>
+
+![[attachments/281226b-art-of-war-ep4-f.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+**<span style="color:#A67C00">The question it leaves:</span>** <span style="color:#A67C00">If the direct way is blocked, can the long way round be the quickest? That is part five.</span>
+
+---
+
 # Coming next
 
 <span style="color:#0A5E63">Two parts a day, in order:</span>
 
-- **<span style="color:#2BA9AE">Part 4.</span>** <span style="color:#2BA9AE">Be like water (chapter VI)</span>
 - **<span style="color:#0A5E63">Part 5.</span>** <span style="color:#0A5E63">The long way round, and five faults of a leader (chapters VII and VIII)</span>
 - **<span style="color:#0E8A8F">Part 6.</span>** <span style="color:#0E8A8F">Read the ground and the signs (chapters IX to XI)</span>
 - **<span style="color:#2BA9AE">Part 7.</span>** <span style="color:#2BA9AE">Never act in anger, and the whole book in one go (chapters XII and XIII)</span>
