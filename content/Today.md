@@ -8,6 +8,16 @@ One short guided reading a day in each section, each with a 60-second reel. Newe
 
 ## 28 December 2026
 
+- 🩺 **Medical Technology.** ![[attachments/281226b-cover-tech.png|160]] [[Medical Technology/Daily Growth/How do you know Claude got it right|How do you know Claude got it right?]]
+- 🩻 **Medicine.** ![[attachments/281226b-cover-med.png|160]] [[Medicine/Daily Growth/What do you give first when potassium is high|Potassium 7.4 and a widening ECG. What do you give first?]]
+- 🌍 **World.** ![[attachments/281226b-cover-world.png|160]] [[World/Daily Growth/Why is Ebola still spreading in Congo|Why is Ebola still spreading in Congo?]]
+- 💼 **Business.** ![[attachments/281226b-cover-biz.png|160]] [[Business/Daily Growth/What happens to the food bill on slimming drugs|What happens to the food bill on slimming drugs?]]
+- 🔬 **Research.** ![[attachments/281226b-cover-res.png|160]] [[Research/Daily Growth/How can the number 42 expose made-up data|How can the number 42 expose made-up data?]]
+- 🏸 **Sports.** ![[attachments/281226b-cover-spo.png|160]] [[Sports/Daily Growth/Is your Romanian deadlift turning into a squat|Is your Romanian deadlift turning into a squat?]]
+- 📚 **Personal Development, The Art of War, parts 3 and 4 of 7.** ![[attachments/271226-cover-pd-artofwar.png|160]] [[Personal Development/Daily Growth/How do you win without a fight|How do you win without a fight?]]
+- 📖 **Biographies.** ![[attachments/281226b-cover-bio.png|160]] [[Biographies/Daily Growth/He paid for reading lessons in bread|Frederick Douglass]]
+- ✍️ **Academic Writing.** ![[attachments/281226b-cover-aw.png|160]] [[Academic Writing/Daily Growth/Does your IELTS essay say which reason matters most|Does your IELTS essay say which reason matters most?]]
+- 🗣️ **English.** ![[attachments/281226b-cover-eng.png|160]] [[English/Daily Growth/Overlook, flabbergasted and crunch time|Overlook, flabbergasted and crunch time]]
 - 🤖 **Medical Technology, one-off.** ![[attachments/281226-cover-king.png|160]] [[Medical Technology/Daily Growth/What did the King really say about AI at Christmas|What did the King really say about AI at Christmas?]]
 - 🩺 **Medical Technology.** ![[attachments/271226b-cover-tech.png|160]] [[Medical Technology/Daily Growth/What should you ask before using an AI scribe|What should you ask before using an AI scribe?]]
 - 🩻 **Medicine.** ![[attachments/271226b-cover-med.png|160]] [[Medicine/Daily Growth/Which nerves are hurt when a baby's arm hangs still|A baby's arm hangs still, but the hand grips. Which nerves?]]
