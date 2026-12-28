@@ -9,6 +9,7 @@ part: Part A
 area: Physiology
 topic: Hyperkalaemia, ECG and treatment
 reel: 281226b-med.mp4
+ig: https://www.instagram.com/reel/Dhf-q7HR5hU/
 quiz:
   stem: "A 67-year-old man has weakness and little urine output two days after emergency bowel surgery. He is alert, with a blood pressure of 118/70 mmHg. A repeat sample confirms a serum potassium of 7.4 mmol/L. His ECG shows tall T waves, no P waves and broad QRS complexes. Which treatment should be given first?"
   options: ["Haemodialysis", "Intravenous calcium gluconate", "Intravenous insulin with glucose", "Nebulised salbutamol", "Oral sodium zirconium cyclosilicate"]
