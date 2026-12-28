@@ -5,7 +5,7 @@ tags: [english, daily-growth, vocabulary, british-english]
 category: English
 cover: 281226b-cover-eng.png
 description: "What you call the moment when time runs out, the word for being too surprised to speak, and the verb for missing something, with real clips."
-reel: 281226b-eng-crunch-time.mp4
+ig: [https://www.instagram.com/reel/Dhf5PiHuomD/]
 ---
 
 ![[281226b-eng-crunch-time.mp4]]
