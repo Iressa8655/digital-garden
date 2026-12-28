@@ -5,12 +5,12 @@ tags: [business, world-news, ukraine, daily-growth]
 category: Business
 cover: 271226-cover-biz.png
 description: "Kyiv had 48 quiet hours at Christmas. About an hour after the truce ran out, missiles came back. What a truce with an end time really means."
-reel: 271226-business-kyiv-truce.mp4
-ig: https://www.instagram.com/reel/DhcmSuDMuiJ/
+reel: 271226-business-kyiv-truce-v2.mp4
+ig: https://www.instagram.com/reel/DhfVtICgQPG/
 topic: World news
 ---
 
-![[271226-business-kyiv-truce.mp4]]
+![[271226-business-kyiv-truce-v2.mp4]]
 
 **Short answer: because the truce had an end time, and it was a pause, not a peace deal.**
 

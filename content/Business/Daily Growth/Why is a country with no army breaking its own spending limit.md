@@ -7,11 +7,11 @@ area: World economy
 topic: Government budgets
 cover: 271226b-cover-biz.png
 description: "Japan's cabinet approved a record 13.4 trillion yen for defence, 48% more in one year. Why a country that capped its own spending changed its mind."
-reel: 271226b-biz.mp4
-ig: https://www.instagram.com/reel/DhdJmhMSagc/
+reel: 271226b-biz-v2.mp4
+ig: https://www.instagram.com/reel/DhfVtJQPhh0/
 ---
 
-![[271226b-biz.mp4]]
+![[271226b-biz-v2.mp4]]
 
 **Short answer: Japan limited its own defence budget for decades. Its neighbourhood has changed, so the budget is changing too.**
 
@@ -149,6 +149,6 @@ A **fiscal year** is the twelve months a government uses for its accounts.
 - [Japan targets 2% defense spending](https://www.nippon.com/en/japan-data/h02457/). Nippon.com, Japan Data.
 - [The Constitution of Japan](https://www.ndl.go.jp/constitution/e/etc/c01.html), Article 9.
 
-<span style="color:grey">Reel voice: Chatterbox (open-source TTS). Music: "Lobby Time" by Kevin MacLeod (incompetech.com), CC BY 4.0.</span>
+<span style="color:grey">Reel voice: Chatterbox (open-source TTS). Music: "Healing" by Kevin MacLeod (incompetech.com), CC BY 4.0.</span>
 
 <iframe src="https://hhealthaidaily.substack.com/embed" width="100%" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
