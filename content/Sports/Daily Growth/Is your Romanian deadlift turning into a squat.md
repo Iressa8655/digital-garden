@@ -8,6 +8,7 @@ topic: Romanian deadlift
 cover: 281226b-cover-spo.png
 description: "In a Romanian deadlift the hips move back and the knees stay softly bent. Bend the knees too much and it becomes a kind of squat."
 reel: 281226b-spo.mp4
+ig: https://www.instagram.com/reel/Dhf5rsqC32t/
 ---
 
 ![[281226b-spo.mp4]]
