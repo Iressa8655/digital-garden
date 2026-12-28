@@ -6,7 +6,7 @@ category: Personal Development
 cover: 271226-cover-pd-artofwar.png
 description: "The Art of War by Sun Tzu in seven short reels: an ancient book on war, read as a guide to everyday hard conversations."
 reel: 271226-art-of-war-ep1.mp4
-ig: [https://www.instagram.com/reel/Dhc1O32sm8j/, https://www.instagram.com/reel/Dhc2t2aHiCn/]
+ig: [https://www.instagram.com/reel/Dhc1O32sm8j/, https://www.instagram.com/reel/Dhc2t2aHiCn/, https://www.instagram.com/reel/Dhfli4Ft8KL/]
 book: The Art of War
 author: Sun Tzu
 ---
