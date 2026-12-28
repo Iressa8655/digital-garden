@@ -7,6 +7,7 @@ topic: AI and society
 cover: 281226-cover-king.png
 description: "The King's Christmas message made headlines about AI, yet he never said the words. Here is what he did say, line by line."
 reel: 281226-king-v2.mp4
+ig: https://www.instagram.com/reel/DhfcHivFBaK/
 ---
 
 ![[281226-king-v2.mp4]]
