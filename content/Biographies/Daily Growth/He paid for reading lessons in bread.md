@@ -9,6 +9,7 @@ book: Narrative of the Life of Frederick Douglass
 cover: 281226b-cover-bio.png
 description: "Frederick Douglass was born into slavery. When his reading lessons were stopped, he gave bread to hungry boys in the street, and they helped him read."
 reel: 281226b-bio.mp4
+ig: https://www.instagram.com/reel/Dhf0i1DhT8A/
 ---
 
 ![[281226b-bio.mp4]]
