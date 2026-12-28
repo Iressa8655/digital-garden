@@ -7,10 +7,10 @@ area: Africa
 topic: Sudan's civil war
 cover: 271226b-cover-world.png
 description: "Sudan says fighters crossed from Ethiopia to attack it. Ethiopia denies it. What each side says, what has been checked, and who is already fleeing."
-reel: 271226b-world.mp4
+reel: 281226-world-v2.mp4
 ---
 
-![[271226b-world.mp4]]
+![[281226-world-v2.mp4]]
 
 **A war inside Sudan has reached the border with Ethiopia. That is how one war can pull in a second country.**
 
@@ -137,6 +137,6 @@ The result was not known when this page was written.
 - [US says RSF attacked Sudan's army from across international borders](https://thedefensepost.com/2026/12/27/us-says-rsf-attacked-sudans-army-from-across-international-borders/). The Defense Post, 27 December 2026.
 - [UN Security Council to hold emergency meeting Monday](https://www.aa.com.tr/en/middle-east/un-security-council-to-hold-emergency-meeting-monday-on-sudan-ethiopia-tensions/4171317). Anadolu Agency, 25 December 2026.
 
-<span style="color:grey">Reel voice: Chatterbox (open-source TTS). Music: "Lobby Time" by Kevin MacLeod (incompetech.com), CC BY 4.0.</span>
+<span style="color:grey">Reel voice: Chatterbox (open-source TTS). Music: "Plaint" by Kevin MacLeod (incompetech.com), CC BY 4.0.</span>
 
 <iframe src="https://hhealthaidaily.substack.com/embed" width="100%" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
