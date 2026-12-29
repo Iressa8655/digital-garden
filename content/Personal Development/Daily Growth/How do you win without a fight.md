@@ -19,6 +19,8 @@ author: Sun Tzu
 
 ![[281226b-art-of-war-ep4.mp4]]
 
+![[291226-art-of-war-ep5.mp4]]
+
 <span style="color:#3F8AE8">📚</span> **<span style="color:#3F8AE8">Sun Tzu, The Art of War, translated by Lionel Giles (1910)</span>**
 
 ![[attachments/271226-art-of-war-book.jpg|240]]  
@@ -266,11 +268,72 @@ author: Sun Tzu
 
 ---
 
+# Part 5. Why is the long way round often quicker?
+
+**<span style="color:#0A5E63">The long way round can be the quickest.</span>**
+
+<span style="color:#0E8A8F">Part four said to go round what is strong. Our scene: Mia has an exam in two weeks (a made-up example). She cuts her sleep, skips meals and studies all night. By day ten she is ill and cannot take in a single page. Chapter seven, *Manœuvering*, and chapter eight, *Variation of Tactics*, explain why.</span>
+
+## 5.1 Rushing loses most of the army
+
+<span style="color:#0B4FA8">Sun Tzu describes an army that marches day and night to get somewhere first. The strong pull ahead, the tired drop behind, and most never arrive. Mia's all-nighters are the same march.</span>
+
+> “The stronger men will be in front, the jaded ones will fall behind, and on this plan only one-tenth of your army will reach its destination.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter VII, 8. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=The%20stronger%20men%20will%20be%20in%20front%2C%20the%20jaded">Read the line</a>.</span>
+
+![[attachments/291226-art-of-war-ep5-b.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 5.2 Make the long road the fast one
+
+<span style="color:#9A4700">His answer sounds like a riddle. The skill is to make the winding road work like the straight one. For Mia that means eight hours' sleep, two hours of study a day, and a walk.</span>
+
+> “The difficulty of tactical manœuvering consists in turning the devious into the direct, and misfortune into gain.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter VII, 3. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=The%20difficulty%20of%20tactical%20man%C5%93uvering%20consists%20in%20turning%20the">Read the line</a>.</span>
+
+![[attachments/291226-art-of-war-ep5-c.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 5.3 Five faults inside the leader
+
+<span style="color:#4A1F7A">Chapter eight turns from the road to the person in charge. Sun Tzu lists five faults: recklessness, cowardice, a hasty temper, a touchy sense of honour, and too much worry about one's men. Each one pushes a leader into a bad move.</span>
+
+> “There are five dangerous faults which may affect a general”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter VIII, 12. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=There%20are%20five%20dangerous%20faults%20which%20may%20affect%20a">Read the line</a>.</span>
+
+![[attachments/291226-art-of-war-ep5-d.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 5.4 Mia's fault
+
+<span style="color:#14693A">Staying up all night felt brave. Sun Tzu would call it the first fault on his list.</span>
+
+> “Recklessness, which leads to destruction;”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter VIII, 12. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=Recklessness%2C%20which%20leads%20to%20destruction%3B">Read the line</a>.</span>
+
+![[attachments/291226-art-of-war-ep5-e.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 5.5 Think before you move
+
+<span style="color:#0A5E63">The rule that comes out of chapter seven is plain. Mia plans her two weeks before she opens a single book.</span>
+
+> “Ponder and deliberate before you make a move.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter VII, 21. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=Ponder%20and%20deliberate%20before%20you%20make%20a%20move.">Read the line</a>.</span>
+
+![[attachments/291226-art-of-war-ep5-f.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+<span style="color:#0A5E63">Chapter seven also praises dissimulation, which means hiding your plans to fool the enemy. That belongs on a battlefield, so the reel leaves it out.</span>
+
+**<span style="color:#0E8A8F">The question it leaves:</span>** <span style="color:#0E8A8F">How do you spot that the people around you are struggling, before they say a word? That is part six.</span>
+
+---
+
 # Coming next
 
 <span style="color:#0A5E63">Two parts a day, in order:</span>
 
-- **<span style="color:#0A5E63">Part 5.</span>** <span style="color:#0A5E63">The long way round, and five faults of a leader (chapters VII and VIII)</span>
 - **<span style="color:#0E8A8F">Part 6.</span>** <span style="color:#0E8A8F">Read the ground and the signs (chapters IX to XI)</span>
 - **<span style="color:#2BA9AE">Part 7.</span>** <span style="color:#2BA9AE">Never act in anger, and the whole book in one go (chapters XII and XIII)</span>
 
