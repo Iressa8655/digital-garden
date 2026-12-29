@@ -8,6 +8,7 @@ topic: Sheikh Hasina's return bid at Petrapole
 cover: 291226-cover-world.png
 description: "Bangladesh's ousted prime minister walked to the border and turned back. Dhaka says the only way home is extradition, to face a death sentence."
 reel: 291226-world.mp4
+ig: https://www.instagram.com/reel/DhhQCy1oZr-/
 ---
 
 ![[291226-world.mp4]]
