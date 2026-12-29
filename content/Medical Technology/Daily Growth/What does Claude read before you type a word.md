@@ -10,6 +10,7 @@ topic: Claude Code
 cover: 291226-cover-tech.png
 description: "Every new chat, Claude Code starts from zero, except for one file it reads every time. One line in CLAUDE.md fixed our made-up clinic list in four runs out of four. Episode 2 of 8."
 reel: 291226-tech.mp4
+ig: https://www.instagram.com/reel/Dhg9LgAPa_r/
 ---
 
 ![[291226-tech.mp4]]
