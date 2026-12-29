@@ -21,6 +21,8 @@ author: Sun Tzu
 
 ![[291226-art-of-war-ep5.mp4]]
 
+![[291226-art-of-war-ep6.mp4]]
+
 <span style="color:#3F8AE8">📚</span> **<span style="color:#3F8AE8">Sun Tzu, The Art of War, translated by Lionel Giles (1910)</span>**
 
 ![[attachments/271226-art-of-war-book.jpg|240]]  
@@ -330,11 +332,72 @@ author: Sun Tzu
 
 ---
 
+# Part 6. How do you know your people are struggling?
+
+**<span style="color:#8E1B5E">Read the signs, then look after your people.</span>**
+
+<span style="color:#C2338A">Part five looked at the faults inside a leader. Now we look outwards. Our scene: Ben runs a busy restaurant kitchen (a made-up example). Every day he asks if all is good, and everyone says they are fine. Then, in one week, two cooks quit. Chapters nine to eleven hold the signs he missed.</span>
+
+## 6.1 Bodies speak first
+
+<span style="color:#0B4FA8">Chapter nine, *The Army on the March*, is a long list of small signs for reading an army's camp. Sun Tzu wrote them about the enemy. They work just as well on your own team.</span>
+
+> “When the soldiers stand leaning on their spears, they are faint from want of food.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter IX, 29. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=When%20the%20soldiers%20stand%20leaning%20on%20their%20spears%2C%20they">Read the line</a>.</span>
+
+![[attachments/291226-art-of-war-ep6-b.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 6.2 Anger at the top means tiredness below
+
+<span style="color:#9A4700">In Ben's kitchen the head chef snaps at everyone, and the cooks whisper in little groups. The same list reads men whispering together in small knots as a sign of an unhappy camp.</span>
+
+> “If the officers are angry, it means that the men are weary.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter IX, 33. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=If%20the%20officers%20are%20angry%2C%20it%20means%20that%20the">Read the line</a>.</span>
+
+![[attachments/291226-art-of-war-ep6-c.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 6.3 Treat them like your own
+
+<span style="color:#4A1F7A">Chapter ten, *Terrain*, says what a good leader does next.</span>
+
+> “Regard your soldiers as your children, and they will follow you into the deepest valleys”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter X, 25. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=Regard%20your%20soldiers%20as%20your%20children%2C%20and%20they%20will">Read the line</a>.</span>
+
+![[attachments/291226-art-of-war-ep6-d.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 6.4 Kind, and firm
+
+<span style="color:#14693A">The very next line is the warning. Kindness without clear rules spoils a team. Ben gives everyone a proper break every shift, and the same clear rules for all.</span>
+
+> “then your soldiers must be likened to spoilt children”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter X, 26. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=then%20your%20soldiers%20must%20be%20likened%20to%20spoilt%20children">Read the line</a>.</span>
+
+![[attachments/291226-art-of-war-ep6-e.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 6.5 Study their well-being
+
+<span style="color:#0A5E63">Chapter eleven, *The Nine Situations*, puts it in one short order. A month later, nobody else in Ben's kitchen has quit.</span>
+
+> “Carefully study the well-being of your men”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter XI, 22. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=Carefully%20study%20the%20well%2Dbeing%20of%20your%20men">Read the line</a>.</span>
+
+![[attachments/291226-art-of-war-ep6-f.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+<span style="color:#0A5E63">Chapter eleven also tells a general to throw his soldiers into positions with no escape. That is about war, not a kitchen, so the reel leaves it out.</span>
+
+**<span style="color:#C2338A">The question it leaves:</span>** <span style="color:#C2338A">Ben spots his tired team in time. What happens when you are the one who is angry? That is part seven, the last.</span>
+
+---
+
 # Coming next
 
 <span style="color:#0A5E63">Two parts a day, in order:</span>
 
-- **<span style="color:#0E8A8F">Part 6.</span>** <span style="color:#0E8A8F">Read the ground and the signs (chapters IX to XI)</span>
 - **<span style="color:#2BA9AE">Part 7.</span>** <span style="color:#2BA9AE">Never act in anger, and the whole book in one go (chapters XII and XIII)</span>
 
 <span style="color:#0A5E63">📚</span> **<span style="color:#0A5E63">Get the book.</span>** <span style="color:#0A5E63">*The Art of War*, Sun Tzu, tr. Lionel Giles. Free and public domain at</span> [Project Gutenberg](https://www.gutenberg.org/ebooks/132)<span style="color:#0A5E63">.</span> [Audible UK](https://www.audible.co.uk/search?keywords=the+art+of+war+sun+tzu) <span style="color:#0A5E63">·</span> [Amazon UK](https://www.amazon.co.uk/s?k=the+art+of+war+sun+tzu+giles)
