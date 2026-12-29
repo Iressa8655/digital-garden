@@ -9,6 +9,7 @@ topic: The Key to IELTS Writing, Lesson 3, section 3.2
 cover: 291226-cover-aw.png
 description: "The Key to IELTS Writing, Lesson 3.2: how to argue with cause and effect, and why one giant sentence makes the chain impossible to follow."
 reel: 291226-aw.mp4
+ig: https://www.instagram.com/reel/DhhrGyOBuiY/
 ---
 
 ![[291226-aw.mp4]]
