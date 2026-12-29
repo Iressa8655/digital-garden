@@ -8,6 +8,7 @@ topic: Phrase searching and Automatic Term Mapping in PubMed
 cover: 291226-cover-res.png
 description: "Heart attack finds about 335,000 PubMed records. In quotes, about 6,000. Quotes switch off PubMed's help, so add the doctors' term yourself."
 reel: 291226-res.mp4
+ig: https://www.instagram.com/reel/DhhKQTpsJXJ/
 ---
 
 ![[291226-res.mp4]]
