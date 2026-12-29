@@ -9,6 +9,7 @@ book: Wonderful Adventures of Mrs. Seacole in Many Lands
 cover: 291226-cover-bio.png
 description: "Mary Seacole offered to nurse Britain's soldiers in the Crimean War. Four offices said no. So she paid her own way and went anyway."
 reel: 291226-bio.mp4
+ig: https://www.instagram.com/reel/Dhhk3dnQhiN/
 ---
 
 ![[291226-bio.mp4]]
