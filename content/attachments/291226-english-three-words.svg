@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" style="background:#fbf8f1">
+<g fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 250 L160 70 L260 250 Z"/><path d="M130 120 L160 145 L190 120"/><path d="M160 70 V30 M160 30 L200 42 L160 54"/>
+<circle cx="110" cy="230" r="10"/><path d="M110 240 v20"/>
+<path d="M360 60 h180 v200 h-180 z M385 95 h130 M385 125 h100"/>
+<path d="M620 220 A110 110 0 0 1 840 220"/><path d="M730 110 v14 M640 220 h14 M820 220 h-14"/><path d="M730 220 L800 150"/><circle cx="730" cy="220" r="9"/>
+</g>
+<text x="450" y="215" font-family="Georgia" font-size="52" text-anchor="middle" fill="#b3261e">1/10</text>
+<g font-family="Georgia" font-size="26" text-anchor="middle" fill="#1a1a1a">
+<text x="160" y="300">up for it</text><text x="450" y="300">abysmal</text><text x="730" y="300">accelerate</text></g>
+</svg>
