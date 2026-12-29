@@ -4,13 +4,15 @@ date: 2026-12-29
 tags: [english, daily-growth, vocabulary, british-english]
 category: English
 cover: 291226-cover-eng.png
-ig: [https://www.instagram.com/reel/DhiAZDLTESl/]
+ig: [https://www.instagram.com/reel/DhiAZDLTESl/, https://www.instagram.com/reel/DhiBr6iqPfZ/]
 description: "What Brits say when they are keen to try something, the word for a truly terrible result, and the verb for making things go faster, with real clips."
 ---
 
 ![[291226-eng-up-for-it.mp4]]
 
 ![[291226-eng-abysmal.mp4]]
+
+![[291226-eng-accelerate.mp4]]
 
 One phrase for saying yes to a challenge, a word for something really bad, and a verb for speeding up.
 Each has its own Short with clips from British TV, news and talks.
