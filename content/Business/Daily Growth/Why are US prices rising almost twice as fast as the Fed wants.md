@@ -8,6 +8,7 @@ topic: Prices and interest rates
 cover: 291226-cover-biz.png
 description: "US prices were 3.8% higher in November than a year before, almost twice the Fed's 2% goal. So the Fed made borrowing dearer. One small sign points the other way."
 reel: 291226-biz.mp4
+ig: https://www.instagram.com/reel/DhhEE0atIkv/
 ---
 
 ![[291226-biz.mp4]]
