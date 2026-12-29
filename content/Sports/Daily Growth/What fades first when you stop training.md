@@ -8,6 +8,7 @@ topic: Detraining
 cover: 291226-cover-spo.png
 description: "After four weeks off, fit soldiers kept their strength and VO2 max, but lasted three minutes less on a bike test and jumped lower."
 reel: 291226-spo.mp4
+ig: https://www.instagram.com/reel/DhhV8qEOLEg/
 ---
 
 ![[291226-spo.mp4]]
