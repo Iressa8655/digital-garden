@@ -6,6 +6,19 @@ title: Today
 
 One short guided reading a day in each section, each with a 60-second reel. Newest first.
 
+## 29 December 2026
+
+- 🩻 **Medicine.** ![[attachments/291226-cover-med.png|160]] [[Medicine/Daily Growth/Which nerve is hurt when the voice is hoarse after thyroid surgery|Hoarse after thyroid surgery, and one vocal fold is still. Which nerve?]]
+- 🩺 **Medical Technology.** ![[attachments/291226-cover-tech.png|160]] [[Medical Technology/Daily Growth/What does Claude read before you type a word|What does Claude read before you type a word?]]
+- 💼 **Business.** ![[attachments/291226-cover-biz.png|160]] [[Business/Daily Growth/Why are US prices rising almost twice as fast as the Fed wants|Why are US prices rising almost twice as fast as the Fed wants?]]
+- 🔬 **Research.** ![[attachments/291226-cover-res.png|160]] [[Research/Daily Growth/Why do quotes hide papers in PubMed|Why do quotes hide papers in PubMed?]]
+- 🌍 **World.** ![[attachments/291226-cover-world.png|160]] [[World/Daily Growth/Why did Sheikh Hasina turn back at the border|Why did Sheikh Hasina turn back at the border?]]
+- 🏸 **Sports.** ![[attachments/291226-cover-spo.png|160]] [[Sports/Daily Growth/What fades first when you stop training|What fades first when you stop training?]]
+- 📚 **Personal Development, The Art of War, parts 5 and 6 of 7.** ![[attachments/271226-cover-pd-artofwar.png|160]] [[Personal Development/Daily Growth/How do you win without a fight|How do you win without a fight?]]
+- 📖 **Biographies.** ![[attachments/291226-cover-bio.png|160]] [[Biographies/Daily Growth/Refused as a nurse she went anyway|Mary Seacole]]
+- ✍️ **Academic Writing.** ![[attachments/291226-cover-aw.png|160]] [[Academic Writing/Daily Growth/Do your long sentences break your argument|Do your long sentences break your argument?]]
+- 🗣️ **English.** ![[attachments/291226-cover-eng.png|160]] [[English/Daily Growth/Abysmal, accelerate and up for it|Abysmal, accelerate and up for it]]
+
 ## 28 December 2026
 
 - 🩺 **Medical Technology.** ![[attachments/281226b-cover-tech.png|160]] [[Medical Technology/Daily Growth/How do you know Claude got it right|How do you know Claude got it right?]]
@@ -80,30 +93,6 @@ One short guided reading a day in each section, each with a 60-second reel. Newe
 - 🩻 **Medicine.** ![[attachments/231226-cover-med.png|160]] [[Medicine/Daily Growth/Which structure belongs to the heart's conducting system|Which structure belongs to the heart's conducting system]]
 - ✍️ **Academic Writing.** ![[attachments/231226-cover-aw.png|160]] [[Academic Writing/Daily Growth/Three beliefs that keep your IELTS writing at band 6|Three beliefs that keep your IELTS writing at band 6]]
 - 🗣️ **English.** ![[attachments/231226-cover-eng.png|160]] [[English/Daily Growth/Abide by, accommodate and accustomed|Abide by, accommodate and accustomed]]
-
-## 22 December 2026
-
-- 🩻 **Medicine.** ![[attachments/221226-cover-med.png|160]] [[Medicine/Daily Growth/Which nerve fails after a mid-shaft humerus fracture|Which nerve fails after a mid-shaft humerus fracture]]
-
-## 21 December 2026
-
-- 🩺 **Medical Technology.** ![[attachments/211226-cover-medtech.png|160]] [[Medical Technology/Daily Growth/AI scribes save a little time and make some errors|AI scribes save a little time, and make some errors]]
-- 💼 **Business.** ![[attachments/211226-cover-biz.png|160]] [[Business/Daily Growth/A doctor built the AI scribe now Epic wants in|A doctor built the AI scribe, now Epic wants in]]
-- 🔬 **Research.** ![[attachments/211226-cover-res.png|160]] [[Research/Daily Growth/How to read a CONSORT flow diagram|How to read a CONSORT flow diagram]]
-- 🏸 **Sports.** ![[attachments/211226-cover-spo.png|160]] [[Sports/Daily Growth/Shoulder blades first on the lat pulldown|Shoulder blades first on the lat pulldown]]
-- 🌱 **Personal Development.** ![[attachments/211226-cover-pd.png|160]] [[Personal Development/Daily Growth/Rest on the shortest day|Rest on the shortest day]]
-- 📖 **Biographies.** ![[attachments/211226-cover-bio.png|160]] [[Biographies/Daily Growth/The neurologist who went too far|Oliver Sacks: A neurologist who was warned not to go too far]]
-- 🩻 **Medicine.** ![[attachments/211226-cover-med.png|160]] [[Medicine/Daily Growth/Acute appendicitis from belly button to theatre|Acute appendicitis, from belly button to theatre]]
-- ✍️ **Academic Writing.** ![[attachments/211226-cover-aw.png|160]] [[Academic Writing/Daily Growth/A Band 8 Plan for the Ageing Population Essay|A Band 8 plan for the ageing population essay]]
-- 🗣️ **English.** ![[attachments/211226-cover-eng.png|160]] [[English/Daily Growth/Gutted knackered and can't be bothered|Gutted, knackered and can't be bothered]]
-
-## 20 December 2026
-
-- 🩺 **Medical Technology.** [[Medical Technology/Daily Growth/Medical AI aces the exam then fails one trick|Medical AI aces the exam, then fails one trick]]
-
-## 19 December 2026
-
-- 🩺 **Medical Technology.** [[Medical Technology/Daily Growth/FDA cleared is not the same as proven|FDA cleared is not the same as proven]]
 
 ---
 
