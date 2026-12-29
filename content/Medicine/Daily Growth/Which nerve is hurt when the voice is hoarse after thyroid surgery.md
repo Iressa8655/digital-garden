@@ -9,6 +9,7 @@ part: Part A
 area: Anatomy
 topic: Recurrent laryngeal nerve injury after thyroidectomy
 reel: 291226-med.mp4
+ig: https://www.instagram.com/reel/Dhg3rEWPseg/
 quiz:
   stem: "A 45-year-old woman has a total thyroidectomy for a large multinodular goitre. The next morning her voice is hoarse and weak. Her serum calcium is normal. Flexible laryngoscopy shows that her left vocal fold does not move. Which nerve is most likely to have been injured?"
   options: ["Ansa cervicalis", "External branch of the superior laryngeal nerve", "Hypoglossal nerve", "Internal branch of the superior laryngeal nerve", "Recurrent laryngeal nerve"]
