@@ -8,6 +8,7 @@ topic: US strikes on a naval shipyard in Havana, 28 December 2026
 cover: 301226-cover-world.png
 description: "American jets bombed a naval shipyard in Havana. Washington says it held attack drones; Cuba says that is false. Trump calls it phase one."
 reel: 301226-world.mp4
+ig: https://www.instagram.com/reel/Dhjv1IzsSh7/
 ---
 
 ![[301226-world.mp4]]
