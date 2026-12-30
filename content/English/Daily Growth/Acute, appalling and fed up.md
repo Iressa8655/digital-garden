@@ -37,9 +37,7 @@ They are in sections 2 and 3 below. 答案在下面第 2 和第 3 節。
 
 ## 2.1 fed up
 
-<!-- SHORT:fed up -->
 <div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><iframe width="200" height="356" src="https://www.youtube.com/embed/F7DZTYuSfAE" title="fed up Short" frameborder="0" allowfullscreen></iframe></div>
-<!-- /SHORT -->
 
 **fed up** /ˌfed ˈʌp/
 
@@ -64,9 +62,7 @@ You are fed up because the problem is getting worse, fast. What word says a prob
 
 ## 3.1 acute
 
-<!-- SHORT:acute -->
 <div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><iframe width="200" height="356" src="https://www.youtube.com/embed/KAnykNgdkb4" title="acute Short" frameborder="0" allowfullscreen></iframe></div>
-<!-- /SHORT -->
 
 **acute** /əˈkjuːt/
 
@@ -87,9 +83,7 @@ Some problems are not only serious but shocking to see. Which word says somethin
 
 ## 3.2 appalling
 
-<!-- SHORT:appalling -->
 <div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><iframe width="200" height="356" src="https://www.youtube.com/embed/aImC04D63_s" title="appalling Short" frameborder="0" allowfullscreen></iframe></div>
-<!-- /SHORT -->
 
 **appalling** /əˈpɔːlɪŋ/
 
