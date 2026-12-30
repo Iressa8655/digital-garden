@@ -6,6 +6,19 @@ title: Today
 
 One short guided reading a day in each section, each with a 60-second reel. Newest first.
 
+## 30 December 2026
+
+- 🩻 **Medicine.** ![[attachments/301226-cover-med.png|160]] [[Medicine/Daily Growth/Which structure was lost when the hands cramp after thyroid surgery|Cramps and tingling after thyroid surgery. What came out with the thyroid?]]
+- 🩺 **Medical Technology.** ![[attachments/301226-cover-tech.png|160]] [[Medical Technology/Daily Growth/Which instructions does Claude read only when it needs them|Which instructions does Claude read only when it needs them?]]
+- 💼 **Business.** ![[attachments/301226-cover-biz.png|160]] [[Business/Daily Growth/Why does Europe want its trade shield up faster in 2027|Why does Europe want its trade shield up faster in 2027?]]
+- 🔬 **Research.** ![[attachments/301226-cover-res.png|160]] [[Research/Daily Growth/Why do retracted cancer papers keep getting cited|Why do retracted cancer papers keep getting cited?]]
+- 🌍 **World.** ![[attachments/301226-cover-world.png|160]] [[World/Daily Growth/Why did America bomb a shipyard in Havana|Why did America bomb a shipyard in Havana?]]
+- 🏸 **Sports.** ![[attachments/301226-cover-spo.png|160]] [[Sports/Daily Growth/Where should the bar go in an overhead press|Where should the bar go in an overhead press?]]
+- 📚 **Personal Development, The Art of War, part 7 of 7.** ![[attachments/271226-cover-pd-artofwar.png|160]] [[Personal Development/Daily Growth/How do you win without a fight|How do you win without a fight?]]
+- 📖 **Biographies.** ![[attachments/301226-cover-bio.png|160]] [[Biographies/Daily Growth/His entrance exam was a broom|Booker T. Washington]]
+- ✍️ **Academic Writing.** ![[attachments/301226-cover-aw.png|160]] [[Academic Writing/Daily Growth/Does the word will make your IELTS argument weaker|Does the word will make your IELTS argument weaker?]]
+- 🗣️ **English.** ![[attachments/301226-cover-eng.png|160]] [[English/Daily Growth/Acute, appalling and fed up|Acute, appalling and fed up]]
+
 ## 29 December 2026
 
 - 🩻 **Medicine.** ![[attachments/291226-cover-med.png|160]] [[Medicine/Daily Growth/Which nerve is hurt when the voice is hoarse after thyroid surgery|Hoarse after thyroid surgery, and one vocal fold is still. Which nerve?]]
@@ -81,19 +94,3 @@ One short guided reading a day in each section, each with a 60-second reel. Newe
 
 - 🌱 **Personal Development.** ![[attachments/241226-cover-pd.png|160]] [[Personal Development/Daily Growth/Eat the frog first|Eat the frog first]]
 - 📖 **Biographies.** ![[attachments/241226-cover-bio.png|160]] [[Biographies/Daily Growth/The surgeon who read his own scan|Paul Kalanithi: A neurosurgeon who became the patient at 36]]
-
-## 23 December 2026
-
-- 🩺 **Medical Technology.** ![[attachments/231226-cover-medtech.png|160]] [[Medical Technology/Daily Growth/One trial, two scribes, one saved time|Does AI scribing really save time?]]
-- 💼 **Business.** ![[attachments/231226-cover-biz.png|160]] [[Business/Daily Growth/About one new car in seven in Europe is now Chinese|About one new car in seven in Europe is now Chinese]]
-- 🔬 **Research.** ![[attachments/231226-cover-res.png|160]] [[Research/Daily Growth/Read one paper a day in 15 minutes, without willpower|Read one paper a day in 15 minutes, without willpower]]
-- 🏸 **Sports.** ![[attachments/231226-cover-spo.png|160]] [[Sports/Daily Growth/Knees past your toes is not the problem|Knees past your toes is not the problem]]
-- 🌱 **Personal Development.** ![[attachments/231226-cover-pd.png|160]] [[Personal Development/Daily Growth/One percent better every day|One percent better every day]]
-- 📖 **Biographies.** ![[attachments/231226-cover-bio.png|160]] [[Biographies/Daily Growth/Franklin and his little book of faults|Benjamin Franklin and his little book of faults]]
-- 🩻 **Medicine.** ![[attachments/231226-cover-med.png|160]] [[Medicine/Daily Growth/Which structure belongs to the heart's conducting system|Which structure belongs to the heart's conducting system]]
-- ✍️ **Academic Writing.** ![[attachments/231226-cover-aw.png|160]] [[Academic Writing/Daily Growth/Three beliefs that keep your IELTS writing at band 6|Three beliefs that keep your IELTS writing at band 6]]
-- 🗣️ **English.** ![[attachments/231226-cover-eng.png|160]] [[English/Daily Growth/Abide by, accommodate and accustomed|Abide by, accommodate and accustomed]]
-
----
-
-Get every reading by email: [Hhealth AI Daily](https://hhealthaidaily.substack.com).
