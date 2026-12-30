@@ -10,6 +10,7 @@ topic: Claude Code
 cover: 301226-cover-tech.png
 description: "A skill is a file of steps Claude Code reads only when a task needs it. Our made-up GP-letter skill: 0 of 4 letters in our format without it, 4 of 4 with it. Episode 3 of 8."
 reel: 301226-tech.mp4
+ig: https://www.instagram.com/reel/Dhjddq_sT-h/
 ---
 
 ![[301226-tech.mp4]]
