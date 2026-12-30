@@ -9,6 +9,7 @@ topic: The Key to IELTS Writing, Lesson 3, section 3.3
 cover: 301226-cover-aw.png
 description: "The Key to IELTS Writing, Lesson 3.3: when you argue by predicting a result, the verb shows how sure you are. Be as sure as your evidence."
 reel: 301226-aw.mp4
+ig: https://www.instagram.com/reel/Dhkr88JBKIJ/
 ---
 
 ![[301226-aw.mp4]]
