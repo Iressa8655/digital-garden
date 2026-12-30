@@ -4,6 +4,7 @@ date: 2026-12-30
 tags: [english, daily-growth, vocabulary, british-english]
 category: English
 cover: 301226-cover-eng.png
+ig: [https://www.instagram.com/reel/Dhjn3mbOVb9/, https://www.instagram.com/reel/Dhjn_qzqEfA/, https://www.instagram.com/reel/DhjoJ_yhvP5/]
 description: "What Brits say when they have had enough, a word for a problem that is sharp and serious, and a word for something shockingly bad, with real clips."
 ---
 
@@ -37,7 +38,7 @@ They are in sections 2 and 3 below. 答案在下面第 2 和第 3 節。
 ## 2.1 fed up
 
 <!-- SHORT:fed up -->
-<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/301226-eng-fed-up.mp4" controls playsinline preload="metadata" style="width:200px;border-radius:8px"></video></div>
+<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><iframe width="200" height="356" src="https://www.youtube.com/embed/F7DZTYuSfAE" title="fed up Short" frameborder="0" allowfullscreen></iframe></div>
 <!-- /SHORT -->
 
 **fed up** /ˌfed ˈʌp/
@@ -64,7 +65,7 @@ You are fed up because the problem is getting worse, fast. What word says a prob
 ## 3.1 acute
 
 <!-- SHORT:acute -->
-<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/301226-eng-acute.mp4" controls playsinline preload="metadata" style="width:200px;border-radius:8px"></video></div>
+<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><iframe width="200" height="356" src="https://www.youtube.com/embed/KAnykNgdkb4" title="acute Short" frameborder="0" allowfullscreen></iframe></div>
 <!-- /SHORT -->
 
 **acute** /əˈkjuːt/
@@ -87,7 +88,7 @@ Some problems are not only serious but shocking to see. Which word says somethin
 ## 3.2 appalling
 
 <!-- SHORT:appalling -->
-<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/301226-eng-appalling.mp4" controls playsinline preload="metadata" style="width:200px;border-radius:8px"></video></div>
+<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><iframe width="200" height="356" src="https://www.youtube.com/embed/aImC04D63_s" title="appalling Short" frameborder="0" allowfullscreen></iframe></div>
 <!-- /SHORT -->
 
 **appalling** /əˈpɔːlɪŋ/
