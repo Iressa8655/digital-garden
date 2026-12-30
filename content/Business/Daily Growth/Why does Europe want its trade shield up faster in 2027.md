@@ -8,6 +8,7 @@ topic: EU trade defence
 cover: 301226-cover-biz.png
 description: "Europe buys almost €1bn a day more from China than it sells there. In 2027 it plans to put anti-dumping duties in place up to two months sooner."
 reel: 301226-biz.mp4
+ig: https://www.instagram.com/reel/Dhj2vgjSd9L/
 ---
 
 ![[301226-biz.mp4]]
