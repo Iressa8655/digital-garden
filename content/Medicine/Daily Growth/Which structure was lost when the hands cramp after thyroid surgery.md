@@ -9,6 +9,7 @@ part: Part A
 area: Anatomy and physiology
 topic: Parathyroid glands lost at thyroidectomy
 reel: 301226-med.mp4
+ig: https://www.instagram.com/reel/DhjZAZnTTSs/
 quiz:
   stem: "A 41-year-old woman has a total thyroidectomy for Graves' disease. Two days later she has tingling around her mouth and in her fingertips, and cramps in her hands. Her voice is normal. When a blood pressure cuff is inflated on her arm, her wrist and thumb flex. Loss of which structure best explains her symptoms?"
   options: ["Cervical sympathetic trunk", "External branch of the superior laryngeal nerve", "Parafollicular (C) cells of the thyroid", "Parathyroid glands", "Recurrent laryngeal nerve"]
