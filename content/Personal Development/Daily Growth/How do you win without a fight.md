@@ -23,6 +23,8 @@ author: Sun Tzu
 
 ![[291226-art-of-war-ep6.mp4]]
 
+![[301226-art-of-war-ep7.mp4]]
+
 <span style="color:#3F8AE8">📚</span> **<span style="color:#3F8AE8">Sun Tzu, The Art of War, translated by Lionel Giles (1910)</span>**
 
 ![[attachments/271226-art-of-war-book.jpg|240]]  
@@ -32,7 +34,7 @@ author: Sun Tzu
 
 <span style="color:#3F8AE8">You know the feeling. A hard conversation is coming, with a boss, a flatmate, a partner, and you walk in hoping it goes well.</span>
 <span style="color:#3F8AE8">This ancient Chinese book about war is, underneath, a book about not walking in like that.</span>
-<span style="color:#3F8AE8">We are reading it in seven short reels, two a day, one idea each. The reels so far are at the top.</span>
+<span style="color:#3F8AE8">We read it in seven short reels, one idea each. All seven reels are at the top.</span>
 
 <span style="color:#0B4FA8">Every quotation below is from Lionel Giles' 1910 translation, which is in the public domain, and links to the line in the <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm">Project Gutenberg text</a>. The book summary on <a href="https://app.getstoryshots.com/book-summary/the-art-of-war">StoryShots</a> gave us the spark; the reading is our own.</span>
 
@@ -390,15 +392,136 @@ author: Sun Tzu
 
 <span style="color:#0A5E63">Chapter eleven also tells a general to throw his soldiers into positions with no escape. That is about war, not a kitchen, so the reel leaves it out.</span>
 
-**<span style="color:#C2338A">The question it leaves:</span>** <span style="color:#C2338A">Ben spots his tired team in time. What happens when you are the one who is angry? That is part seven, the last.</span>
+**<span style="color:#C2338A">The question it leaves:</span>** <span style="color:#C2338A">Ben spots his tired team in time. What happens when you are the one who is angry? That is part seven, below.</span>
+
+---
+
+# Part 7. What should you do when you are angry?
+
+**<span style="color:#4A1F7A">Never act in anger. Find out first, then move.</span>**
+
+<span style="color:#7B3FB5">Part six ended on a question: what happens when you are the one who is angry?</span>  
+<span style="color:#7B3FB5">Our scene: it is eleven at night, and a colleague emails the whole team blaming Zoe for a missed deadline (a made-up example).</span>  
+<span style="color:#7B3FB5">Zoe is furious, types a sharp reply, and her finger is on send.</span>  
+<span style="color:#7B3FB5">Chapter twelve, *The Attack by Fire*, and chapter thirteen, *The Use of Spies*, close the book with what to do next.</span>
+
+![[attachments/301226-art-of-war-ep7-a.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 7.1 Never fight from hurt pride
+
+<span style="color:#0B4FA8">Chapter twelve is mostly about fire on the battlefield.</span>  
+<span style="color:#0B4FA8">Near its end it turns to the person holding the match.</span>  
+<span style="color:#0B4FA8">Pique means hurt pride: a fight started for that is fought for yourself, not for any gain.</span>
+
+> “no general should fight a battle simply out of pique.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter XII, 18. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=no%20general%20should%20fight%20a%20battle%20simply%20out%20of">Read the line</a>.</span>
+
+![[attachments/301226-art-of-war-ep7-b.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 7.2 Anger passes, damage stays
+
+<span style="color:#9A4700">Then he gives the reason, in two lines that sit side by side.</span>  
+<span style="color:#9A4700">By morning Zoe's anger is gone. A sent email is not.</span>
+
+> “Anger may in time change to gladness; vexation may be succeeded by content.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter XII, 20. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=Anger%20may%20in%20time%20change%20to%20gladness%3B%20vexation%20may">Read the line</a>.</span>
+
+> “But a kingdom that has once been destroyed can never come again into being;”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter XII, 21. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=But%20a%20kingdom%20that%20has%20once%20been%20destroyed%20can">Read the line</a>.</span>
+
+![[attachments/301226-art-of-war-ep7-c.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 7.3 Wait for the advantage
+
+<span style="color:#14693A">So Zoe saves her reply as a draft and sleeps on it.</span>  
+<span style="color:#14693A">Sun Tzu's test is one question: does moving help me now?</span>
+
+> “If it is to your advantage, make a forward move; if not, stay where you are.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter XII, 19. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=If%20it%20is%20to%20your%20advantage%2C%20make%20a%20forward">Read the line</a>.</span>
+
+![[attachments/301226-art-of-war-ep7-d.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 7.4 Find out first
+
+<span style="color:#0A5E63">Chapter thirteen, the last, is about knowing before you act.</span>  
+<span style="color:#0A5E63">In the book the people who know are spies; in everyday life it means asking someone who was there.</span>  
+<span style="color:#0A5E63">Zoe asks a teammate, and learns that the colleague's project was late and his boss had shouted at him.</span>
+
+> “achieve things beyond the reach of ordinary men, is foreknowledge.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter XIII, 4. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=achieve%20things%20beyond%20the%20reach%20of%20ordinary%20men%2C%20is">Read the line</a>.</span>
+
+> “Knowledge of the enemy’s dispositions can only be obtained from other men.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter XIII, 6. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=Knowledge%20of%20the%20enemy%E2%80%99s%20dispositions%20can%20only%20be%20obtained">Read the line</a>.</span>
+
+![[attachments/301226-art-of-war-ep7-e.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## 7.5 The calm reply
+
+<span style="color:#8E1B5E">Now Zoe writes a calm reply, with the dates and a plan to catch up.</span>  
+<span style="color:#8E1B5E">The colleague says sorry, in front of the whole team.</span>  
+<span style="color:#8E1B5E">Sun Tzu ends chapter twelve with the same calm.</span>
+
+> “Hence the enlightened ruler is heedful, and the good general full of caution.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter XII, 22. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=Hence%20the%20enlightened%20ruler%20is%20heedful%2C%20and%20the%20good">Read the line</a>.</span>
+
+![[attachments/301226-art-of-war-ep7-f.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+<span style="color:#7B3FB5">Most of chapter twelve is about setting fire to an enemy's camp, and most of chapter thirteen about five kinds of spies. Both belong on a battlefield, so the reel leaves them out.</span>
+
+---
+
+
+# The whole book in one go
+
+**<span style="color:#9A4700">Know the facts, keep your head, and you often win without a fight.</span>**
+
+<span style="color:#C65D00">Seven parts, thirteen chapters, one line each.</span>  
+<span style="color:#C65D00">The chapter names are Giles' own, so you can find them in any copy.</span>
+
+![[attachments/301226-art-of-war-ep7-g.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+**Where to read this**
+
+| Part | Chapters (Giles 1910) | The one idea |
+|---|---|---|
+| 1 | I Laying Plans | Win it on paper before you walk in. |
+| 2 | II Waging War, III Attack by Stratagem | The best win is the fight you never have. |
+| 3 | IV Tactical Dispositions, V Energy | Be hard to beat, then wait. |
+| 4 | VI Weak Points and Strong | Be like water. |
+| 5 | VII Manœuvring, VIII Variation of Tactics | The long way round can be the quickest. |
+| 6 | IX The Army on the March, X Terrain, XI The Nine Situations | Read the signs, then look after your people. |
+| 7 | XII The Attack by Fire, XIII The Use of Spies | Never act in anger. Find out first. |
+
+<span style="color:#C65D00">Under all seven sits one idea: know the facts, and keep your head.</span>  
+<span style="color:#C65D00">Do both, and very often you win without a fight at all.</span>
+
+> “supreme excellence consists in breaking the enemy’s resistance without fighting.”
+> <span style="color:grey">Sun Tzu, tr. Giles, chapter III, 2. <a href="https://www.gutenberg.org/files/132/132-h/132-h.htm#:~:text=supreme%20excellence%20consists%20in%20breaking%20the%20enemy%E2%80%99s%20resistance%20without">Read the line</a>.</span>
+
+![[attachments/301226-art-of-war-ep7-h.png|560]]  
+<span style="color:grey">Our own drawing.</span>
+
+## Try it today
+
+<span style="color:#9A4700">If something makes you angry today, write the reply, but do not send it.</span>  
+<span style="color:#9A4700">Read it again tomorrow.</span>
+
+![[attachments/301226-art-of-war-ep7-i.png|560]]  
+<span style="color:grey">Our own drawing.</span>
 
 ---
 
 # Coming next
 
-<span style="color:#0A5E63">Two parts a day, in order:</span>
-
-- **<span style="color:#2BA9AE">Part 7.</span>** <span style="color:#2BA9AE">Never act in anger, and the whole book in one go (chapters XII and XIII)</span>
+<span style="color:#0A5E63">That is the whole of *The Art of War*.</span>  
+<span style="color:#0A5E63">Next we start a new book, *The Prince* by Niccolò Machiavelli, with its most famous question: is it better to be loved or feared?</span>
 
 <span style="color:#0A5E63">📚</span> **<span style="color:#0A5E63">Get the book.</span>** <span style="color:#0A5E63">*The Art of War*, Sun Tzu, tr. Lionel Giles. Free and public domain at</span> [Project Gutenberg](https://www.gutenberg.org/ebooks/132)<span style="color:#0A5E63">.</span> [Audible UK](https://www.audible.co.uk/search?keywords=the+art+of+war+sun+tzu) <span style="color:#0A5E63">·</span> [Amazon UK](https://www.amazon.co.uk/s?k=the+art+of+war+sun+tzu+giles)
 
