@@ -9,6 +9,7 @@ book: Up from Slavery
 cover: 301226-cover-bio.png
 description: "Born enslaved, Booker T. Washington travelled 500 miles to reach a school. The head teacher handed him a broom. That room was his exam."
 reel: 301226-bio.mp4
+ig: https://www.instagram.com/reel/DhkjkDLNtnu/
 ---
 
 ![[301226-bio.mp4]]
