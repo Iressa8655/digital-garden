@@ -8,6 +8,7 @@ topic: Overhead press
 cover: 301226-cover-spo.png
 description: "Keep the bar close: on your forearm bones, past your nose, and a shrug at the top. Mark Rippetoe's set-up for the overhead press."
 reel: 301226-spo.mp4
+ig: https://www.instagram.com/reel/DhkGIcRv6GI/
 ---
 
 ![[301226-spo.mp4]]
