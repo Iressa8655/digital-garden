@@ -8,6 +8,7 @@ topic: Retracted cancer papers and checking before you cite
 cover: 301226-cover-res.png
 description: "Almost one in four citations of retracted cancer papers came after the retraction. Here is what a new study found, and a free way to check before you cite."
 reel: 301226-res.mp4
+ig: https://www.instagram.com/reel/Dhj-X3UzhlC/
 ---
 
 ![[301226-res.mp4]]
