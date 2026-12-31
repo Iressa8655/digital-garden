@@ -4,6 +4,7 @@ date: 2026-12-31
 tags: [english, daily-growth, vocabulary, british-english]
 category: English
 cover: 311226-cover-eng.png
+ig: [https://www.instagram.com/reel/DhnFkNEunJy/, https://www.instagram.com/reel/DhnGgMsMiH4/]
 description: "The little phrase Brits put before the kind bit, and the word the news uses for dealing with a hard problem, with real clips."
 ---
 
@@ -33,7 +34,7 @@ They are in sections 2 and 3 below. 答案在下面第 2 和第 3 節。
 
 ## 2.1 to be fair
 
-<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/311226-eng-to-be-fair.mp4" controls preload="none" width="200"></video></div>
+<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><iframe width="200" height="356" src="https://www.youtube.com/embed/xQcjxOZ45tw" title="to be fair Short" frameborder="0" allowfullscreen></iframe></div>
 
 **to be fair** /tə bi ˈfeə/
 
@@ -58,7 +59,7 @@ Being fair is about how you talk about a problem. What word do you use when you 
 
 ## 3.1 tackle
 
-<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><video src="https://iressa8655.github.io/digital-garden/attachments/311226-eng-tackle.mp4" controls preload="none" width="200"></video></div>
+<div style="float:right;width:200px;margin:0 0 1rem 1.5rem"><iframe width="200" height="356" src="https://www.youtube.com/embed/kWkYnY5mx0s" title="tackle Short" frameborder="0" allowfullscreen></iframe></div>
 
 **tackle** /ˈtæk.əl/
 
