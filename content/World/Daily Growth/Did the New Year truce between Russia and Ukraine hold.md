@@ -8,6 +8,7 @@ topic: Russian and Ukrainian strikes before the US-brokered New Year truce, 30 t
 cover: 311226-cover-world.png
 description: "Russia hit Ukraine with missiles and drones hours before a 48-hour New Year truce. Ukraine struck too. On Thursday the truce appeared largely to hold."
 reel: 311226-world.mp4
+ig: https://www.instagram.com/reel/DhnLPDDqd8T/
 ---
 
 **Hours before a two-day New Year truce began on Wednesday evening, Ukraine says Russia fired about 55 missiles and nearly 350 drones at it. Ukraine struck Russia too. By Thursday, the truce appeared largely to be holding.**
