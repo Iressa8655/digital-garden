@@ -9,6 +9,7 @@ book: Pioneer Work in Opening the Medical Profession to Women
 cover: 311226-cover-bio.png
 description: "Every doctor told Elizabeth Blackwell it was a good idea, but impossible. In 1849 she became the first woman in America to earn a medical degree."
 reel: 311226-bio.mp4
+ig: https://www.instagram.com/reel/Dhn7sWMPZDZ/
 ---
 
 ![[311226-bio.mp4]]
