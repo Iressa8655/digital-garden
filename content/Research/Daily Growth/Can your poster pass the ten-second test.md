@@ -8,6 +8,7 @@ topic: Selling a poster in ten seconds with one decisive question
 cover: 311226-cover-res.png
 description: "People walk past most posters in seconds. One rule from PLOS Computational Biology: turn your whole study into one decisive question."
 reel: 311226-res.mp4
+ig: https://www.instagram.com/reel/DhnUJu_o6Uj/
 ---
 
 ![[311226-res.mp4]]
