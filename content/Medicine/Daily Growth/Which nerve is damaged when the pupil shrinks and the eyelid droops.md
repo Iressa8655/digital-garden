@@ -9,6 +9,7 @@ part: Part A
 area: Anatomy
 topic: Horner syndrome from the cervical sympathetic trunk
 reel: 311226-med.mp4
+ig: https://www.instagram.com/reel/Dhm0SaTBTrO/
 quiz:
   stem: "A 56-year-old man has a lymph node removed from deep in the right side of his neck. Next day his right upper eyelid droops a little and his right pupil is smaller than the left. The right side of his face is flushed and dry. He can shut both eyes tightly, speak normally and shrug both shoulders. Damage to which structure best explains these findings?"
   options: ["Cervical sympathetic trunk", "Facial nerve", "Oculomotor nerve", "Spinal accessory nerve", "Vagus nerve"]
