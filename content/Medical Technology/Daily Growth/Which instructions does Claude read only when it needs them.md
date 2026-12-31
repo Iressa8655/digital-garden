@@ -15,7 +15,7 @@ ig: https://www.instagram.com/reel/Dhjddq_sT-h/
 
 ![[301226-tech.mp4]]
 
-**Claude Code for a doctor · Episode 3 of 8.** Previous: [episode 2, CLAUDE.md](https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growth/What-does-Claude-read-before-you-type-a-word). Next: episode 4, hooks, coming soon.
+**Claude Code for a doctor · Episode 3 of 8.** Previous: [episode 2, CLAUDE.md](https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growth/What-does-Claude-read-before-you-type-a-word). Next: [episode 4, hooks](https://iressa8655.github.io/digital-garden/Medical-Technology/Daily-Growth/What-makes-Claude-follow-a-rule-every-time).
 
 **Short answer: a skill. It is a file of steps saved in your folder. Claude Code sees only its name and one-line description in every session, and reads the full file only when the task calls for it.**
 
