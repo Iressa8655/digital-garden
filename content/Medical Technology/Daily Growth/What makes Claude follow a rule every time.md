@@ -10,6 +10,7 @@ topic: Claude Code
 cover: 311226-cover-tech.png
 description: "A CLAUDE.md line is a guideline Claude can weigh. A hook is a script Claude Code runs every time. Our made-up test: the lab file edited 2 of 4 times, then 0 of 4. Episode 4 of 8."
 reel: 311226-tech.mp4
+ig: https://www.instagram.com/reel/Dhm4go1H7ST/
 ---
 
 ![[311226-tech.mp4]]
