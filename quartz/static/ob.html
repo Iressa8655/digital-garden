@@ -47,14 +47,25 @@ for (var i = 0; !named && i < moved.length; i++) {
     break;
   }
 }
-// 2026-12-22, always open in a NEW tab, so the note she is reading is
-// never replaced (adv-uri uses openmode, obsidian://open uses paneType).
-// 2026-12-31, guided reading links (block ids pic-... and sk-...) go to the
-// window where that note is already open, not the window used last.
-var hasExt = /\.[A-Za-z0-9]{2,5}$/.test(f);
-var u = b
-  ? "obsidian://adv-uri?vault=" + v + "&filepath=" + encodeURIComponent(hasExt ? f : f + ".md") + "&block=" + encodeURIComponent(b) + (/^(pic|sk)-/.test(b) ? "&openmode=true" : "&openmode=tab")
-  : "obsidian://open?vault=" + v + "&file=" + encodeURIComponent(f) + "&paneType=tab";
+// 2026-12-31, her global rule: open in the window where the page is already
+// open. If it is open nowhere, use a new tab in the window she used last.
+// openmode=true does both, and never replaces the note she is reading.
+var hash = "";
+var at = f.indexOf("#");
+if (at >= 0) { hash = f.slice(at + 1); f = f.slice(0, at); }
+if (!b && hash.charAt(0) === "^") { b = hash.slice(1); hash = ""; }
+var ext = (f.match(/\.(md|canvas|base|pdf|png|jpe?g|gif|svg|webp|bmp|avif|mp3|m4a|wav|ogg|flac|3gp|mp4|webm|mov|mkv|ogv)$/i) || [])[1];
+// Obsidian cannot show these itself, so they keep the plain link.
+var outside = /\.(pptx?|docx?|xlsx?|ipynb|html?|zip|csv|py|txt|json)$/i.test(f);
+var u;
+if (outside) {
+  u = "obsidian://open?vault=" + v + "&file=" + encodeURIComponent(f) + "&paneType=tab";
+} else {
+  u = "obsidian://adv-uri?vault=" + v + "&filepath=" + encodeURIComponent(ext ? f : f + ".md");
+  if (b) u += "&block=" + encodeURIComponent(b);
+  else if (hash) u += "&heading=" + encodeURIComponent(hash);
+  u += "&openmode=true";
+}
 location.href = u;
 setTimeout(function () { window.close(); }, 1500);
 </script></head>
