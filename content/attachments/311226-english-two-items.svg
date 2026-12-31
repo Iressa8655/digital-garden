@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+<g fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<!-- balance scale: to be fair -->
+<line x1="150" y1="90" x2="150" y2="330"/>
+<line x1="100" y1="330" x2="200" y2="330"/>
+<line x1="60" y1="130" x2="240" y2="130"/>
+<circle cx="150" cy="95" r="8"/>
+<line x1="60" y1="130" x2="35" y2="210"/><line x1="60" y1="130" x2="85" y2="210"/>
+<path d="M30 210 Q60 240 90 210 Z"/>
+<line x1="240" y1="130" x2="215" y2="210"/><line x1="240" y1="130" x2="265" y2="210"/>
+<path d="M210 210 Q240 240 270 210 Z"/>
+<!-- spanner: tackle -->
+<path d="M300 400 L410 290"/>
+<path d="M410 290 a32 32 0 1 1 40 -40 l-22 4 -4 22 z"/>
+<path d="M300 400 a22 22 0 1 1 -14 14"/>
+</g>
+</svg>
