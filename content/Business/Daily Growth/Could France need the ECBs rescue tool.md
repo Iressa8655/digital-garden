@@ -8,6 +8,7 @@ topic: Euro-area bond spreads
 cover: 311226-cover-biz.png
 description: "France now pays more to borrow than Italy. If its gap with Germany reaches two points, it may look to the ECB, but the rescue tool has a catch."
 reel: 311226-biz.mp4
+ig: https://www.instagram.com/reel/DhnPa7BhOxE/
 ---
 
 ![[311226-biz.mp4]]
