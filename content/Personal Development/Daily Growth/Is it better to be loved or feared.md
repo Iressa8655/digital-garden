@@ -6,26 +6,29 @@ category: Personal Development
 cover: 311226-cover-pd-prince.png
 description: "The Prince by Machiavelli in six short reels: a book for rulers, read as a guide to leading people fairly."
 reel: 311226-the-prince-ep1.mp4
+ig: [https://www.instagram.com/reel/Dhn0d9JKIm4/]
 book: The Prince
 author: Niccolò Machiavelli
 ---
 
 ![[311226-the-prince-ep1.mp4]]
 
-<span style="color:#1A6FDB">📚</span> **<span style="color:#1A6FDB">Niccolò Machiavelli, The Prince, translated by W. K. Marriott</span>**
+![[311226-the-prince-ep2.mp4]]
+
+<span style="color:#3F8AE8">📚</span> **<span style="color:#3F8AE8">Niccolò Machiavelli, The Prince, translated by W. K. Marriott</span>**
 
 ![[attachments/311226-the-prince-book.jpg|240]]
 
 <span style="color:grey">Title page of the 1550 edition of Il Principe, public domain, <a href="https://commons.wikimedia.org/wiki/File:Machiavelli_Principe_Cover_Page.jpg">Wikimedia Commons</a>.</span>
 
-**<span style="color:#0B4FA8">The short answer: wish to be both loved and feared. If you must choose, build on respect, and never be hated.</span>**
+**<span style="color:#1A6FDB">The short answer: wish to be both loved and feared. If you must choose, build on respect, and never be hated.</span>**
 
-<span style="color:#1A6FDB">You get put in charge of something: a team, a project, a shop.</span>
-<span style="color:#1A6FDB">You want people to like you, and you also need them to do the work.</span>
-<span style="color:#1A6FDB">This five-hundred-year-old book, written as advice for rulers, is underneath a book about that tension.</span>
-<span style="color:#1A6FDB">We are reading it in six short reels, two a day, one idea each. The reels so far are at the top.</span>
+<span style="color:#3F8AE8">You get put in charge of something: a team, a project, a shop.</span>
+<span style="color:#3F8AE8">You want people to like you, and you also need them to do the work.</span>
+<span style="color:#3F8AE8">This five-hundred-year-old book, written as advice for rulers, is underneath a book about that tension.</span>
+<span style="color:#3F8AE8">We are reading it in six short reels, two a day, one idea each. The reels so far are at the top.</span>
 
-<span style="color:#3F8AE8">Every quotation below is from W. K. Marriott's translation, which is in the public domain, and links to the line in the <a href="https://www.gutenberg.org/files/1232/1232-h/1232-h.htm">Project Gutenberg text</a>. The book summary on <a href="https://app.getstoryshots.com/book-summary/the-prince">StoryShots</a> gave us the spark; the reading is our own.</span>
+<span style="color:#0B4FA8">Every quotation below is from W. K. Marriott's translation, which is in the public domain, and links to the line in the <a href="https://www.gutenberg.org/files/1232/1232-h/1232-h.htm">Project Gutenberg text</a>. The book summary on <a href="https://app.getstoryshots.com/book-summary/the-prince">StoryShots</a> gave us the spark; the reading is our own.</span>
 
 ---
 
@@ -99,42 +102,103 @@ author: Niccolò Machiavelli
 
 ---
 
+# Part 2. Who tells you the truth?
+
+**<span style="color:#7A5C00">Pick a few honest voices, ask them, then decide yourself.</span>**
+
+<span style="color:#A67C00">Part two answers the question part one left. Our scene: Lena runs a small bakery (a made-up example). Her staff say “love it!” to every new idea. Then a new cake flops, and one of them says, “we all knew it wouldn't sell.”</span>
+
+## 2.1 Judged by who is around you
+
+<span style="color:#0B4FA8">Chapter XXII, *Concerning the Secretaries of Princes*: the first thing people judge about a leader is the people she keeps close.</span>
+
+> “by observing the men he has around him”
+> <span style="color:grey">Machiavelli, tr. Marriott, chapter XXII. <a href="https://www.gutenberg.org/files/1232/1232-h/1232-h.htm#:~:text=by%20observing%20the%20men%20he%20has%20around%20him">Read the line</a>.</span>
+
+![[attachments/311226-the-prince-ep2-b.png|560]]
+
+<span style="color:grey">Our own drawing.</span>
+
+## 2.2 Beware the flatterers
+
+<span style="color:#9A4700">Chapter XXIII, *How Flatterers Should Be Avoided*, names the danger: people who only praise, because we all like hearing we are right.</span>
+
+> “flatterers, of whom courts are full”
+> <span style="color:grey">Machiavelli, tr. Marriott, chapter XXIII. <a href="https://www.gutenberg.org/files/1232/1232-h/1232-h.htm#:~:text=flatterers%2C%20of%20whom%20courts%20are%20full">Read the line</a>.</span>
+
+![[attachments/311226-the-prince-ep2-c.png|560]]
+
+<span style="color:grey">Our own drawing.</span>
+
+## 2.3 Truth must not offend you
+
+<span style="color:#4A1F7A">The only cure is to let people know that the truth will not offend you. But if anyone can say anything at any time, respect slips.</span>
+
+> “letting men understand that to tell you the truth does not offend you”
+> <span style="color:grey">Machiavelli, tr. Marriott, chapter XXIII. <a href="https://www.gutenberg.org/files/1232/1232-h/1232-h.htm#:~:text=letting%20men%20understand%20that%20to%20tell%20you%20the%20truth%20does%20not">Read the line</a>.</span>
+
+> “when every one may tell you the truth, respect for you abates”
+> <span style="color:grey">Machiavelli, tr. Marriott, chapter XXIII. <a href="https://www.gutenberg.org/files/1232/1232-h/1232-h.htm#:~:text=when%20every%20one%20may%20tell%20you%20the%20truth%2C%20respect%20for%20you">Read the line</a>.</span>
+
+![[attachments/311226-the-prince-ep2-d.png|560]]
+
+<span style="color:grey">Our own drawing.</span>
+
+## 2.4 A few honest voices
+
+<span style="color:#14693A">So he takes a third way: choose a few wise people, ask them, let them speak freely, and value them more the more freely they speak. Then make up your own mind.</span>
+
+> “the more freely he shall speak, the more he shall be preferred”
+> <span style="color:grey">Machiavelli, tr. Marriott, chapter XXIII. <a href="https://www.gutenberg.org/files/1232/1232-h/1232-h.htm#:~:text=the%20more%20freely%20he%20shall%20speak%2C%20the%20more%20he%20shall%20be">Read the line</a>.</span>
+
+![[attachments/311226-the-prince-ep2-e.png|560]]
+
+<span style="color:grey">Our own drawing.</span>
+
+<span style="color:#3BAA6A">Lena picks two people, her head baker and her best customer. Before each new cake she asks them, “what's wrong with it?”, and thanks them for the answer.</span> **<span style="color:#3BAA6A">Try it today:</span>** <span style="color:#3BAA6A">ask one person you trust, “what am I getting wrong?” Then just say thank you.</span>
+
+**<span style="color:#14693A">The question it leaves:</span>** <span style="color:#14693A">why is changing anything so hard? That is part three.</span>
+
+---
+
 # Where to read this
 
 | Part | Chapter | Chapter title | Idea |
 |---|---|---|---|
-| <span style="color:#7A5C00">1</span> | <span style="color:#7A5C00">Dedication</span> | <span style="color:#7A5C00">*To the Magnificent Lorenzo Di Piero De' Medici*</span> | <span style="color:#7A5C00">a gift of what he learned</span> |
-| <span style="color:#A67C00">1</span> | <span style="color:#A67C00">XVII</span> | <span style="color:#A67C00">*Concerning Cruelty and Clemency, and Whether It Is Better to Be Loved Than Feared*</span> | <span style="color:#A67C00">loved or feared</span> |
+| <span style="color:#0A5E63">1</span> | <span style="color:#0A5E63">Dedication</span> | <span style="color:#0A5E63">*To the Magnificent Lorenzo Di Piero De' Medici*</span> | <span style="color:#0A5E63">a gift of what he learned</span> |
+| <span style="color:#0E8A8F">1</span> | <span style="color:#0E8A8F">XVII</span> | <span style="color:#0E8A8F">*Concerning Cruelty and Clemency, and Whether It Is Better to Be Loved Than Feared*</span> | <span style="color:#0E8A8F">loved or feared</span> |
+| <span style="color:#8E1B5E">2</span> | <span style="color:#8E1B5E">XXII</span> | <span style="color:#8E1B5E">*Concerning the Secretaries of Princes*</span> | <span style="color:#8E1B5E">judged by who is around you</span> |
+| <span style="color:#C2338A">2</span> | <span style="color:#C2338A">XXIII</span> | <span style="color:#C2338A">*How Flatterers Should Be Avoided*</span> | <span style="color:#C2338A">a few honest advisers</span> |
 
-<span style="color:#7A5C00">The Gutenberg text prints no page numbers, so chapters are given.</span>
+<span style="color:#0A5E63">The Gutenberg text prints no page numbers, so chapters are given.</span>
 
 ---
 
 # Coming next
 
-<span style="color:#0B4FA8">Two parts a day, in order:</span>
+<span style="color:#8E1B5E">Two parts a day, in order:</span>
 
-- **<span style="color:#1A6FDB">Part 3.</span>** <span style="color:#1A6FDB">Why is change so hard? (chapters VI and VII)</span>
-- **<span style="color:#3F8AE8">Part 4.</span>** <span style="color:#3F8AE8">Fortune decides half: build your banks (chapter XXV)</span>
-- **<span style="color:#0B4FA8">Part 5.</span>** <span style="color:#0B4FA8">Not hated, not despised, and don't sit on the fence (chapters XIX and XXI)</span>
-- **<span style="color:#1A6FDB">Part 6.</span>** <span style="color:#1A6FDB">The fox and the lion, and the whole book in one go (chapters XVIII and XXVI)</span>
+- **<span style="color:#C2338A">Part 3.</span>** <span style="color:#C2338A">Why is change so hard? (chapters VI and VII)</span>
+- **<span style="color:#DA5FA8">Part 4.</span>** <span style="color:#DA5FA8">Fortune decides half: build your banks (chapter XXV)</span>
+- **<span style="color:#8E1B5E">Part 5.</span>** <span style="color:#8E1B5E">Not hated, not despised, and don't sit on the fence (chapters XIX and XXI)</span>
+- **<span style="color:#C2338A">Part 6.</span>** <span style="color:#C2338A">The fox and the lion, and the whole book in one go (chapters XVIII and XXVI)</span>
 
-<span style="color:#3F8AE8">📚</span> **<span style="color:#3F8AE8">Get the book.</span>** <span style="color:#3F8AE8">*The Prince*, Niccolò Machiavelli, tr. W. K. Marriott. Free and public domain at</span> [Project Gutenberg](https://www.gutenberg.org/ebooks/1232)<span style="color:#3F8AE8">, free audiobook at</span> [LibriVox](https://librivox.org/search?q=the%20prince%20machiavelli&search_form=advanced)<span style="color:#3F8AE8">.</span> [Audible UK](https://www.audible.co.uk/search?keywords=the+prince+machiavelli) <span style="color:#3F8AE8">·</span> [Amazon UK](https://www.amazon.co.uk/s?k=the+prince+machiavelli)
+<span style="color:#DA5FA8">📚</span> **<span style="color:#DA5FA8">Get the book.</span>** <span style="color:#DA5FA8">*The Prince*, Niccolò Machiavelli, tr. W. K. Marriott. Free and public domain at</span> [Project Gutenberg](https://www.gutenberg.org/ebooks/1232)<span style="color:#DA5FA8">, free audiobook at</span> [LibriVox](https://librivox.org/search?q=the%20prince%20machiavelli&search_form=advanced)<span style="color:#DA5FA8">.</span> [Audible UK](https://www.audible.co.uk/search?keywords=the+prince+machiavelli) <span style="color:#DA5FA8">·</span> [Amazon UK](https://www.amazon.co.uk/s?k=the+prince+machiavelli)
 
 ---
 
 # Sources
 
-- <span style="color:#9A4700">Niccolò Machiavelli, *The Prince*, translated by W. K. Marriott.</span> [Project Gutenberg #1232](https://www.gutenberg.org/files/1232/1232-h/1232-h.htm)
-- <span style="color:#C65D00">Il Principe, 1550 edition, title page.</span> [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Machiavelli_Principe_Cover_Page.jpg)
-- <span style="color:#E07B1A">StoryShots summary, where the idea for this series came from.</span> [StoryShots](https://app.getstoryshots.com/book-summary/the-prince)
+- <span style="color:#7A5C00">Niccolò Machiavelli, *The Prince*, translated by W. K. Marriott.</span> [Project Gutenberg #1232](https://www.gutenberg.org/files/1232/1232-h/1232-h.htm)
+- <span style="color:#A67C00">Il Principe, 1550 edition, title page.</span> [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Machiavelli_Principe_Cover_Page.jpg)
+- <span style="color:#C99700">StoryShots summary, where the idea for this series came from.</span> [StoryShots](https://app.getstoryshots.com/book-summary/the-prince)
 
 ---
 
 # Get the next one by email
 
-<span style="color:#4A1F7A">One short guided reading like this, every day, across medical technology, business, research, sport and personal development.</span>
+<span style="color:#0B4FA8">One short guided reading like this, every day, across medical technology, business, research, sport and personal development.</span>
 
 <iframe src="https://hhealthaidaily.substack.com/embed" width="100%" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
 
-<span style="color:#7B3FB5">Reel voice: Chatterbox (open-source TTS). Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Drawings: our own.</span>
+<span style="color:#1A6FDB">Reel voice: Chatterbox (open-source TTS). Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Drawings: our own.</span>
