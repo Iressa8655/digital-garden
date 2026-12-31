@@ -8,6 +8,7 @@ topic: Dead bug
 cover: 311226-cover-spo.png
 description: "In a dead bug, press your lower back into the floor and only reach as far as it stays there. NASM's guide, step by step."
 reel: 311226-spo.mp4
+ig: https://www.instagram.com/reel/DhnrA8JKxRH/
 ---
 
 ![[311226-spo.mp4]]
