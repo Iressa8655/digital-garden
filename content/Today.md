@@ -6,6 +6,19 @@ title: Today
 
 One short guided reading a day in each section, each with a 60-second reel. Newest first.
 
+## 31 December 2026
+
+- 🩻 **Medicine.** ![[attachments/311226-cover-med.png|160]] [[Medicine/Daily Growth/Which nerve is damaged when the pupil shrinks and the eyelid droops|Small pupil, drooping eyelid, dry face after neck surgery. Which nerve?]]
+- 🩺 **Medical Technology.** ![[attachments/311226-cover-tech.png|160]] [[Medical Technology/Daily Growth/What makes Claude follow a rule every time|What makes Claude follow a rule every time?]]
+- 💼 **Business.** ![[attachments/311226-cover-biz.png|160]] [[Business/Daily Growth/Could France need the ECBs rescue tool|Could France need the ECB's rescue tool?]]
+- 🔬 **Research.** ![[attachments/311226-cover-res.png|160]] [[Research/Daily Growth/Can your poster pass the ten-second test|Can your poster pass the ten-second test?]]
+- 🌍 **World.** ![[attachments/311226-cover-world.png|160]] [[World/Daily Growth/Did the New Year truce between Russia and Ukraine hold|Did the New Year truce between Russia and Ukraine hold?]]
+- 🏸 **Sports.** ![[attachments/311226-cover-spo.png|160]] [[Sports/Daily Growth/Is your lower back leaving the floor in a dead bug|Is your lower back leaving the floor in a dead bug?]]
+- 📚 **Personal Development, The Prince, parts 1 and 2 of 6.** ![[attachments/311226-cover-pd-prince.png|160]] [[Personal Development/Daily Growth/Is it better to be loved or feared|Is it better to be loved or feared?]]
+- 📖 **Biographies.** ![[attachments/311226-cover-bio.png|160]] [[Biographies/Daily Growth/Every doctor said it was impossible|Elizabeth Blackwell]]
+- ✍️ **Academic Writing.** ![[attachments/311226-cover-aw.png|160]] [[Academic Writing/Daily Growth/Stuck with only one reason in your IELTS essay|Stuck with only one reason in your IELTS essay?]]
+- 🗣️ **English.** ![[attachments/311226-cover-eng.png|160]] [[English/Daily Growth/To be fair and tackle|To be fair and tackle]]
+
 ## 30 December 2026
 
 - 🩻 **Medicine.** ![[attachments/301226-cover-med.png|160]] [[Medicine/Daily Growth/Which structure was lost when the hands cramp after thyroid surgery|Cramps and tingling after thyroid surgery. What came out with the thyroid?]]
@@ -89,8 +102,3 @@ One short guided reading a day in each section, each with a 60-second reel. Newe
 - 📖 **Biographies.** ![[attachments/251226-cover-bio.png|160]] [[Biographies/Daily Growth/The woman who found radium owned none|Marie Curie: A scientist who discovered radium and owned none of it]]
 - 🗣️ **English.** ![[attachments/231226-cover-eng.png|160]] [[English/Daily Growth/Abide by, accommodate and accustomed|Accommodate: room for people, room for requests]]
 - ✍️ **Academic Writing.** ![[attachments/251226-cover-aw.png|160]] [[Academic Writing/Daily Growth/Should you drop linking words to sound native|Should you drop linking words to sound native?]]
-
-## 24 December 2026
-
-- 🌱 **Personal Development.** ![[attachments/241226-cover-pd.png|160]] [[Personal Development/Daily Growth/Eat the frog first|Eat the frog first]]
-- 📖 **Biographies.** ![[attachments/241226-cover-bio.png|160]] [[Biographies/Daily Growth/The surgeon who read his own scan|Paul Kalanithi: A neurosurgeon who became the patient at 36]]
