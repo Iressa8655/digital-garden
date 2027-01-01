@@ -8,6 +8,7 @@ topic: Trekking poles
 cover: 010127-cover-spo.png
 description: "Poles can take some force off your knees on a steep descent, but only with the right timing. A physical therapist's method, step by step."
 reel: 010127-spo.mp4
+ig: https://www.instagram.com/reel/DhpVVuhB-sm/
 ---
 
 ![[010127-spo.mp4]]
