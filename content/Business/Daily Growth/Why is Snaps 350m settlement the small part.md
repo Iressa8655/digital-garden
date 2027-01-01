@@ -8,6 +8,7 @@ topic: Social media and children
 cover: 010127-cover-biz.png
 description: "Snap settled with 38 US attorneys general and DC for about $350m. The money is under 1% of a year of sales; the real price is changing Snapchat for teenagers."
 reel: 010127-biz.mp4
+ig: https://www.instagram.com/reel/DhpBqX3hd7X/
 ---
 
 ![[010127-biz.mp4]]
