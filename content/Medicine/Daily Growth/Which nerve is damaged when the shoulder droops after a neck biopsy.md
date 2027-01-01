@@ -9,6 +9,7 @@ part: Part A
 area: Anatomy
 topic: Spinal accessory nerve injury in the posterior triangle
 reel: 010127-med.mp4
+ig: https://www.instagram.com/reel/DhoxNmrBig_/
 quiz:
   stem: "A 42-year-old woman has a lymph node removed from the left posterior triangle of her neck. Three weeks later her left shoulder sits low and she cannot shrug it fully. Her voice, tongue and breathing are normal, and her shoulder blade lies flat. Damage to which nerve best explains these findings?"
   options: ["Hypoglossal nerve", "Long thoracic nerve", "Phrenic nerve", "Spinal accessory nerve", "Vagus nerve"]
