@@ -8,6 +8,7 @@ topic: One central contribution per paper, said in the title
 cover: 010127-cover-res.png
 description: "Readers meet far more titles than papers. One rule from PLOS Computational Biology: give your paper one central contribution, and put it in the title."
 reel: 010127-res.mp4
+ig: https://www.instagram.com/reel/DhpFdZrhCHA/
 ---
 
 ![[010127-res.mp4]]
