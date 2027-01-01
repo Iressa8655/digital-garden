@@ -6,7 +6,7 @@ category: Personal Development
 cover: 311226-cover-pd-prince.png
 description: "The Prince by Machiavelli in six short reels: a book for rulers, read as a guide to leading people fairly."
 reel: 311226-the-prince-ep1.mp4
-ig: [https://www.instagram.com/reel/Dhn0d9JKIm4/, https://www.instagram.com/reel/Dhn13QJSsNi/]
+ig: [https://www.instagram.com/reel/Dhn0d9JKIm4/, https://www.instagram.com/reel/Dhn13QJSsNi/, https://www.instagram.com/reel/DhpYB36JVRI/]
 book: The Prince
 author: Niccolò Machiavelli
 ---
@@ -17,20 +17,22 @@ author: Niccolò Machiavelli
 
 ![[010127-the-prince-ep3.mp4]]
 
-<span style="color:#0B4FA8">📚</span> **<span style="color:#0B4FA8">Niccolò Machiavelli, The Prince, translated by W. K. Marriott</span>**
+![[010127-the-prince-ep4.mp4]]
+
+<span style="color:#1A6FDB">📚</span> **<span style="color:#1A6FDB">Niccolò Machiavelli, The Prince, translated by W. K. Marriott</span>**
 
 ![[attachments/311226-the-prince-book.jpg|240]]
 
 <span style="color:grey">Title page of the 1550 edition of Il Principe, public domain, <a href="https://commons.wikimedia.org/wiki/File:Machiavelli_Principe_Cover_Page.jpg">Wikimedia Commons</a>.</span>
 
-**<span style="color:#3F8AE8">The short answer: wish to be both loved and feared. If you must choose, build on respect, and never be hated.</span>**
+**<span style="color:#0B4FA8">The short answer: wish to be both loved and feared. If you must choose, build on respect, and never be hated.</span>**
 
-<span style="color:#0B4FA8">You get put in charge of something: a team, a project, a shop.</span>
-<span style="color:#0B4FA8">You want people to like you, and you also need them to do the work.</span>
-<span style="color:#0B4FA8">This five-hundred-year-old book, written as advice for rulers, is underneath a book about that tension.</span>
-<span style="color:#0B4FA8">We are reading it in six short reels, two a day, one idea each. The reels so far are at the top.</span>
+<span style="color:#1A6FDB">You get put in charge of something: a team, a project, a shop.</span>
+<span style="color:#1A6FDB">You want people to like you, and you also need them to do the work.</span>
+<span style="color:#1A6FDB">This five-hundred-year-old book, written as advice for rulers, is underneath a book about that tension.</span>
+<span style="color:#1A6FDB">We are reading it in six short reels, two a day, one idea each. The reels so far are at the top.</span>
 
-<span style="color:#1A6FDB">Every quotation below is from W. K. Marriott's translation, which is in the public domain, and links to the line in the <a href="https://www.gutenberg.org/files/1232/1232-h/1232-h.htm">Project Gutenberg text</a>. The book summary on <a href="https://app.getstoryshots.com/book-summary/the-prince">StoryShots</a> gave us the spark; the reading is our own.</span>
+<span style="color:#3F8AE8">Every quotation below is from W. K. Marriott's translation, which is in the public domain, and links to the line in the <a href="https://www.gutenberg.org/files/1232/1232-h/1232-h.htm">Project Gutenberg text</a>. The book summary on <a href="https://app.getstoryshots.com/book-summary/the-prince">StoryShots</a> gave us the spark; the reading is our own.</span>
 
 ---
 
@@ -222,44 +224,103 @@ author: Niccolò Machiavelli
 
 ---
 
+# Part 4. Fortune decides half: build your banks
+
+**<span style="color:#4A1F7A">Luck rules about half of what happens. Use the calm days to prepare for the flood.</span>**
+
+<span style="color:#7B3FB5">Part four jumps to chapter XXV, *What Fortune Can Effect in Human Affairs and How to Withstand Her*. Our scene: Maya is a freelance designer (a made-up example). One big client brings in most of her income. Then, one Monday, that client cancels.</span>
+
+## 4.1 Luck rules half, the rest is ours
+
+<span style="color:#14693A">Many people in his day thought the world was run by chance and God, so effort was pointless. Machiavelli splits the difference.</span>
+
+> “Fortune is the arbiter of one-half of our actions”
+> <span style="color:grey">Machiavelli, tr. Marriott, chapter XXV. <a href="https://www.gutenberg.org/files/1232/1232-h/1232-h.htm#:~:text=Fortune%20is%20the%20arbiter%20of%20one%2Dhalf%20of%20our%20actions">Read the line</a>.</span>
+
+> “she still leaves us to direct the other half”
+> <span style="color:grey">Machiavelli, tr. Marriott, chapter XXV. <a href="https://www.gutenberg.org/files/1232/1232-h/1232-h.htm#:~:text=she%20still%20leaves%20us%20to%20direct%20the%20other%20half">Read the line</a>.</span>
+
+![[attachments/010127-the-prince-ep4-b.png|560]]
+
+<span style="color:grey">Our own drawing.</span>
+
+## 4.2 Luck is a raging river
+
+<span style="color:#0A5E63">He pictures luck as a river in flood, sweeping away trees and buildings, with nothing able to stand against it.</span>
+
+> “I compare her to one of those raging rivers”
+> <span style="color:grey">Machiavelli, tr. Marriott, chapter XXV. <a href="https://www.gutenberg.org/files/1232/1232-h/1232-h.htm#:~:text=I%20compare%20her%20to%20one%20of%20those%20raging%20rivers">Read the line</a>.</span>
+
+![[attachments/010127-the-prince-ep4-c.png|560]]
+
+<span style="color:grey">Our own drawing.</span>
+
+## 4.3 Build your banks in fair weather
+
+<span style="color:#8E1B5E">But when the weather is fair, people can build defences, so the next flood passes with less harm.</span>
+
+> “both with defences and barriers”
+> <span style="color:grey">Machiavelli, tr. Marriott, chapter XXV. <a href="https://www.gutenberg.org/files/1232/1232-h/1232-h.htm#:~:text=both%20with%20defences%20and%20barriers">Read the line</a>.</span>
+
+![[attachments/010127-the-prince-ep4-d.png|560]]
+
+<span style="color:grey">Our own drawing.</span>
+
+## 4.4 Luck hits the unprepared
+
+<span style="color:#7A5C00">Luck shows its power where nobody has prepared, and turns to the places where no barriers were raised.</span>
+
+> “who shows her power where valour has not prepared to resist her”
+> <span style="color:grey">Machiavelli, tr. Marriott, chapter XXV. <a href="https://www.gutenberg.org/files/1232/1232-h/1232-h.htm#:~:text=who%20shows%20her%20power%20where%20valour%20has%20not%20prepared%20to%20resist">Read the line</a>.</span>
+
+![[attachments/010127-the-prince-ep4-e.png|560]]
+
+<span style="color:grey">Our own drawing.</span>
+
+<span style="color:#C99700">So while work is good, Maya builds her banks: she saves three months of costs and finds two more clients, so no single one holds her up. The end of chapter XXV compares fortune to a woman who must be beaten; we leave that line out, it adds nothing and is offensive.</span> **<span style="color:#C99700">Try it today:</span>** <span style="color:#C99700">while things are calm, build one bank, a little money saved, a skill, or one new contact.</span>
+
+**<span style="color:#7A5C00">The question it leaves:</span>** <span style="color:#7A5C00">which two mistakes make people turn against you? That is part five.</span>
+
+---
+
 # Where to read this
 
 | Part | Chapter | Chapter title | Idea |
 |---|---|---|---|
-| <span style="color:#4A1F7A">1</span> | <span style="color:#4A1F7A">Dedication</span> | <span style="color:#4A1F7A">*To the Magnificent Lorenzo Di Piero De' Medici*</span> | <span style="color:#4A1F7A">a gift of what he learned</span> |
-| <span style="color:#7B3FB5">1</span> | <span style="color:#7B3FB5">XVII</span> | <span style="color:#7B3FB5">*Concerning Cruelty and Clemency, and Whether It Is Better to Be Loved Than Feared*</span> | <span style="color:#7B3FB5">loved or feared</span> |
-| <span style="color:#14693A">2</span> | <span style="color:#14693A">XXII</span> | <span style="color:#14693A">*Concerning the Secretaries of Princes*</span> | <span style="color:#14693A">judged by who is around you</span> |
-| <span style="color:#1E8E4E">2</span> | <span style="color:#1E8E4E">XXIII</span> | <span style="color:#1E8E4E">*How Flatterers Should Be Avoided*</span> | <span style="color:#1E8E4E">a few honest advisers</span> |
-| <span style="color:#0A5E63">3</span> | <span style="color:#0A5E63">VI</span> | <span style="color:#0A5E63">*Concerning New Principalities Which Are Acquired by One's Own Arms and Ability*</span> | <span style="color:#0A5E63">why change is hard</span> |
+| <span style="color:#0B4FA8">1</span> | <span style="color:#0B4FA8">Dedication</span> | <span style="color:#0B4FA8">*To the Magnificent Lorenzo Di Piero De' Medici*</span> | <span style="color:#0B4FA8">a gift of what he learned</span> |
+| <span style="color:#1A6FDB">1</span> | <span style="color:#1A6FDB">XVII</span> | <span style="color:#1A6FDB">*Concerning Cruelty and Clemency, and Whether It Is Better to Be Loved Than Feared*</span> | <span style="color:#1A6FDB">loved or feared</span> |
+| <span style="color:#9A4700">2</span> | <span style="color:#9A4700">XXII</span> | <span style="color:#9A4700">*Concerning the Secretaries of Princes*</span> | <span style="color:#9A4700">judged by who is around you</span> |
+| <span style="color:#C65D00">2</span> | <span style="color:#C65D00">XXIII</span> | <span style="color:#C65D00">*How Flatterers Should Be Avoided*</span> | <span style="color:#C65D00">a few honest advisers</span> |
+| <span style="color:#4A1F7A">3</span> | <span style="color:#4A1F7A">VI</span> | <span style="color:#4A1F7A">*Concerning New Principalities Which Are Acquired by One's Own Arms and Ability*</span> | <span style="color:#4A1F7A">why change is hard</span> |
+| <span style="color:#14693A">4</span> | <span style="color:#14693A">XXV</span> | <span style="color:#14693A">*What Fortune Can Effect in Human Affairs and How to Withstand Her*</span> | <span style="color:#14693A">luck decides half</span> |
 
-<span style="color:#4A1F7A">The Gutenberg text prints no page numbers, so chapters are given.</span>
+<span style="color:#0B4FA8">The Gutenberg text prints no page numbers, so chapters are given.</span>
 
 ---
 
 # Coming next
 
-<span style="color:#14693A">Two parts a day, in order:</span>
+<span style="color:#9A4700">Two parts a day, in order:</span>
 
-- **<span style="color:#1E8E4E">Part 4.</span>** <span style="color:#1E8E4E">Fortune decides half: build your banks (chapter XXV)</span>
-- **<span style="color:#3BAA6A">Part 5.</span>** <span style="color:#3BAA6A">Not hated, not despised, and don't sit on the fence (chapters XIX and XXI)</span>
-- **<span style="color:#14693A">Part 6.</span>** <span style="color:#14693A">The fox and the lion, and the whole book in one go (chapters XVIII and XXVI)</span>
+- **<span style="color:#C65D00">Part 5.</span>** <span style="color:#C65D00">Not hated, not despised, and don't sit on the fence (chapters XIX and XXI)</span>
+- **<span style="color:#E07B1A">Part 6.</span>** <span style="color:#E07B1A">The fox and the lion, and the whole book in one go (chapters XVIII and XXVI)</span>
 
-<span style="color:#1E8E4E">📚</span> **<span style="color:#1E8E4E">Get the book.</span>** <span style="color:#1E8E4E">*The Prince*, Niccolò Machiavelli, tr. W. K. Marriott. Free and public domain at</span> [Project Gutenberg](https://www.gutenberg.org/ebooks/1232)<span style="color:#1E8E4E">, free audiobook at</span> [LibriVox](https://librivox.org/search?q=the%20prince%20machiavelli&search_form=advanced)<span style="color:#1E8E4E">.</span> [Audible UK](https://www.audible.co.uk/search?keywords=the+prince+machiavelli) <span style="color:#1E8E4E">·</span> [Amazon UK](https://www.amazon.co.uk/s?k=the+prince+machiavelli)
+<span style="color:#9A4700">📚</span> **<span style="color:#9A4700">Get the book.</span>** <span style="color:#9A4700">*The Prince*, Niccolò Machiavelli, tr. W. K. Marriott. Free and public domain at</span> [Project Gutenberg](https://www.gutenberg.org/ebooks/1232)<span style="color:#9A4700">, free audiobook at</span> [LibriVox](https://librivox.org/search?q=the%20prince%20machiavelli&search_form=advanced)<span style="color:#9A4700">.</span> [Audible UK](https://www.audible.co.uk/search?keywords=the+prince+machiavelli) <span style="color:#9A4700">·</span> [Amazon UK](https://www.amazon.co.uk/s?k=the+prince+machiavelli)
 
 ---
 
 # Sources
 
-- <span style="color:#0A5E63">Niccolò Machiavelli, *The Prince*, translated by W. K. Marriott.</span> [Project Gutenberg #1232](https://www.gutenberg.org/files/1232/1232-h/1232-h.htm)
-- <span style="color:#0E8A8F">Il Principe, 1550 edition, title page.</span> [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Machiavelli_Principe_Cover_Page.jpg)
-- <span style="color:#2BA9AE">StoryShots summary, where the idea for this series came from.</span> [StoryShots](https://app.getstoryshots.com/book-summary/the-prince)
+- <span style="color:#4A1F7A">Niccolò Machiavelli, *The Prince*, translated by W. K. Marriott.</span> [Project Gutenberg #1232](https://www.gutenberg.org/files/1232/1232-h/1232-h.htm)
+- <span style="color:#7B3FB5">Il Principe, 1550 edition, title page.</span> [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Machiavelli_Principe_Cover_Page.jpg)
+- <span style="color:#A066D3">StoryShots summary, where the idea for this series came from.</span> [StoryShots](https://app.getstoryshots.com/book-summary/the-prince)
 
 ---
 
 # Get the next one by email
 
-<span style="color:#8E1B5E">One short guided reading like this, every day, across medical technology, business, research, sport and personal development.</span>
+<span style="color:#14693A">One short guided reading like this, every day, across medical technology, business, research, sport and personal development.</span>
 
 <iframe src="https://hhealthaidaily.substack.com/embed" width="100%" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
 
-<span style="color:#C2338A">Reel voice: Chatterbox (open-source TTS). Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Drawings: our own.</span>
+<span style="color:#1E8E4E">Reel voice: Chatterbox (open-source TTS). Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Drawings: our own.</span>
