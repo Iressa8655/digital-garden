@@ -9,6 +9,7 @@ book: The Story of My Life
 cover: 010127-cover-bio.png
 description: "Helen Keller could not see or hear. She smashed her new doll, and minutes later, at a water pump, she learned what a word was."
 reel: 010127-bio.mp4
+ig: https://www.instagram.com/reel/DhpcXEIB61b/
 ---
 
 ![[010127-bio.mp4]]
