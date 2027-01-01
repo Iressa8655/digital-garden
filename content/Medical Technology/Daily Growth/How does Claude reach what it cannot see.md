@@ -10,6 +10,7 @@ topic: Claude Code
 cover: 010127-cover-tech.png
 description: "Claude Code reads your folder, not the lab system. MCP connects the two. Our made-up test: no potassium found 4 of 4, then answered 4 of 4. Episode 5 of 8."
 reel: 010127-tech.mp4
+ig: https://www.instagram.com/reel/Dho1Pe4CcCd/
 ---
 
 ![[010127-tech.mp4]]
