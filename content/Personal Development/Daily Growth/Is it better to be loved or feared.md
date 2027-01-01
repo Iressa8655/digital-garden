@@ -6,7 +6,7 @@ category: Personal Development
 cover: 311226-cover-pd-prince.png
 description: "The Prince by Machiavelli in six short reels: a book for rulers, read as a guide to leading people fairly."
 reel: 311226-the-prince-ep1.mp4
-ig: [https://www.instagram.com/reel/Dhn0d9JKIm4/, https://www.instagram.com/reel/Dhn13QJSsNi/, https://www.instagram.com/reel/DhpYB36JVRI/]
+ig: [https://www.instagram.com/reel/Dhn0d9JKIm4/, https://www.instagram.com/reel/Dhn13QJSsNi/, https://www.instagram.com/reel/DhpYB36JVRI/, https://www.instagram.com/reel/DhpZbaIqn6y/]
 book: The Prince
 author: Niccolò Machiavelli
 ---
